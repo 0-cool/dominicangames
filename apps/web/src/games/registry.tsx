@@ -27,6 +27,8 @@ export interface WebGameModule {
 const SdowGameScreen = lazy(() => import('../game/GameScreen.tsx'));
 // El Tapón — Canvas 2D arcade game, its own lazy chunk. Guests can play: no RequireAuth on its route.
 const TaponScreen = lazy(() => import('./el-tapon/TaponScreen.tsx'));
+// ¿Qué tan dominicano eres? — survival trivia (DOM only), its own lazy chunk. Guests can play.
+const TriviaScreen = lazy(() => import('./que-tan-dominicano/TriviaScreen.tsx'));
 
 export const WEB_GAME_MODULES: Record<string, WebGameModule> = {
   'santo-domingo-open-world': {
@@ -57,6 +59,21 @@ export const WEB_GAME_MODULES: Record<string, WebGameModule> = {
         element: (
           <Suspense fallback={<DgLoader fullscreen label="Cargando El Tapón" />}>
             <TaponScreen />
+          </Suspense>
+        ),
+      },
+    ],
+  },
+  'que-tan-dominicano': {
+    id: 'que-tan-dominicano',
+    DetailSections: lazy(() => import('./que-tan-dominicano/DetailSections.tsx')),
+    siteRoutes: [],
+    fullscreenRoutes: [
+      {
+        path: '/juegos/que-tan-dominicano/jugar',
+        element: (
+          <Suspense fallback={<DgLoader fullscreen label="Cargando ¿Qué tan dominicano eres?" />}>
+            <TriviaScreen />
           </Suspense>
         ),
       },

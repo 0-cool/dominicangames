@@ -1,4 +1,4 @@
-import type { AchievementView, AnnouncementView, GameSettings, Leaderboard, ProfileUpdate, PublicGame, PublicUser, SaveData, TaponFinishInput, TaponFinishResult, TaponLeaderboard, TaponRunTicket } from '@sd/shared';
+import type { AchievementView, AnnouncementView, GameSettings, Leaderboard, ProfileUpdate, PublicGame, PublicUser, SaveData, TaponFinishInput, TaponFinishResult, TaponLeaderboard, TaponRunTicket, TriviaAnswerResponse, TriviaLeaderboard, TriviaMe, TriviaPeriod, TriviaQuestionAdmin, TriviaQuestionInput, TriviaResumeResponse, TriviaStartResponse } from '@sd/shared';
 
 export class ApiError extends Error {
   constructor(
@@ -144,6 +144,18 @@ export interface Community {
   achievements: AchievementView[];
 }
 
+export interface AdminTriviaRun {
+  id: string;
+  name: string;
+  guest: boolean;
+  hidden: boolean;
+  score: number | null;
+  correct: number;
+  bestStreak: number;
+  durationMs: number | null;
+  finishedAt: string | null;
+}
+
 export const Api = {
   me: () => api<{ user: PublicUser | null }>('/api/auth/me'),
   register: (b: { email: string; username: string; password: string; acceptTerms: boolean }) => api<{ user: PublicUser }>('/api/auth/register', { method: 'POST', body: b }),
@@ -184,6 +196,20 @@ export const Api = {
   taponLeaderboard: (period: 'all' | 'week', limit = 10) => api<TaponLeaderboard>(`/api/arcade/el-tapon/leaderboard?period=${period}&limit=${limit}`),
   adminArcadeRuns: (status?: string) => api<{ runs: AdminArcadeRun[] }>(`/api/admin/arcade/runs${status ? `?status=${encodeURIComponent(status)}` : ''}`),
   adminHideArcadeRun: (id: string, hidden: boolean) => api<{ ok: true; hidden: boolean }>(`/api/admin/arcade/runs/${encodeURIComponent(id)}`, { method: 'PATCH', body: { hidden } }),
+
+  // ¿Qué tan dominicano eres? (survival trivia: guests and accounts, scored by the server)
+  triviaStart: () => api<TriviaStartResponse>('/api/arcade/que-tan-dominicano/runs', { method: 'POST' }),
+  triviaAnswer: (runId: string, b: { secret: string; seq: number; questionId: string; choice: number }) => api<TriviaAnswerResponse>(`/api/arcade/que-tan-dominicano/runs/${encodeURIComponent(runId)}/answer`, { method: 'POST', body: b }),
+  triviaResume: (runId: string, secret: string) => api<TriviaResumeResponse>(`/api/arcade/que-tan-dominicano/runs/${encodeURIComponent(runId)}/resume`, { method: 'POST', body: { secret } }),
+  triviaEnd: (runId: string, secret: string) => api<TriviaResumeResponse>(`/api/arcade/que-tan-dominicano/runs/${encodeURIComponent(runId)}/end`, { method: 'POST', body: { secret } }),
+  triviaName: (runId: string, secret: string, guestName: string) => api<TriviaResumeResponse>(`/api/arcade/que-tan-dominicano/runs/${encodeURIComponent(runId)}/name`, { method: 'POST', body: { secret, guestName } }),
+  triviaLeaderboard: (period: TriviaPeriod, limit = 10) => api<TriviaLeaderboard>(`/api/arcade/que-tan-dominicano/leaderboard?period=${period}&limit=${limit}`),
+  triviaMe: () => api<TriviaMe>('/api/arcade/que-tan-dominicano/me'),
+  adminTriviaQuestions: () => api<{ questions: TriviaQuestionAdmin[] }>('/api/admin/trivia/questions'),
+  adminTriviaCreate: (q: TriviaQuestionInput) => api<{ question: TriviaQuestionAdmin }>('/api/admin/trivia/questions', { method: 'POST', body: q }),
+  adminTriviaUpdate: (id: string, q: Partial<TriviaQuestionInput>) => api<{ question: TriviaQuestionAdmin }>(`/api/admin/trivia/questions/${encodeURIComponent(id)}`, { method: 'PATCH', body: q }),
+  adminTriviaRuns: () => api<{ runs: AdminTriviaRun[] }>('/api/admin/trivia/runs'),
+  adminHideTriviaRun: (id: string, hidden: boolean) => api<{ ok: true; hidden: boolean }>(`/api/admin/trivia/runs/${encodeURIComponent(id)}`, { method: 'PATCH', body: { hidden } }),
 
   supportTicket: (b: { email?: string; subject: string; message: string; category: string }) => api<{ ok: true; id: string }>('/api/support/tickets', { method: 'POST', body: b }),
   devMailbox: () => api<{ emails: { id: string; to: string; subject: string; text: string; createdAt: string }[] }>('/api/dev/mailbox'),

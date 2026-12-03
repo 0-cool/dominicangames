@@ -7,6 +7,7 @@ import { invalidateCatalog } from '../../platform/catalog.ts';
 import { Container } from '../../components/Layout.tsx';
 import { Avatar } from '../../components/brand/Avatar.tsx';
 import { GameCover } from '../../components/GameCard.tsx';
+import { TriviaAdmin } from './TriviaAdmin.tsx';
 import { Alert, Badge, Button, Card, Checkbox, IconCrown, IconStar, IconX, Input, PageHeader, Select, Spinner, Textarea, cx } from '../../components/ui.tsx';
 
 interface Metrics {
@@ -52,7 +53,7 @@ interface LogRow {
   [k: string]: unknown;
 }
 
-type Tab = 'overview' | 'games' | 'users' | 'news' | 'scores' | 'payments' | 'errors' | 'audit' | 'tickets';
+type Tab = 'overview' | 'games' | 'users' | 'news' | 'scores' | 'trivia' | 'payments' | 'errors' | 'audit' | 'tickets';
 
 function useLoad<T>(path: string | null) {
   const [data, setData] = useState<T | null>(null);
@@ -874,6 +875,7 @@ export default function AdminPage() {
     ['users', 'Usuarios'],
     ['news', 'Anuncios'],
     ['scores', 'Puntuaciones'],
+    ['trivia', 'Trivia'],
     ['payments', 'Compras (legado)'],
     ['errors', 'Errores'],
     ['audit', 'Auditoría'],
@@ -894,6 +896,7 @@ export default function AdminPage() {
       {tab === 'news' && <News />}
       {tab === 'users' && <Users />}
       {tab === 'scores' && <ArcadeRuns />}
+      {tab === 'trivia' && <TriviaAdmin />}
       {tab === 'payments' && <Payments />}
       {(tab === 'errors' || tab === 'audit' || tab === 'tickets') && <Logs key={tab} kind={tab} />}
     </Container>

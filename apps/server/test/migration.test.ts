@@ -9,7 +9,7 @@ import { rollbackMigration } from '../src/db/maintenance.ts';
 import { TEST_DB } from './helpers.ts';
 
 /**
- * Migrations 0001 (DominicanGames platform) and 0002 (El Tapón) on a database that already has players:
+ * Migrations 0001 (DominicanGames platform), 0002 (El Tapón) and 0003 (¿Qué tan dominicano eres?) on a database that already has players:
  * up → down (newest first) → up.
  * Uses a scratch database; skipped when the test role cannot create databases.
  */
@@ -67,7 +67,7 @@ async function q<T extends pg.QueryResultRow>(sqlText: string, params: unknown[]
 
 const legacySave = { version: 1, player: { x: 10, y: 0, z: 20, heading: 45 }, vehicle: null, money: 1234, timeOfDay: 18, weather: 'rain', discoveredLandmarks: ['catedral', 'alcazar'], stats: { distanceWalked: 100, distanceDriven: 5000, playTimeSec: 900, topSpeedKmh: 95 }, savedAt: '2026-11-20T12:00:00.000Z' };
 
-describe('migration 0001_dominicangames_platform', () => {
+describe('migrations 0001–0003', () => {
   it('preserves existing saves going up, rolls back cleanly and re-applies', async () => {
     if (!canRun) return;
     // ── 1. database as it was before DominicanGames, with a paying player and a save ──
@@ -96,7 +96,9 @@ describe('migration 0001_dominicangames_platform', () => {
     expect(saves[0].save_data).toEqual(legacySave);
     expect((await q(`select game_id from game_settings where user_id = $1`, [u.id]))[0]).toMatchObject({ game_id: 'santo-domingo-open-world' });
     expect((await q(`select game_id, status from mission_progress where user_id = $1`, [u.id]))[0]).toMatchObject({ game_id: 'santo-domingo-open-world', status: 'completed' });
-    expect((await q(`select id from games order by sort_order`)).map((r) => r.id)).toEqual(['santo-domingo-open-world', 'el-tapon', 'moto-rd', 'caribbean-racing', 'island-survival']);
+    expect((await q(`select id from games order by sort_order`)).map((r) => r.id)).toEqual(['santo-domingo-open-world', 'el-tapon', 'que-tan-dominicano', 'moto-rd', 'caribbean-racing', 'island-survival']);
+    expect((await q(`select guest_play from games where id = 'que-tan-dominicano'`))[0]).toEqual({ guest_play: true });
+    expect(await q(`select to_regclass('public.trivia_questions')::text as t`)).toEqual([{ t: 'trivia_questions' }]);
     expect((await q(`select guest_play from games where id = 'el-tapon'`))[0]).toEqual({ guest_play: true });
     expect((await q(`select count(*)::int n from announcements`))[0].n).toBe(1);
     expect((await q(`select avatar, show_in_rankings, locale from users where id = $1`, [u.id]))[0]).toEqual({ avatar: null, show_in_rankings: true, locale: 'es' });
@@ -106,7 +108,16 @@ describe('migration 0001_dominicangames_platform', () => {
     await expect(q(`insert into player_saves (user_id, save_data) values ($1, '{}')`, [u.id])).rejects.toThrow();
 
     // ── 3. down (newest first: 0001 cannot be undone while 0002 is applied) ──
-    await expect(rollbackMigration(scratchUrl, '0001_dominicangames_platform')).rejects.toThrow(/0002_el_tapon/);
+    await expect(rollbackMigration(scratchUrl, '0001_dominicangames_platform')).rejects.toThrow(/0003_que_tan_dominicano/);
+    await expect(rollbackMigration(scratchUrl, '0002_el_tapon')).rejects.toThrow(/0003_que_tan_dominicano/);
+    // an El Tapón run must survive the trivia rollback
+    await q(`insert into arcade_runs (game_id, seed, sim_version, secret_hash, status) values ('el-tapon', 1, 1, repeat('a', 64), 'saved')`);
+    await q(`insert into arcade_runs (game_id, seed, sim_version, secret_hash, status, state) values ('que-tan-dominicano', 1, 1, repeat('b', 64), 'verified', '{"v":1}')`);
+    await rollbackMigration(scratchUrl, '0003_que_tan_dominicano');
+    expect(await q(`select to_regclass('public.trivia_questions') as t`)).toEqual([{ t: null }]);
+    expect(await q(`select id from games where id = 'que-tan-dominicano'`)).toEqual([]);
+    expect((await q<{ column_name: string }>(`select column_name from information_schema.columns where table_name = 'arcade_runs'`)).map((c) => c.column_name)).not.toContain('state');
+    expect(await q(`select game_id from arcade_runs`)).toEqual([{ game_id: 'el-tapon' }]);
     await rollbackMigration(scratchUrl, '0002_el_tapon');
     expect(await q(`select to_regclass('public.arcade_runs') as t`)).toEqual([{ t: null }]);
     expect(await q(`select id from games where id = 'el-tapon'`)).toEqual([]);
@@ -124,6 +135,7 @@ describe('migration 0001_dominicangames_platform', () => {
     const again = await q<{ game_id: string; save_data: typeof legacySave }>(`select game_id, save_data from player_saves where user_id = $1`, [u.id]);
     expect(again[0]).toEqual({ game_id: 'santo-domingo-open-world', save_data: legacySave });
     expect((await q(`select id, guest_play from games where id = 'el-tapon'`))[0]).toEqual({ id: 'el-tapon', guest_play: true });
+    expect((await q(`select id, guest_play from games where id = 'que-tan-dominicano'`))[0]).toEqual({ id: 'que-tan-dominicano', guest_play: true });
     expect(existsSync(backups)).toBe(true);
   });
 });

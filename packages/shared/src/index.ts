@@ -27,3 +27,4 @@ export interface PublicUser {
   founder: boolean;
 }
 export * from './tapon.ts';
+export * from './trivia.ts';

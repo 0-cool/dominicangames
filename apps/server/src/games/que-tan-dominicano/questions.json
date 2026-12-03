@@ -1,0 +1,3602 @@
+[
+ {
+  "id": "gas-001",
+  "category": "gastronomia",
+  "difficulty": "facil",
+  "question": "¿Cuál es el ingrediente principal del mangú?",
+  "options": [
+   "Plátano verde hervido y majado",
+   "Yuca frita",
+   "Arroz con coco",
+   "Maíz molido"
+  ],
+  "answerIndex": 0,
+  "explanation": "El mangú es un puré de plátanos verdes hervidos y majados.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-002",
+  "category": "gastronomia",
+  "difficulty": "facil",
+  "question": "Cuando el mangú viene con «los tres golpes», ¿qué lo acompaña?",
+  "options": [
+   "Queso frito, salami frito y huevos fritos",
+   "Tostones, aguacate y chicharrón",
+   "Arroz, habichuelas y carne",
+   "Yuca, cebolla y bacalao"
+  ],
+  "answerIndex": 0,
+  "explanation": "Los tres golpes son queso frito, salami frito y huevos fritos, con cebolla roja en vinagre por encima.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-003",
+  "category": "gastronomia",
+  "difficulty": "facil",
+  "question": "¿Cómo se llama el almuerzo tradicional de arroz, habichuelas y carne guisada?",
+  "options": [
+   "La bandera",
+   "El locrio",
+   "El moro",
+   "El asopao"
+  ],
+  "answerIndex": 0,
+  "explanation": "La bandera es el almuerzo tradicional dominicano; las carnes guisadas son uno de sus componentes.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-004",
+  "category": "gastronomia",
+  "difficulty": "intermedio",
+  "question": "¿Cuántas carnes lleva el sancocho más famoso del país?",
+  "options": [
+   "Siete",
+   "Tres",
+   "Cinco",
+   "Diez"
+  ],
+  "answerIndex": 0,
+  "explanation": "El sancocho de siete carnes es la sopa más emblemática de la cocina dominicana.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-005",
+  "category": "gastronomia",
+  "difficulty": "facil",
+  "question": "¿Cómo se le dice a la capa de arroz tostado que se pega al fondo del caldero?",
+  "options": [
+   "Concón",
+   "Yaniqueque",
+   "Chofán",
+   "Majarete"
+  ],
+  "answerIndex": 0,
+  "explanation": "El concón es la capa de arroz tostado y crujiente que queda en el caldero de hierro.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-006",
+  "category": "gastronomia",
+  "difficulty": "intermedio",
+  "question": "¿Qué postre se hace con habichuelas rojas, leche de coco, batata, pasas y canela?",
+  "options": [
+   "Habichuelas con dulce",
+   "Majarete",
+   "Arroz con dulce",
+   "Brazo gitano"
+  ],
+  "answerIndex": 0,
+  "explanation": "Las habichuelas con dulce son una crema dulce de habichuelas rojas con leche de coco, batata, pasas, canela y clavo.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-007",
+  "category": "gastronomia",
+  "difficulty": "intermedio",
+  "question": "El majarete es un pudín hecho principalmente de…",
+  "options": [
+   "Maíz",
+   "Arroz",
+   "Yuca",
+   "Plátano maduro"
+  ],
+  "answerIndex": 0,
+  "explanation": "El majarete se prepara con maíz licuado, maicena, leche, vainilla y canela; en RD se le añade nuez moscada.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-008",
+  "category": "gastronomia",
+  "difficulty": "facil",
+  "question": "¿Qué bebida mezcla leche evaporada, azúcar y jugo de naranja?",
+  "options": [
+   "Morir soñando",
+   "Mabí",
+   "Mamajuana",
+   "Guavaberry"
+  ],
+  "answerIndex": 0,
+  "explanation": "El morir soñando combina leche evaporada, azúcar y jugo de naranja; a veces lleva vainilla o limón.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-009",
+  "category": "gastronomia",
+  "difficulty": "intermedio",
+  "question": "¿Cómo se prepara la mamajuana?",
+  "options": [
+   "Ron, vino tinto y miel reposados con cortezas y hierbas",
+   "Leche, canela y maíz hervidos",
+   "Jugo de chinola con azúcar y hielo",
+   "Cerveza con limón y sal"
+  ],
+  "answerIndex": 0,
+  "explanation": "La mamajuana es una bebida alcohólica de ron, vino tinto y miel que se deja reposar con cortezas de árbol y hierbas.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-010",
+  "category": "gastronomia",
+  "difficulty": "intermedio",
+  "question": "El casabe es un pan plano elaborado con…",
+  "options": [
+   "Yuca",
+   "Harina de trigo",
+   "Maíz",
+   "Plátano"
+  ],
+  "answerIndex": 0,
+  "explanation": "El casabe se hace con raíz de yuca y suele acompañar sopas y guisos.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-011",
+  "category": "gastronomia",
+  "difficulty": "experto",
+  "question": "Según la historia de la cocina dominicana, los yaniqueques llegaron con trabajadores azucareros de…",
+  "options": [
+   "Las Antillas Menores",
+   "España",
+   "Venezuela",
+   "Cuba"
+  ],
+  "answerIndex": 0,
+  "explanation": "Los yaniqueques (johnnycakes) llegaron con trabajadores de la caña provenientes de las Antillas Menores.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-012",
+  "category": "gastronomia",
+  "difficulty": "intermedio",
+  "question": "El quipe dominicano es un frito de trigo… relleno de picadillo. ¿Qué trigo es?",
+  "options": [
+   "Trigo bulgur",
+   "Trigo sarraceno",
+   "Harina de maíz",
+   "Sémola de arroz"
+  ],
+  "answerIndex": 0,
+  "explanation": "El quipe es un rollo frito de trigo bulgur relleno de picadillo de carne.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-013",
+  "category": "gastronomia",
+  "difficulty": "experto",
+  "question": "¿Qué es un chulito?",
+  "options": [
+   "Yuca rallada rellena de carne molida y frita",
+   "Pan dulce con coco",
+   "Bollito de maíz hervido",
+   "Pastel de plátano al horno"
+  ],
+  "answerIndex": 0,
+  "explanation": "Los chulitos se hacen con yuca fresca rallada, rellenos de carne molida y fritos.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-014",
+  "category": "gastronomia",
+  "difficulty": "intermedio",
+  "question": "¿Qué plato se conoce como el «arroz frito dominicano», de origen asiático?",
+  "options": [
+   "Chofán",
+   "Locrio",
+   "Moro",
+   "Asopao"
+  ],
+  "answerIndex": 0,
+  "explanation": "El chofán es el arroz frito dominicano, de origen asiático, al que se le añade orégano dominicano.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-015",
+  "category": "gastronomia",
+  "difficulty": "intermedio",
+  "question": "¿En qué época se sirve tradicionalmente el moro de guandules con coco?",
+  "options": [
+   "En Navidad",
+   "En Semana Santa",
+   "El Día de la Altagracia",
+   "En carnaval"
+  ],
+  "answerIndex": 0,
+  "explanation": "El moro de guandules con coco (arroz con guandules, sofrito y leche de coco) se sirve en Navidad.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-016",
+  "category": "gastronomia",
+  "difficulty": "experto",
+  "question": "El mangú tiene raíces en un plato de África occidental. ¿Cuál?",
+  "options": [
+   "El fufú",
+   "El cuscús",
+   "La paella",
+   "El ceviche"
+  ],
+  "answerIndex": 0,
+  "explanation": "El mangú se remonta al fufú de África occidental.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-017",
+  "category": "gastronomia",
+  "difficulty": "facil",
+  "question": "¿Qué son los tostones o fritos?",
+  "options": [
+   "Plátano verde frito",
+   "Yuca hervida",
+   "Batata asada",
+   "Guineo maduro en almíbar"
+  ],
+  "answerIndex": 0,
+  "explanation": "Los tostones o fritos son plátanos fritos, acompañante común de muchos platos.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-018",
+  "category": "gastronomia",
+  "difficulty": "intermedio",
+  "question": "En la comida callejera dominicana, ¿qué es un «chimi»?",
+  "options": [
+   "Una hamburguesa con repollo",
+   "Una salsa de perejil para carnes",
+   "Un jugo de frutas tropicales",
+   "Un dulce de coco"
+  ],
+  "answerIndex": 0,
+  "explanation": "El chimichurri dominicano es una hamburguesa coronada con ensalada de repollo, típica de los puestos callejeros.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-019",
+  "category": "gastronomia",
+  "difficulty": "intermedio",
+  "question": "¿Qué lleva la yaroa por encima de la carne y el plátano o yuca majados?",
+  "options": [
+   "Queso derretido, kétchup y mayonesa",
+   "Leche de coco y canela",
+   "Miel y ajonjolí",
+   "Aguacate y bacalao"
+  ],
+  "answerIndex": 0,
+  "explanation": "La yaroa alterna plátano o yuca majados con carne y queso derretido, y se termina con kétchup y mayonesa.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-020",
+  "category": "gastronomia",
+  "difficulty": "experto",
+  "question": "¿Con qué se cocina el pico y pala?",
+  "options": [
+   "Patas y pescuezos de pollo",
+   "Cola de res",
+   "Lambí",
+   "Costillas de cerdo"
+  ],
+  "answerIndex": 0,
+  "explanation": "El pico y pala son patas y pescuezos de pollo guisados con cebolla, cilantro, culantro, orégano y azúcar.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-021",
+  "category": "gastronomia",
+  "difficulty": "intermedio",
+  "question": "La sopa de mondongo se hace con…",
+  "options": [
+   "Tripa de res",
+   "Pescado",
+   "Guandules",
+   "Auyama"
+  ],
+  "answerIndex": 0,
+  "explanation": "La sopa de mondongo es una sopa de tripa de res.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-022",
+  "category": "gastronomia",
+  "difficulty": "experto",
+  "question": "El guavaberry, licor navideño a base de ron, se asocia con…",
+  "options": [
+   "San Pedro de Macorís",
+   "Montecristi",
+   "Jarabacoa",
+   "Barahona"
+  ],
+  "answerIndex": 0,
+  "explanation": "El licor de guavaberry es una bebida navideña de ron asociada con San Pedro de Macorís.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-023",
+  "category": "gastronomia",
+  "difficulty": "experto",
+  "question": "¿De qué se hace el mabí?",
+  "options": [
+   "De corteza de bejuco de indio (colubrina) o de fruta",
+   "De maíz fermentado",
+   "De caña y limón",
+   "De leche y vainilla"
+  ],
+  "answerIndex": 0,
+  "explanation": "El mabí es una bebida elaborada con corteza de colubrina o con fruta.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-024",
+  "category": "gastronomia",
+  "difficulty": "intermedio",
+  "question": "El bizcocho dominicano se cubre con suspiro (merengue). ¿Con qué se rellena tradicionalmente?",
+  "options": [
+   "Mermelada de piña",
+   "Dulce de leche",
+   "Chocolate",
+   "Crema de coco"
+  ],
+  "answerIndex": 0,
+  "explanation": "El bizcocho dominicano se rellena con mermelada de piña y se cubre con merengue.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-025",
+  "category": "gastronomia",
+  "difficulty": "intermedio",
+  "question": "El locrio es un plato que mezcla arroz con…",
+  "options": [
+   "Carne o mariscos",
+   "Habichuelas y sofrito",
+   "Leche y canela",
+   "Maíz y cilantro"
+  ],
+  "answerIndex": 0,
+  "explanation": "El locrio mezcla el arroz con carne o mariscos; el arroz con habichuelas es el moro.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-026",
+  "category": "gastronomia",
+  "difficulty": "intermedio",
+  "question": "¿De qué se rellena el brazo gitano que se come en RD?",
+  "options": [
+   "Guayaba",
+   "Piña",
+   "Coco",
+   "Chinola"
+  ],
+  "answerIndex": 0,
+  "explanation": "El brazo gitano, de origen español, es un bizcocho enrollado relleno de guayaba.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "gas-027",
+  "category": "gastronomia",
+  "difficulty": "facil",
+  "question": "¿Qué plato se considera el desayuno nacional dominicano?",
+  "options": [
+   "El mangú",
+   "El sancocho",
+   "El locrio",
+   "Las habichuelas con dulce"
+  ],
+  "answerIndex": 0,
+  "explanation": "El mangú es el desayuno nacional de la República Dominicana, aunque también se come en almuerzo y cena.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mang%C3%BA",
+  "sourceTitle": "Wikipedia — Mangú"
+ },
+ {
+  "id": "exp-001",
+  "category": "expresiones",
+  "difficulty": "facil",
+  "question": "Si un dominicano dice que va a coger una «guagua», ¿en qué se va?",
+  "options": [
+   "En autobús",
+   "En bicicleta",
+   "En barco",
+   "A pie"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Guagua» es el autobús en el español dominicano.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-002",
+  "category": "expresiones",
+  "difficulty": "facil",
+  "question": "¿Qué significa «un chin»?",
+  "options": [
+   "Un poco",
+   "Un chisme",
+   "Un niño",
+   "Un regalo"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Chin» o «chin chin», de origen arahuaco, significa un poco.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-003",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "La expresión «tató» viene de…",
+  "options": [
+   "«Está todo bien»",
+   "«Todo tuyo»",
+   "«Tanto tiempo»",
+   "«Tú tranquilo»"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Tató» se forma a partir de «está todo bien» y significa que todo está bien.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-004",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "En RD, si alguien «está guapo», normalmente está…",
+  "options": [
+   "Enojado",
+   "Elegante",
+   "Rico",
+   "Cansado"
+  ],
+  "answerIndex": 0,
+  "explanation": "En el español dominicano «guapo» significa enojado o agresivo; en España significa atractivo.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-005",
+  "category": "expresiones",
+  "difficulty": "facil",
+  "question": "¿Qué fruta es la «chinola»?",
+  "options": [
+   "El maracuyá",
+   "La naranja",
+   "La mandarina",
+   "La papaya"
+  ],
+  "answerIndex": 0,
+  "explanation": "La chinola es el maracuyá (fruta de la pasión).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-006",
+  "category": "expresiones",
+  "difficulty": "facil",
+  "question": "¿Qué fruta es la «lechosa»?",
+  "options": [
+   "La papaya",
+   "La guanábana",
+   "El melón",
+   "El mamey"
+  ],
+  "answerIndex": 0,
+  "explanation": "En RD a la papaya se le dice lechosa.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-007",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "Si te ofrecen una «china», ¿qué fruta te van a dar?",
+  "options": [
+   "Una naranja",
+   "Una toronja",
+   "Una lima",
+   "Un limón"
+  ],
+  "answerIndex": 0,
+  "explanation": "En el habla dominicana, «china» también se usa para la naranja.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-008",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "¿A quién se refiere la palabra «carajito»?",
+  "options": [
+   "A un niño",
+   "A un anciano",
+   "A un policía",
+   "A un perro"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Carajito» es una forma coloquial de decir niño.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-009",
+  "category": "expresiones",
+  "difficulty": "experto",
+  "question": "La palabra «vaguada», usada en RD para una tormenta, viene del inglés…",
+  "options": [
+   "«bad weather»",
+   "«water»",
+   "«wave»",
+   "«vacation»"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Vaguada» es un anglicismo de «bad weather» que hoy significa temporal o tormenta.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-010",
+  "category": "expresiones",
+  "difficulty": "experto",
+  "question": "Si a alguien le dieron un «boche», recibió…",
+  "options": [
+   "Un regaño",
+   "Un premio",
+   "Un abrazo",
+   "Un golpe de suerte"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Boche» viene del inglés y en RD significa reprimenda o regaño.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-011",
+  "category": "expresiones",
+  "difficulty": "experto",
+  "question": "¿Qué prenda es un «poloché»?",
+  "options": [
+   "Una camiseta tipo polo",
+   "Un pantalón corto",
+   "Un sombrero de paja",
+   "Unos tenis"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Poloché» viene del inglés «polo shirt».",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-012",
+  "category": "expresiones",
+  "difficulty": "experto",
+  "question": "En el Cibao, ¿cómo puede sonar el verbo «correr»?",
+  "options": [
+   "«Correi»",
+   "«Correl»",
+   "«Corré»",
+   "«Corrér»"
+  ],
+  "answerIndex": 0,
+  "explanation": "En el Cibao la /r/ final de sílaba se vocaliza en /i/ (correi); en el Este y la capital suele sonar como /l/ (correl).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-013",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "En el habla dominicana, ¿cómo suele sonar «casado»?",
+  "options": [
+   "«Casao»",
+   "«Casaro»",
+   "«Cansao»",
+   "«Casadi»"
+  ],
+  "answerIndex": 0,
+  "explanation": "La «d» de la terminación -ado suele no pronunciarse: casado → casao.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-014",
+  "category": "expresiones",
+  "difficulty": "experto",
+  "question": "¿En qué año publicó la Academia Dominicana de la Lengua el «Diccionario del español dominicano»?",
+  "options": [
+   "2013",
+   "1998",
+   "2005",
+   "2020"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Academia Dominicana de la Lengua publicó el Diccionario del español dominicano en noviembre de 2013.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-015",
+  "category": "expresiones",
+  "difficulty": "experto",
+  "question": "¿Cerca de cuántas palabras y expresiones recoge el «Diccionario del español dominicano» de 2013?",
+  "options": [
+   "Unas 11,000",
+   "Unas 1,500",
+   "Unas 50,000",
+   "Unas 100,000"
+  ],
+  "answerIndex": 0,
+  "explanation": "El diccionario reúne cerca de 11,000 palabras y frases propias del español dominicano.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-016",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "¿Qué significa «Cibao» en su origen arahuaco?",
+  "options": [
+   "Tierra rocosa",
+   "Río grande",
+   "Madre tierra",
+   "Valle verde"
+  ],
+  "answerIndex": 0,
+  "explanation": "Cibao es una palabra arahuaca que significa tierra rocosa.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-017",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "En la lengua taína, un «bohío» es…",
+  "options": [
+   "Una casa pequeña",
+   "Una canoa",
+   "Un tambor",
+   "Un fogón"
+  ],
+  "answerIndex": 0,
+  "explanation": "Bohío es una palabra de origen arahuaco que designa una casa pequeña.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-018",
+  "category": "expresiones",
+  "difficulty": "experto",
+  "question": "¿Qué animal es una «jicotea»?",
+  "options": [
+   "Una tortuga de agua",
+   "Un pájaro carpintero",
+   "Una lagartija",
+   "Un cangrejo de mar"
+  ],
+  "answerIndex": 0,
+  "explanation": "Jicotea es una voz arahuaca para una tortuga acuática.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-019",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "Si alguien dice que vio un «maco», ¿qué vio?",
+  "options": [
+   "Un sapo",
+   "Un murciélago",
+   "Una culebra",
+   "Un ratón"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Maco» es una palabra de origen arahuaco que significa sapo.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-020",
+  "category": "expresiones",
+  "difficulty": "experto",
+  "question": "¿Qué es una «cacata»?",
+  "options": [
+   "Una araña grande (tarántula)",
+   "Una gallina vieja",
+   "Una cotorra",
+   "Una hormiga brava"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Cacata» es una voz arahuaca para la tarántula gigante.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-021",
+  "category": "expresiones",
+  "difficulty": "experto",
+  "question": "En la cocina, ¿para qué sirve un «guayo»?",
+  "options": [
+   "Para rallar",
+   "Para colar",
+   "Para moler café",
+   "Para batir huevos"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Guayo» es una palabra arahuaca que significa rallador.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-022",
+  "category": "expresiones",
+  "difficulty": "experto",
+  "question": "¿Qué es un «mime»?",
+  "options": [
+   "Una mosquita de la fruta",
+   "Un mimo o caricia",
+   "Un pez de río",
+   "Un pájaro pequeño"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Mime» es una voz arahuaca para la mosca de la fruta.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-023",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "En el habla de origen taíno, una «jaiba» es…",
+  "options": [
+   "Un cangrejo de río",
+   "Una iguana",
+   "Un pez espada",
+   "Una paloma"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Jaiba» es una palabra arahuaca que designa al cangrejo de río.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-024",
+  "category": "expresiones",
+  "difficulty": "experto",
+  "question": "¿Qué significa el nombre taíno «Anacaona»?",
+  "options": [
+   "Flor de oro",
+   "Mujer guerrera",
+   "Luna llena",
+   "Agua clara"
+  ],
+  "answerIndex": 0,
+  "explanation": "Anacaona es una voz arahuaca que significa flor de oro.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-025",
+  "category": "expresiones",
+  "difficulty": "facil",
+  "question": "¿Cuál de estas palabras del español viene del taíno?",
+  "options": [
+   "Hamaca",
+   "Almohada",
+   "Guitarra",
+   "Sombrero"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hamaca es uno de los préstamos taínos del español, igual que batata, barbacoa o maní.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "exp-026",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "¿Qué es un «cocuyo»?",
+  "options": [
+   "Un escarabajo que brilla de noche",
+   "Un coco tierno",
+   "Una culebra pequeña",
+   "Un tipo de cuchara"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Cocuyo» es una voz arahuaca para un escarabajo luminoso.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "mus-001",
+  "category": "musica",
+  "difficulty": "facil",
+  "question": "¿Qué instrumentos forman el conjunto típico de merengue?",
+  "options": [
+   "Acordeón, güira y tambora",
+   "Guitarra, bongó y maracas",
+   "Piano, trompeta y bajo",
+   "Requinto, segunda y bongó"
+  ],
+  "answerIndex": 0,
+  "explanation": "El acordeón, la güira y la tambora conforman la estructura instrumental del merengue típico.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Merengue_music",
+  "sourceTitle": "Wikipedia — Merengue music"
+ },
+ {
+  "id": "mus-002",
+  "category": "musica",
+  "difficulty": "intermedio",
+  "question": "¿En qué año la UNESCO inscribió el merengue como Patrimonio Cultural Inmaterial de la Humanidad?",
+  "options": [
+   "2016",
+   "2001",
+   "2010",
+   "2019"
+  ],
+  "answerIndex": 0,
+  "explanation": "La música y el baile del merengue se inscribieron el 30 de noviembre de 2016.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Merengue_music",
+  "sourceTitle": "Wikipedia — Merengue music"
+ },
+ {
+  "id": "mus-003",
+  "category": "musica",
+  "difficulty": "intermedio",
+  "question": "¿En qué año la UNESCO inscribió la bachata en su Lista Representativa del Patrimonio Inmaterial?",
+  "options": [
+   "2019",
+   "2016",
+   "2008",
+   "2022"
+  ],
+  "answerIndex": 0,
+  "explanation": "La música y el baile de la bachata dominicana se inscribieron en 2019.",
+  "sourceUrl": "https://ich.unesco.org/en/RL/bachata-music-and-dance-01514",
+  "sourceTitle": "UNESCO — Music and dance of Dominican bachata"
+ },
+ {
+  "id": "mus-004",
+  "category": "musica",
+  "difficulty": "intermedio",
+  "question": "¿Quién grabó la primera bachata, «Borracho de amor»?",
+  "options": [
+   "José Manuel Calderón",
+   "Blas Durán",
+   "Luis Segura",
+   "Antony Santos"
+  ],
+  "answerIndex": 0,
+  "explanation": "José Manuel Calderón grabó «Borracho de amor» en 1962, considerada la primera bachata grabada.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bachata_(music)",
+  "sourceTitle": "Wikipedia — Bachata (music)"
+ },
+ {
+  "id": "mus-005",
+  "category": "musica",
+  "difficulty": "experto",
+  "question": "¿En qué año se grabó «Borracho de amor», considerada la primera bachata?",
+  "options": [
+   "1962",
+   "1955",
+   "1971",
+   "1987"
+  ],
+  "answerIndex": 0,
+  "explanation": "La primera bachata grabada fue «Borracho de amor», de José Manuel Calderón, en 1962.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bachata_(music)",
+  "sourceTitle": "Wikipedia — Bachata (music)"
+ },
+ {
+  "id": "mus-006",
+  "category": "musica",
+  "difficulty": "intermedio",
+  "question": "Antes de su nombre actual, a la bachata se le conocía como música de…",
+  "options": [
+   "Amargue",
+   "Patio",
+   "Cuerda",
+   "Salón"
+  ],
+  "answerIndex": 0,
+  "explanation": "El nombre original era «amargue», es decir, música de amargura.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bachata_(music)",
+  "sourceTitle": "Wikipedia — Bachata (music)"
+ },
+ {
+  "id": "mus-007",
+  "category": "musica",
+  "difficulty": "experto",
+  "question": "Antes de los años 60, ¿qué significaba la palabra «bachata»?",
+  "options": [
+   "Una fiesta improvisada en el campo",
+   "Un tipo de guitarra",
+   "Una canción de cuna",
+   "Un baile de salón"
+  ],
+  "answerIndex": 0,
+  "explanation": "Antes de los 60, «bachata» se refería a una fiesta rural improvisada.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bachata_(music)",
+  "sourceTitle": "Wikipedia — Bachata (music)"
+ },
+ {
+  "id": "mus-008",
+  "category": "musica",
+  "difficulty": "intermedio",
+  "question": "En los años 80, ¿qué instrumento reemplazó a las maracas en la bachata?",
+  "options": [
+   "La güira",
+   "La tambora",
+   "El acordeón",
+   "El pandero"
+  ],
+  "answerIndex": 0,
+  "explanation": "Cuando la bachata se volvió más bailable en los 80, la güira sustituyó a las maracas.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bachata_(music)",
+  "sourceTitle": "Wikipedia — Bachata (music)"
+ },
+ {
+  "id": "mus-009",
+  "category": "musica",
+  "difficulty": "experto",
+  "question": "¿Quién introdujo la guitarra eléctrica en la bachata?",
+  "options": [
+   "Blas Durán",
+   "Romeo Santos",
+   "Raulín Rodríguez",
+   "Joe Veras"
+  ],
+  "answerIndex": 0,
+  "explanation": "Blas Durán introdujo la guitarra eléctrica principal, grabada por primera vez en «Mujeres hembras» (1987).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bachata_(music)",
+  "sourceTitle": "Wikipedia — Bachata (music)"
+ },
+ {
+  "id": "mus-010",
+  "category": "musica",
+  "difficulty": "facil",
+  "question": "¿Quién era el vocalista principal de Aventura?",
+  "options": [
+   "Romeo Santos",
+   "Prince Royce",
+   "Juan Luis Guerra",
+   "Antony Santos"
+  ],
+  "answerIndex": 0,
+  "explanation": "Aventura, liderado por Anthony «Romeo» Santos, modernizó la bachata.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bachata_(music)",
+  "sourceTitle": "Wikipedia — Bachata (music)"
+ },
+ {
+  "id": "mus-011",
+  "category": "musica",
+  "difficulty": "facil",
+  "question": "¿Cómo se le llama popularmente al merengue típico?",
+  "options": [
+   "Perico ripiao",
+   "Pambiche",
+   "Mangulina",
+   "Jaleo"
+  ],
+  "answerIndex": 0,
+  "explanation": "El merengue típico, el estilo más antiguo que se toca hoy, se conoce como perico ripiao.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Merengue_music",
+  "sourceTitle": "Wikipedia — Merengue music"
+ },
+ {
+  "id": "mus-012",
+  "category": "musica",
+  "difficulty": "experto",
+  "question": "Según la tradición, ¿de dónde viene el nombre «perico ripiao»?",
+  "options": [
+   "De un establecimiento de Santiago donde se tocaba esa música",
+   "De un loro famoso de Puerto Plata",
+   "De un acordeonista de La Vega",
+   "De una canción patriótica de 1844"
+  ],
+  "answerIndex": 0,
+  "explanation": "Se dice que el nombre proviene de un local de Santiago donde se tocaba esta música.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Merengue_music",
+  "sourceTitle": "Wikipedia — Merengue music"
+ },
+ {
+  "id": "mus-013",
+  "category": "musica",
+  "difficulty": "intermedio",
+  "question": "¿En qué región del país se originó el merengue?",
+  "options": [
+   "El Cibao",
+   "La región Este",
+   "El Sur profundo",
+   "La península de Samaná"
+  ],
+  "answerIndex": 0,
+  "explanation": "El merengue se originó en el Cibao, el valle rural del norte alrededor de Santiago.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Merengue_music",
+  "sourceTitle": "Wikipedia — Merengue music"
+ },
+ {
+  "id": "mus-014",
+  "category": "musica",
+  "difficulty": "experto",
+  "question": "Originalmente, a mediados del siglo XIX, el merengue se tocaba con…",
+  "options": [
+   "Bandurria y guitarra",
+   "Acordeón y tambora",
+   "Piano y violín",
+   "Saxofón y bajo"
+  ],
+  "answerIndex": 0,
+  "explanation": "El merengue comenzó con instrumentos de cuerda europeos (bandurria y guitarra), luego sustituidos por el acordeón.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Merengue_music",
+  "sourceTitle": "Wikipedia — Merengue music"
+ },
+ {
+  "id": "mus-015",
+  "category": "musica",
+  "difficulty": "intermedio",
+  "question": "Según la explicación tradicional, ¿qué herencia representa la tambora en el merengue?",
+  "options": [
+   "La africana",
+   "La europea",
+   "La taína",
+   "La asiática"
+  ],
+  "answerIndex": 0,
+  "explanation": "El acordeón representa la influencia europea, la tambora la africana y la güira la taína.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Merengue_music",
+  "sourceTitle": "Wikipedia — Merengue music"
+ },
+ {
+  "id": "mus-016",
+  "category": "musica",
+  "difficulty": "experto",
+  "question": "¿A quién se le reconoce haber popularizado el acordeón en el merengue a inicios del siglo XX?",
+  "options": [
+   "Francisco «Ñico» Lora",
+   "Tatico Henríquez",
+   "Johnny Ventura",
+   "El Prodigio"
+  ],
+  "answerIndex": 0,
+  "explanation": "Francisco «Ñico» Lora (1880–1971) popularizó rápidamente el acordeón en el merengue.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Merengue_music",
+  "sourceTitle": "Wikipedia — Merengue music"
+ },
+ {
+  "id": "mus-017",
+  "category": "musica",
+  "difficulty": "experto",
+  "question": "Tatico Henríquez, padrino del merengue típico moderno, sustituyó la marimba por…",
+  "options": [
+   "El bajo eléctrico",
+   "La güira",
+   "El piano",
+   "La trompeta"
+  ],
+  "answerIndex": 0,
+  "explanation": "Tatico Henríquez reemplazó la marimba con el bajo eléctrico y añadió el saxofón.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Merengue_music",
+  "sourceTitle": "Wikipedia — Merengue music"
+ },
+ {
+  "id": "mus-018",
+  "category": "musica",
+  "difficulty": "intermedio",
+  "question": "¿Con qué agrupación renovó Johnny Ventura el merengue en los años 60?",
+  "options": [
+   "Su Combo Show",
+   "4.40",
+   "Los Hermanos Rosario",
+   "Las Chicas del Can"
+  ],
+  "answerIndex": 0,
+  "explanation": "El Combo Show de Johnny Ventura añadió metales y baile al merengue en los 60.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Merengue_music",
+  "sourceTitle": "Wikipedia — Merengue music"
+ },
+ {
+  "id": "mus-019",
+  "category": "musica",
+  "difficulty": "intermedio",
+  "question": "¿Qué artista aceleró el merengue e incorporó influencias de disco y rock en los años 70?",
+  "options": [
+   "Wilfrido Vargas",
+   "Joseíto Mateo",
+   "Tatico Henríquez",
+   "Luis Alberti"
+  ],
+  "answerIndex": 0,
+  "explanation": "En los 70, Wilfrido Vargas aceleró el tempo del merengue e incorporó disco y rock.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Merengue_music",
+  "sourceTitle": "Wikipedia — Merengue music"
+ },
+ {
+  "id": "mus-020",
+  "category": "musica",
+  "difficulty": "intermedio",
+  "question": "¿Cómo se llamaba la orquesta femenina de Belkis Concepción, popular en los años 80?",
+  "options": [
+   "Las Chicas del Can",
+   "Las Chicas del Coro",
+   "Las Hermanas Mirabal",
+   "Las Reinas del Caribe"
+  ],
+  "answerIndex": 0,
+  "explanation": "Las Chicas del Can, orquesta femenina de Belkis Concepción, fue muy popular en los 80.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Merengue_music",
+  "sourceTitle": "Wikipedia — Merengue music"
+ },
+ {
+  "id": "mus-021",
+  "category": "musica",
+  "difficulty": "experto",
+  "question": "«Caña Brava» (1928–1929) se compuso como anuncio de…",
+  "options": [
+   "Ron Brugal",
+   "Una fábrica de cigarros",
+   "Una línea de guaguas",
+   "Un periódico de Santiago"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Caña Brava» fue escrita como anuncio para Brugal; a su compositor le pagaron $5.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Merengue_music",
+  "sourceTitle": "Wikipedia — Merengue music"
+ },
+ {
+  "id": "mus-022",
+  "category": "musica",
+  "difficulty": "intermedio",
+  "question": "¿Con qué nombre artístico se conoce a Manuela Josefa Cabrera Taveras?",
+  "options": [
+   "Fefita La Grande",
+   "Milly Quezada",
+   "Belkis Concepción",
+   "Martha Heredia"
+  ],
+  "answerIndex": 0,
+  "explanation": "Fefita La Grande es una de las mujeres más influyentes del merengue.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Merengue_music",
+  "sourceTitle": "Wikipedia — Merengue music"
+ },
+ {
+  "id": "mus-023",
+  "category": "musica",
+  "difficulty": "intermedio",
+  "question": "¿Qué día se celebra el Día Nacional del Merengue?",
+  "options": [
+   "El 26 de noviembre",
+   "El 27 de febrero",
+   "El 16 de agosto",
+   "El 21 de enero"
+  ],
+  "answerIndex": 0,
+  "explanation": "En 2005, un decreto presidencial declaró el 26 de noviembre como Día Nacional del Merengue.",
+  "sourceUrl": "https://ich.unesco.org/en/RL/music-and-dance-of-the-dominican-merengue-01162",
+  "sourceTitle": "UNESCO — Music and dance of the merengue in the Dominican Republic"
+ },
+ {
+  "id": "mus-024",
+  "category": "musica",
+  "difficulty": "intermedio",
+  "question": "¿En qué escuela de Boston se formó Juan Luis Guerra?",
+  "options": [
+   "Berklee",
+   "Juilliard",
+   "Harvard",
+   "MIT"
+  ],
+  "answerIndex": 0,
+  "explanation": "Juan Luis Guerra estudió en Berklee y ayudó a internacionalizar el merengue.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Merengue_music",
+  "sourceTitle": "Wikipedia — Merengue music"
+ },
+ {
+  "id": "mus-025",
+  "category": "musica",
+  "difficulty": "intermedio",
+  "question": "¿Qué álbum de Juan Luis Guerra ayudó a dar reconocimiento internacional a la bachata?",
+  "options": [
+   "Bachata Rosa",
+   "Fórmula Vol. 1",
+   "Mujeres hembras",
+   "Generation Next"
+  ],
+  "answerIndex": 0,
+  "explanation": "Bachata Rosa, ganador de un Grammy, impulsó el reconocimiento internacional de la bachata.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bachata_(music)",
+  "sourceTitle": "Wikipedia — Bachata (music)"
+ },
+ {
+  "id": "mus-026",
+  "category": "musica",
+  "difficulty": "facil",
+  "question": "¿Cómo se les llama a los artistas de dembow dominicano?",
+  "options": [
+   "Dembowseros",
+   "Bachateros",
+   "Perigueros",
+   "Güireros"
+  ],
+  "answerIndex": 0,
+  "explanation": "A los artistas de dembow se les conoce como dembowseros.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_dembow",
+  "sourceTitle": "Wikipedia — Dominican dembow"
+ },
+ {
+  "id": "mus-027",
+  "category": "musica",
+  "difficulty": "facil",
+  "question": "¿Cuál de estos artistas es un dembowsero?",
+  "options": [
+   "El Alfa",
+   "Fefita La Grande",
+   "Tatico Henríquez",
+   "José Manuel Calderón"
+  ],
+  "answerIndex": 0,
+  "explanation": "Entre los dembowseros notables están Tokischa, Chimbala, El Alfa y Ángel Dior.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_dembow",
+  "sourceTitle": "Wikipedia — Dominican dembow"
+ },
+ {
+  "id": "mus-028",
+  "category": "musica",
+  "difficulty": "experto",
+  "question": "¿Qué emisora, conducida por Radhamés Aracena desde 1966, fue la única que centraba su programación en la bachata?",
+  "options": [
+   "Radio Guarachita",
+   "Radio Santa María",
+   "La Voz Dominicana",
+   "Radio Cristal"
+  ],
+  "answerIndex": 0,
+  "explanation": "Radio Guarachita era la única estación que daba protagonismo a la bachata en ese momento.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bachata_(music)",
+  "sourceTitle": "Wikipedia — Bachata (music)"
+ },
+ {
+  "id": "mus-029",
+  "category": "musica",
+  "difficulty": "experto",
+  "question": "La salve dominicana es un canto de tipo…",
+  "options": [
+   "Llamada y respuesta",
+   "Coral polifónico europeo",
+   "Instrumental sin voces",
+   "Recitado sin ritmo"
+  ],
+  "answerIndex": 0,
+  "explanation": "La salve es un canto de llamada y respuesta acompañado de güira, panderos y palos.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Music_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Music of the Dominican Republic"
+ },
+ {
+  "id": "mus-030",
+  "category": "musica",
+  "difficulty": "experto",
+  "question": "¿En qué año llevaron Joseíto Mateo, Alberto Beltrán y Primitivo Santos el merengue por primera vez al Madison Square Garden?",
+  "options": [
+   "1967",
+   "1952",
+   "1978",
+   "1989"
+  ],
+  "answerIndex": 0,
+  "explanation": "En 1967 el merengue llegó por primera vez al Madison Square Garden.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Merengue_music",
+  "sourceTitle": "Wikipedia — Merengue music"
+ },
+ {
+  "id": "dep-001",
+  "category": "deportes",
+  "difficulty": "facil",
+  "question": "¿Cuál es el deporte más popular de la República Dominicana?",
+  "options": [
+   "El béisbol",
+   "El fútbol",
+   "El baloncesto",
+   "El voleibol"
+  ],
+  "answerIndex": 0,
+  "explanation": "El béisbol es el deporte más popular del país.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Baseball_in_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Baseball in the Dominican Republic"
+ },
+ {
+  "id": "dep-002",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿Quiénes introdujeron el béisbol en la República Dominicana?",
+  "options": [
+   "Inmigrantes cubanos",
+   "Marines estadounidenses",
+   "Comerciantes ingleses",
+   "Misioneros españoles"
+  ],
+  "answerIndex": 0,
+  "explanation": "Cubanos que huían de la Guerra de los Diez Años trajeron el béisbol a finales del siglo XIX.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Baseball_in_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Baseball in the Dominican Republic"
+ },
+ {
+  "id": "dep-003",
+  "category": "deportes",
+  "difficulty": "experto",
+  "question": "¿En qué ciudad se introdujo el béisbol en el país a finales del siglo XIX?",
+  "options": [
+   "San Pedro de Macorís",
+   "Santiago",
+   "Puerto Plata",
+   "La Romana"
+  ],
+  "answerIndex": 0,
+  "explanation": "El béisbol fue introducido en San Pedro de Macorís por inmigrantes cubanos.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Baseball_in_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Baseball in the Dominican Republic"
+ },
+ {
+  "id": "dep-004",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿Cuál es el equipo más antiguo de la liga dominicana (LIDOM), fundado en 1907?",
+  "options": [
+   "Tigres del Licey",
+   "Leones del Escogido",
+   "Águilas Cibaeñas",
+   "Estrellas Orientales"
+  ],
+  "answerIndex": 0,
+  "explanation": "Los Tigres del Licey se fundaron el 7 de noviembre de 1907 en Santo Domingo.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Baseball_in_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Baseball in the Dominican Republic"
+ },
+ {
+  "id": "dep-005",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿Qué equipo tiene más títulos de LIDOM?",
+  "options": [
+   "Tigres del Licey",
+   "Águilas Cibaeñas",
+   "Leones del Escogido",
+   "Toros del Este"
+  ],
+  "answerIndex": 0,
+  "explanation": "Los Tigres del Licey suman 24 títulos, la mayor cantidad de la liga.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Professional_Baseball_League",
+  "sourceTitle": "Wikipedia — Dominican Professional Baseball League"
+ },
+ {
+  "id": "dep-006",
+  "category": "deportes",
+  "difficulty": "facil",
+  "question": "¿De qué ciudad son las Águilas Cibaeñas?",
+  "options": [
+   "Santiago",
+   "La Vega",
+   "Moca",
+   "Puerto Plata"
+  ],
+  "answerIndex": 0,
+  "explanation": "Las Águilas Cibaeñas tienen su sede en Santiago.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Professional_Baseball_League",
+  "sourceTitle": "Wikipedia — Dominican Professional Baseball League"
+ },
+ {
+  "id": "dep-007",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿Cuál es el estadio de las Águilas Cibaeñas?",
+  "options": [
+   "Estadio Cibao",
+   "Estadio Quisqueya",
+   "Estadio Tetelo Vargas",
+   "Estadio Julián Javier"
+  ],
+  "answerIndex": 0,
+  "explanation": "Las Águilas juegan en el Estadio Cibao de Santiago.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Professional_Baseball_League",
+  "sourceTitle": "Wikipedia — Dominican Professional Baseball League"
+ },
+ {
+  "id": "dep-008",
+  "category": "deportes",
+  "difficulty": "experto",
+  "question": "¿Con qué nombre se fundó en 1937 el equipo que luego se llamó Águilas Cibaeñas?",
+  "options": [
+   "Sandino",
+   "Dragones",
+   "Gigantes",
+   "Azucareros"
+  ],
+  "answerIndex": 0,
+  "explanation": "El equipo se fundó como Sandino y luego fue renombrado Águilas Cibaeñas.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Professional_Baseball_League",
+  "sourceTitle": "Wikipedia — Dominican Professional Baseball League"
+ },
+ {
+  "id": "dep-009",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿De qué ciudad son las Estrellas Orientales?",
+  "options": [
+   "San Pedro de Macorís",
+   "Higüey",
+   "La Romana",
+   "El Seibo"
+  ],
+  "answerIndex": 0,
+  "explanation": "Las Estrellas Orientales juegan en el Estadio Tetelo Vargas de San Pedro de Macorís.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Professional_Baseball_League",
+  "sourceTitle": "Wikipedia — Dominican Professional Baseball League"
+ },
+ {
+  "id": "dep-010",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿Qué equipo de LIDOM tiene su sede en La Romana?",
+  "options": [
+   "Toros del Este",
+   "Estrellas Orientales",
+   "Gigantes del Cibao",
+   "Leones del Escogido"
+  ],
+  "answerIndex": 0,
+  "explanation": "Los Toros del Este, fundados en 1983 como Azucareros del Este, juegan en La Romana.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Professional_Baseball_League",
+  "sourceTitle": "Wikipedia — Dominican Professional Baseball League"
+ },
+ {
+  "id": "dep-011",
+  "category": "deportes",
+  "difficulty": "experto",
+  "question": "¿En qué ciudad juegan los Gigantes del Cibao?",
+  "options": [
+   "San Francisco de Macorís",
+   "Santiago",
+   "Bonao",
+   "Cotuí"
+  ],
+  "answerIndex": 0,
+  "explanation": "Los Gigantes del Cibao juegan en el Estadio Julián Javier de San Francisco de Macorís.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Professional_Baseball_League",
+  "sourceTitle": "Wikipedia — Dominican Professional Baseball League"
+ },
+ {
+  "id": "dep-012",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿Cuántos equipos forman LIDOM?",
+  "options": [
+   "Seis",
+   "Cuatro",
+   "Ocho",
+   "Diez"
+  ],
+  "answerIndex": 0,
+  "explanation": "La liga profesional dominicana está formada por seis equipos.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Professional_Baseball_League",
+  "sourceTitle": "Wikipedia — Dominican Professional Baseball League"
+ },
+ {
+  "id": "dep-013",
+  "category": "deportes",
+  "difficulty": "experto",
+  "question": "¿En qué año se fundó la Liga de Béisbol Profesional de la República Dominicana?",
+  "options": [
+   "1951",
+   "1907",
+   "1937",
+   "1965"
+  ],
+  "answerIndex": 0,
+  "explanation": "LIDOM se fundó en 1951; en 1955 pasó a jugarse en invierno.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Professional_Baseball_League",
+  "sourceTitle": "Wikipedia — Dominican Professional Baseball League"
+ },
+ {
+  "id": "dep-014",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿Quién fue el primer dominicano en jugar en Grandes Ligas, en 1956?",
+  "options": [
+   "Ozzie Virgil",
+   "Juan Marichal",
+   "Felipe Alou",
+   "Manny Mota"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ozzie Virgil debutó en 1956 como el primer dominicano en MLB.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Baseball_in_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Baseball in the Dominican Republic"
+ },
+ {
+  "id": "dep-015",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿Quién fue el primer dominicano exaltado al Salón de la Fama de Cooperstown?",
+  "options": [
+   "Juan Marichal",
+   "Pedro Martínez",
+   "David Ortiz",
+   "Sammy Sosa"
+  ],
+  "answerIndex": 0,
+  "explanation": "Juan Marichal fue el primer nativo dominicano electo al Salón de la Fama, en 1983.",
+  "sourceUrl": "https://www.mlb.com/news/mlb-hall-of-famers-born-outside-the-united-states",
+  "sourceTitle": "MLB.com — Hall of Famers born outside the United States"
+ },
+ {
+  "id": "dep-016",
+  "category": "deportes",
+  "difficulty": "experto",
+  "question": "¿En qué año entró Pedro Martínez al Salón de la Fama?",
+  "options": [
+   "2015",
+   "2009",
+   "2018",
+   "2022"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pedro Martínez fue electo en 2015, en su primera boleta, como segundo dominicano en Cooperstown.",
+  "sourceUrl": "https://www.mlb.com/news/latino-players-in-baseball-hall-of-fame",
+  "sourceTitle": "MLB.com — Latino players in the Hall of Fame"
+ },
+ {
+  "id": "dep-017",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿Qué dominicano fue el primer bateador designado electo al Salón de la Fama en su primer año en la boleta?",
+  "options": [
+   "David Ortiz",
+   "Vladimir Guerrero",
+   "Albert Pujols",
+   "Manny Ramírez"
+  ],
+  "answerIndex": 0,
+  "explanation": "David Ortiz entró en 2022 como el primer bateador designado electo en su primer año de elegibilidad.",
+  "sourceUrl": "https://www.mlb.com/news/latino-players-in-baseball-hall-of-fame",
+  "sourceTitle": "MLB.com — Latino players in the Hall of Fame"
+ },
+ {
+  "id": "dep-018",
+  "category": "deportes",
+  "difficulty": "experto",
+  "question": "¿Quién se convirtió en 2024 en el quinto dominicano en el Salón de la Fama?",
+  "options": [
+   "Adrián Beltré",
+   "Robinson Canó",
+   "Bartolo Colón",
+   "Miguel Tejada"
+  ],
+  "answerIndex": 0,
+  "explanation": "Adrián Beltré fue electo en 2024 con el 95.1 % de los votos.",
+  "sourceUrl": "https://www.mlb.com/news/mlb-hall-of-famers-born-outside-the-united-states",
+  "sourceTitle": "MLB.com — Hall of Famers born outside the United States"
+ },
+ {
+  "id": "dep-019",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿Qué equipo firmó a Vladimir Guerrero cuando salió de Nizao?",
+  "options": [
+   "Los Expos de Montreal",
+   "Los Medias Rojas de Boston",
+   "Los Yankees de Nueva York",
+   "Los Dodgers de Los Ángeles"
+  ],
+  "answerIndex": 0,
+  "explanation": "Guerrero fue firmado por los Expos a los 18 años y en tres años llegó a las Mayores.",
+  "sourceUrl": "https://www.mlb.com/news/mlb-hall-of-famers-born-outside-the-united-states",
+  "sourceTitle": "MLB.com — Hall of Famers born outside the United States"
+ },
+ {
+  "id": "dep-020",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿En qué año ganó la República Dominicana el Clásico Mundial de Béisbol?",
+  "options": [
+   "2013",
+   "2006",
+   "2017",
+   "2023"
+  ],
+  "answerIndex": 0,
+  "explanation": "La selección dominicana ganó el Clásico Mundial de Béisbol en 2013.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Baseball_in_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Baseball in the Dominican Republic"
+ },
+ {
+  "id": "dep-021",
+  "category": "deportes",
+  "difficulty": "experto",
+  "question": "¿Qué organización de MLB abrió la primera academia en RD, Campo Las Palmas, en 1987?",
+  "options": [
+   "Los Dodgers de Los Ángeles",
+   "Los Yankees de Nueva York",
+   "Los Gigantes de San Francisco",
+   "Los Azulejos de Toronto"
+  ],
+  "answerIndex": 0,
+  "explanation": "Los Dodgers abrieron la primera academia de MLB en el país en 1987.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Baseball_in_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Baseball in the Dominican Republic"
+ },
+ {
+  "id": "dep-022",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿Cuántos premios Cy Young ganó Pedro Martínez?",
+  "options": [
+   "Tres",
+   "Uno",
+   "Dos",
+   "Cinco"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pedro Martínez ganó tres premios Cy Young y ayudó a Boston a ganar la Serie Mundial de 2004.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Baseball_in_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Baseball in the Dominican Republic"
+ },
+ {
+  "id": "dep-023",
+  "category": "deportes",
+  "difficulty": "facil",
+  "question": "¿En qué prueba fue campeón olímpico Félix Sánchez?",
+  "options": [
+   "400 metros con vallas",
+   "100 metros planos",
+   "Salto largo",
+   "Maratón"
+  ],
+  "answerIndex": 0,
+  "explanation": "Félix Sánchez ganó el oro olímpico en los 400 metros con vallas.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/F%C3%A9lix_S%C3%A1nchez_(hurdler)",
+  "sourceTitle": "Wikipedia — Félix Sánchez (hurdler)"
+ },
+ {
+  "id": "dep-024",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿En qué Juegos Olímpicos ganó Félix Sánchez sus medallas de oro?",
+  "options": [
+   "Atenas 2004 y Londres 2012",
+   "Sídney 2000 y Pekín 2008",
+   "Atenas 2004 y Pekín 2008",
+   "Londres 2012 y Río 2016"
+  ],
+  "answerIndex": 0,
+  "explanation": "Félix Sánchez ganó oro en Atenas 2004 (el primero de RD) y en Londres 2012.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/F%C3%A9lix_S%C3%A1nchez_(hurdler)",
+  "sourceTitle": "Wikipedia — Félix Sánchez (hurdler)"
+ },
+ {
+  "id": "dep-025",
+  "category": "deportes",
+  "difficulty": "facil",
+  "question": "¿Quién fue la primera mujer dominicana en ganar una medalla de oro olímpica?",
+  "options": [
+   "Marileidy Paulino",
+   "Crismery Santana",
+   "Juana Arrendel",
+   "Yulenmis Aguilar"
+  ],
+  "answerIndex": 0,
+  "explanation": "Marileidy Paulino ganó los 400 metros en París 2024.",
+  "sourceUrl": "https://worldathletics.org/competitions/olympic-games/27th-olympic-games-6951910/news/article/paris-2024-olympics-report-women-400m",
+  "sourceTitle": "World Athletics — Paris 2024 women's 400m report"
+ },
+ {
+  "id": "dep-026",
+  "category": "deportes",
+  "difficulty": "experto",
+  "question": "¿Con qué tiempo ganó Marileidy Paulino los 400 m en París 2024, récord olímpico?",
+  "options": [
+   "48.17 segundos",
+   "49.20 segundos",
+   "47.60 segundos",
+   "50.05 segundos"
+  ],
+  "answerIndex": 0,
+  "explanation": "Paulino marcó 48.17, récord olímpico, por delante de Salwa Eid Naser y Natalia Kaczmarek.",
+  "sourceUrl": "https://worldathletics.org/competitions/olympic-games/27th-olympic-games-6951910/news/article/paris-2024-olympics-report-women-400m",
+  "sourceTitle": "World Athletics — Paris 2024 women's 400m report"
+ },
+ {
+  "id": "dep-027",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿En qué deporte ganó Félix Díaz la medalla de oro en Pekín 2008?",
+  "options": [
+   "Boxeo",
+   "Taekwondo",
+   "Atletismo",
+   "Judo"
+  ],
+  "answerIndex": 0,
+  "explanation": "Félix Díaz ganó oro en boxeo (64 kg) en Pekín 2008.",
+  "sourceUrl": "https://espndeportes.espn.com/olimpicos/nota/_/id/13995410/juegos-olimpicos-todas-las-medallas-de-republica-dominicana-lista",
+  "sourceTitle": "ESPN Deportes — Todas las medallas olímpicas de República Dominicana"
+ },
+ {
+  "id": "dep-028",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿Qué dominicano ganó plata en los 400 m planos en Londres 2012?",
+  "options": [
+   "Luguelín Santos",
+   "Félix Sánchez",
+   "Gabriel Mercedes",
+   "Félix Díaz"
+  ],
+  "answerIndex": 0,
+  "explanation": "Luguelín Santos ganó la plata en los 400 metros planos de Londres 2012.",
+  "sourceUrl": "https://espndeportes.espn.com/olimpicos/nota/_/id/13995410/juegos-olimpicos-todas-las-medallas-de-republica-dominicana-lista",
+  "sourceTitle": "ESPN Deportes — Todas las medallas olímpicas de República Dominicana"
+ },
+ {
+  "id": "dep-029",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "El estadio más grande del país lleva el nombre de un campeón olímpico. ¿De quién?",
+  "options": [
+   "Félix Sánchez",
+   "Marileidy Paulino",
+   "Juan Marichal",
+   "Félix Díaz"
+  ],
+  "answerIndex": 0,
+  "explanation": "El Estadio Olímpico Félix Sánchez es el mayor estadio de la República Dominicana.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/F%C3%A9lix_S%C3%A1nchez_(hurdler)",
+  "sourceTitle": "Wikipedia — Félix Sánchez (hurdler)"
+ },
+ {
+  "id": "dep-030",
+  "category": "deportes",
+  "difficulty": "experto",
+  "question": "En 2004, David Ortiz ayudó a los Medias Rojas a ganar su primera Serie Mundial en…",
+  "options": [
+   "86 años",
+   "25 años",
+   "50 años",
+   "100 años"
+  ],
+  "answerIndex": 0,
+  "explanation": "Con Ortiz, Boston ganó en 2004 su primera Serie Mundial en 86 años.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Baseball_in_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Baseball in the Dominican Republic"
+ },
+ {
+  "id": "geo-001",
+  "category": "geografia",
+  "difficulty": "facil",
+  "question": "¿Cuál es la montaña más alta de la República Dominicana?",
+  "options": [
+   "Pico Duarte",
+   "Loma La Pelona",
+   "Monte Neiba",
+   "Diego de Ocampo"
+  ],
+  "answerIndex": 0,
+  "explanation": "El Pico Duarte es el punto más alto del país, en la Cordillera Central.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-002",
+  "category": "geografia",
+  "difficulty": "intermedio",
+  "question": "Además de ser el más alto del país, el Pico Duarte es el punto más alto de…",
+  "options": [
+   "Todo el Caribe",
+   "Toda Sudamérica",
+   "Toda Norteamérica",
+   "Todo el Atlántico"
+  ],
+  "answerIndex": 0,
+  "explanation": "El Pico Duarte es el pico más alto de La Española y de todo el Caribe.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pico_Duarte",
+  "sourceTitle": "Wikipedia — Pico Duarte"
+ },
+ {
+  "id": "geo-003",
+  "category": "geografia",
+  "difficulty": "experto",
+  "question": "¿Cómo se llamaba el Pico Duarte durante la dictadura de Trujillo?",
+  "options": [
+   "Pico Trujillo",
+   "Pico Colón",
+   "Pico Libertad",
+   "Pico Quisqueya"
+  ],
+  "answerIndex": 0,
+  "explanation": "Bajo Trujillo se llamó Pico Trujillo; tras su muerte se renombró en honor a Juan Pablo Duarte.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pico_Duarte",
+  "sourceTitle": "Wikipedia — Pico Duarte"
+ },
+ {
+  "id": "geo-004",
+  "category": "geografia",
+  "difficulty": "intermedio",
+  "question": "¿En qué cordillera está el Pico Duarte?",
+  "options": [
+   "Cordillera Central",
+   "Cordillera Septentrional",
+   "Cordillera Oriental",
+   "Sierra de Bahoruco"
+  ],
+  "answerIndex": 0,
+  "explanation": "El Pico Duarte está en la Cordillera Central, la más escarpada de la isla.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-005",
+  "category": "geografia",
+  "difficulty": "experto",
+  "question": "¿Cuál de estas cumbres de la Cordillera Central supera los 3,000 metros?",
+  "options": [
+   "La Pelona",
+   "Diego de Ocampo",
+   "Monte Neiba",
+   "Loma Isabel de Torres"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Pelona (3,094 m) y La Rucilla están entre las cumbres más altas, junto al Pico Duarte.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Cordillera_Central,_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Cordillera Central (Dominican Republic)"
+ },
+ {
+  "id": "geo-006",
+  "category": "geografia",
+  "difficulty": "intermedio",
+  "question": "¿Cuál es el punto más bajo del país?",
+  "options": [
+   "El Lago Enriquillo",
+   "La Bahía de Samaná",
+   "La desembocadura del Ozama",
+   "La Laguna de Oviedo"
+  ],
+  "answerIndex": 0,
+  "explanation": "El Lago Enriquillo, a unos 46 m bajo el nivel del mar, es el punto más bajo.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-007",
+  "category": "geografia",
+  "difficulty": "intermedio",
+  "question": "¿Qué característica tiene el agua del Lago Enriquillo?",
+  "options": [
+   "Es hipersalina, más salada que el mar",
+   "Es agua dulce de manantial",
+   "Es agua termal sulfurosa",
+   "Es agua congelada en invierno"
+  ],
+  "answerIndex": 0,
+  "explanation": "El Lago Enriquillo es hipersalino, con más sal que el agua de mar.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-008",
+  "category": "geografia",
+  "difficulty": "facil",
+  "question": "¿Cuál es el lago más grande de La Española y del Caribe?",
+  "options": [
+   "El Lago Enriquillo",
+   "La Laguna de Oviedo",
+   "La Laguna Limón",
+   "El Lago Azuei"
+  ],
+  "answerIndex": 0,
+  "explanation": "El Lago Enriquillo, con unos 265 km², es el mayor lago de La Española y del Caribe.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-009",
+  "category": "geografia",
+  "difficulty": "facil",
+  "question": "¿Cuál es el río más largo de la República Dominicana?",
+  "options": [
+   "Yaque del Norte",
+   "Ozama",
+   "Yuna",
+   "Yaque del Sur"
+  ],
+  "answerIndex": 0,
+  "explanation": "El Yaque del Norte mide 296 km y es el río más largo del país.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-010",
+  "category": "geografia",
+  "difficulty": "experto",
+  "question": "¿Dónde desemboca el río Yuna?",
+  "options": [
+   "En la Bahía de Samaná",
+   "En el Mar Caribe, en Santo Domingo",
+   "En el Lago Enriquillo",
+   "En la Bahía de Manzanillo"
+  ],
+  "answerIndex": 0,
+  "explanation": "El Yuna, de 185 km, corre hacia el este y desemboca en la Bahía de Samaná.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-011",
+  "category": "geografia",
+  "difficulty": "intermedio",
+  "question": "¿En la desembocadura de qué río se encuentra la Ciudad Colonial de Santo Domingo?",
+  "options": [
+   "Ozama",
+   "Haina",
+   "Nizao",
+   "Yuna"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Ciudad Colonial está en la desembocadura del Ozama, en la costa sur.",
+  "sourceUrl": "https://whc.unesco.org/document/216880",
+  "sourceTitle": "UNESCO — Colonial City of Santo Domingo (documento del sitio)"
+ },
+ {
+  "id": "geo-012",
+  "category": "geografia",
+  "difficulty": "intermedio",
+  "question": "¿Qué parte de la isla La Española ocupa la República Dominicana?",
+  "options": [
+   "Los cinco octavos orientales",
+   "La mitad occidental",
+   "El tercio oriental",
+   "Los tres octavos occidentales"
+  ],
+  "answerIndex": 0,
+  "explanation": "RD ocupa los cinco octavos orientales; Haití ocupa los tres octavos occidentales.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-013",
+  "category": "geografia",
+  "difficulty": "intermedio",
+  "question": "¿Qué canal separa la República Dominicana de Puerto Rico?",
+  "options": [
+   "El Canal de la Mona",
+   "El Paso de los Vientos",
+   "El Canal de Yucatán",
+   "El Paso de Anegada"
+  ],
+  "answerIndex": 0,
+  "explanation": "El Canal de la Mona, de unos 130 km, separa RD de Puerto Rico.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-014",
+  "category": "geografia",
+  "difficulty": "facil",
+  "question": "¿Cuál es la isla adyacente más grande de la República Dominicana?",
+  "options": [
+   "Isla Saona",
+   "Isla Catalina",
+   "Isla Beata",
+   "Alto Velo"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Isla Saona, con 117 km², es la mayor isla adyacente.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-015",
+  "category": "geografia",
+  "difficulty": "experto",
+  "question": "¿Cuál es el punto más al sur del país?",
+  "options": [
+   "Isla Alto Velo",
+   "Cabo Beata",
+   "Isla Saona",
+   "Punta Cana"
+  ],
+  "answerIndex": 0,
+  "explanation": "Alto Velo, dentro del Parque Nacional Jaragua, es el punto más meridional.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-016",
+  "category": "geografia",
+  "difficulty": "experto",
+  "question": "¿Entre qué puntos se mide la máxima anchura norte–sur del país (265 km)?",
+  "options": [
+   "Cabo Isabela y Cabo Beata",
+   "Punta Cana y Pedernales",
+   "Montecristi y Barahona",
+   "Samaná y Baní"
+  ],
+  "answerIndex": 0,
+  "explanation": "La anchura máxima norte–sur va de Cabo Isabela a Cabo Beata.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-017",
+  "category": "geografia",
+  "difficulty": "intermedio",
+  "question": "¿Cuál es el valle más grande e importante del país?",
+  "options": [
+   "El Valle del Cibao",
+   "El Valle de San Juan",
+   "La Hoya de Enriquillo",
+   "El Valle de Constanza"
+  ],
+  "answerIndex": 0,
+  "explanation": "El Valle del Cibao es el más grande e importante de la República Dominicana.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-018",
+  "category": "geografia",
+  "difficulty": "experto",
+  "question": "¿Cómo se llama la parte oriental del Valle del Cibao, la zona más fértil del país?",
+  "options": [
+   "La Vega Real",
+   "La Línea Noroeste",
+   "Los Haitises",
+   "La Llanura de Azua"
+  ],
+  "answerIndex": 0,
+  "explanation": "La sección oriental del Cibao, del río Yuna, es la Vega Real, el área más fértil.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-019",
+  "category": "geografia",
+  "difficulty": "experto",
+  "question": "¿Qué región kárstica separa la Cordillera Oriental de la cadena principal?",
+  "options": [
+   "Los Haitises",
+   "Valle Nuevo",
+   "Los Patos",
+   "Bahía de las Águilas"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Cordillera Oriental está separada de la cadena principal por la región kárstica de Los Haitises.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-020",
+  "category": "geografia",
+  "difficulty": "experto",
+  "question": "¿Cuál es el pico más alto de la Cordillera Septentrional?",
+  "options": [
+   "Diego de Ocampo",
+   "La Pelona",
+   "Monte Neiba",
+   "La Rucilla"
+  ],
+  "answerIndex": 0,
+  "explanation": "Diego de Ocampo, de 1,249 m, es el pico más alto de la Cordillera Septentrional.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-021",
+  "category": "geografia",
+  "difficulty": "facil",
+  "question": "¿En qué costa está la ciudad de Santo Domingo?",
+  "options": [
+   "En la costa sur",
+   "En la costa norte",
+   "En la costa oeste",
+   "En el interior, lejos del mar"
+  ],
+  "answerIndex": 0,
+  "explanation": "La capital, Santo Domingo, está en la costa sur, frente al Mar Caribe.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-022",
+  "category": "geografia",
+  "difficulty": "facil",
+  "question": "¿Con qué país comparte isla la República Dominicana?",
+  "options": [
+   "Haití",
+   "Cuba",
+   "Puerto Rico",
+   "Jamaica"
+  ],
+  "answerIndex": 0,
+  "explanation": "RD comparte La Española con Haití, que ocupa la parte occidental.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-023",
+  "category": "geografia",
+  "difficulty": "intermedio",
+  "question": "¿Cuál es el lema de la ciudad de Santo Domingo?",
+  "options": [
+   "Ciudad Primada de América",
+   "La Novia del Atlántico",
+   "La Ciudad Corazón",
+   "La Sultana del Este"
+  ],
+  "answerIndex": 0,
+  "explanation": "El lema de Santo Domingo es «Ciudad Primada de América».",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Santo_Domingo",
+  "sourceTitle": "Wikipedia — Santo Domingo"
+ },
+ {
+  "id": "geo-024",
+  "category": "geografia",
+  "difficulty": "intermedio",
+  "question": "¿Cuál es la temperatura media anual aproximada del país?",
+  "options": [
+   "25 °C",
+   "15 °C",
+   "20 °C",
+   "32 °C"
+  ],
+  "answerIndex": 0,
+  "explanation": "El clima es tropical marítimo, con una temperatura media anual de unos 25 °C.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "geo-025",
+  "category": "geografia",
+  "difficulty": "intermedio",
+  "question": "¿En qué provincia se extrae el larimar?",
+  "options": [
+   "Barahona",
+   "Puerto Plata",
+   "Samaná",
+   "La Altagracia"
+  ],
+  "answerIndex": 0,
+  "explanation": "El larimar se extrae en la zona de Bahoruco, provincia Barahona, en el suroeste.",
+  "sourceUrl": "https://presidencia.gob.do/noticias/gobierno-combina-la-cultura-y-el-arte-para-promover-la-piedra-de-larimar",
+  "sourceTitle": "Presidencia RD — Día Nacional del Larimar"
+ },
+ {
+  "id": "geo-026",
+  "category": "geografia",
+  "difficulty": "experto",
+  "question": "Geológicamente, el larimar es una variedad de…",
+  "options": [
+   "Pectolita",
+   "Cuarzo",
+   "Turquesa",
+   "Ámbar"
+  ],
+  "answerIndex": 0,
+  "explanation": "El larimar es una variedad de pectolita que solo se encuentra en la República Dominicana.",
+  "sourceUrl": "https://eldinero.com.do/61796/republica-dominicana-establece-dia-nacional-del-larimar/",
+  "sourceTitle": "elDinero — RD establece Día Nacional del Larimar"
+ },
+ {
+  "id": "geo-027",
+  "category": "geografia",
+  "difficulty": "facil",
+  "question": "¿Cómo se llama la isla donde está la República Dominicana?",
+  "options": [
+   "La Española",
+   "Borinquen",
+   "La Tortuga",
+   "Juana"
+  ],
+  "answerIndex": 0,
+  "explanation": "La isla se llamó La Española; el nombre Hispaniola viene de su versión en latín.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hispaniola",
+  "sourceTitle": "Wikipedia — Hispaniola"
+ },
+ {
+  "id": "geo-028",
+  "category": "geografia",
+  "difficulty": "intermedio",
+  "question": "¿Cuántos kilómetros mide aproximadamente la costa dominicana?",
+  "options": [
+   "Unos 1,288 km",
+   "Unos 400 km",
+   "Unos 3,500 km",
+   "Unos 800 km"
+  ],
+  "answerIndex": 0,
+  "explanation": "La línea costera de la República Dominicana mide 1,288 km.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Geography_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Geography of the Dominican Republic"
+ },
+ {
+  "id": "tra-001",
+  "category": "tradiciones",
+  "difficulty": "facil",
+  "question": "¿Cuál es el personaje principal del carnaval dominicano?",
+  "options": [
+   "El Diablo Cojuelo",
+   "Roba la Gallina",
+   "La Ciguapa",
+   "Califé"
+  ],
+  "answerIndex": 0,
+  "explanation": "El Diablo Cojuelo es el personaje central de los carnavales del país.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Carnival_in_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Carnival in the Dominican Republic"
+ },
+ {
+  "id": "tra-002",
+  "category": "tradiciones",
+  "difficulty": "intermedio",
+  "question": "¿Qué es la «vejiga» que llevan muchos personajes del carnaval?",
+  "options": [
+   "Una vejiga de animal inflada para golpear",
+   "Un pito de madera",
+   "Una máscara de papel",
+   "Un tambor pequeño"
+  ],
+  "answerIndex": 0,
+  "explanation": "La vejiga es una vejiga animal llena de aire que se usa como látigo en las calles.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Carnival_in_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Carnival in the Dominican Republic"
+ },
+ {
+  "id": "tra-003",
+  "category": "tradiciones",
+  "difficulty": "facil",
+  "question": "¿En qué mes se celebran los desfiles tradicionales del carnaval?",
+  "options": [
+   "Febrero",
+   "Diciembre",
+   "Agosto",
+   "Mayo"
+  ],
+  "answerIndex": 0,
+  "explanation": "Los desfiles tradicionales se celebran cada domingo de febrero.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Carnival_in_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Carnival in the Dominican Republic"
+ },
+ {
+  "id": "tra-004",
+  "category": "tradiciones",
+  "difficulty": "intermedio",
+  "question": "¿Con qué fecha patria se fusionaron las celebraciones del carnaval?",
+  "options": [
+   "El 27 de febrero, Día de la Independencia",
+   "El 16 de agosto",
+   "El 6 de noviembre",
+   "El 26 de enero"
+  ],
+  "answerIndex": 0,
+  "explanation": "Las celebraciones del Día de la Independencia se unieron al carnaval existente.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Carnival_in_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Carnival in the Dominican Republic"
+ },
+ {
+  "id": "tra-005",
+  "category": "tradiciones",
+  "difficulty": "experto",
+  "question": "En las ruinas de La Vega Vieja hay evidencia de carnaval desde el año…",
+  "options": [
+   "1510",
+   "1492",
+   "1600",
+   "1844"
+  ],
+  "answerIndex": 0,
+  "explanation": "La evidencia hallada en La Vega Vieja muestra celebraciones de carnaval desde 1510.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Carnival_in_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Carnival in the Dominican Republic"
+ },
+ {
+  "id": "tra-006",
+  "category": "tradiciones",
+  "difficulty": "intermedio",
+  "question": "¿Cómo es el personaje Roba la Gallina?",
+  "options": [
+   "Un hombre vestido de mujer que reparte dulces",
+   "Un diablo con cuernos y látigo",
+   "Un indio taíno con plumas",
+   "Un militar con espada"
+  ],
+  "answerIndex": 0,
+  "explanation": "Roba la Gallina suele ser un hombre vestido de mujer con una gran cartera de dulces; satiriza el robo de gallinas.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Carnival_in_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Carnival in the Dominican Republic"
+ },
+ {
+  "id": "tra-007",
+  "category": "tradiciones",
+  "difficulty": "intermedio",
+  "question": "¿Cómo se les llama a los diablos del carnaval de Santiago?",
+  "options": [
+   "Lechones",
+   "Macaraos",
+   "Guloyas",
+   "Califés"
+  ],
+  "answerIndex": 0,
+  "explanation": "El Diablo Cojuelo conserva su nombre en La Vega; en Santiago se les llama Lechones.",
+  "sourceUrl": "https://www.elcaribe.com.do/gente/estilo/10-recomendaciones-para-disfrutar-del-carnaval/",
+  "sourceTitle": "El Caribe — 10 recomendaciones para disfrutar del carnaval"
+ },
+ {
+  "id": "tra-008",
+  "category": "tradiciones",
+  "difficulty": "experto",
+  "question": "¿Cómo se llama a los diablos del carnaval en Salcedo y Bonao?",
+  "options": [
+   "Macaraos",
+   "Lechones",
+   "Cachúas",
+   "Tiznaos"
+  ],
+  "answerIndex": 0,
+  "explanation": "En Salcedo y Bonao, al diablo del carnaval se le llama Macarao.",
+  "sourceUrl": "https://www.elcaribe.com.do/gente/estilo/10-recomendaciones-para-disfrutar-del-carnaval/",
+  "sourceTitle": "El Caribe — 10 recomendaciones para disfrutar del carnaval"
+ },
+ {
+  "id": "tra-009",
+  "category": "tradiciones",
+  "difficulty": "intermedio",
+  "question": "¿Qué rasgo distingue a la Ciguapa?",
+  "options": [
+   "Tiene los pies al revés",
+   "Tiene tres ojos",
+   "Vuela de noche",
+   "Lleva una corona de oro"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Ciguapa es una figura femenina nocturna de pelo largo y negro y pies al revés.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Carnival_in_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Carnival in the Dominican Republic"
+ },
+ {
+  "id": "tra-010",
+  "category": "tradiciones",
+  "difficulty": "intermedio",
+  "question": "En el carnaval, ¿qué representan los «Indios»?",
+  "options": [
+   "Los orígenes taínos",
+   "Los soldados españoles",
+   "Los piratas franceses",
+   "Los esclavos africanos"
+  ],
+  "answerIndex": 0,
+  "explanation": "Los Indios visten atuendo taíno y representan los orígenes dominicanos.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Carnival_in_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Carnival in the Dominican Republic"
+ },
+ {
+  "id": "tra-011",
+  "category": "tradiciones",
+  "difficulty": "intermedio",
+  "question": "¿En qué ciudad es tradicional el desfile de los Guloyas?",
+  "options": [
+   "San Pedro de Macorís",
+   "Santiago",
+   "Montecristi",
+   "Cabral"
+  ],
+  "answerIndex": 0,
+  "explanation": "San Pedro de Macorís es conocida por su desfile de los Guloyas.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Carnival_in_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Carnival in the Dominican Republic"
+ },
+ {
+  "id": "tra-012",
+  "category": "tradiciones",
+  "difficulty": "experto",
+  "question": "La tradición del teatro danzante Cocolo nació entre descendientes de trabajadores que vinieron a…",
+  "options": [
+   "Los campos de caña de azúcar",
+   "Las minas de oro",
+   "Los puertos de pesca",
+   "Las plantaciones de café"
+  ],
+  "answerIndex": 0,
+  "explanation": "Los cocolos descienden de trabajadores del Caribe británico que llegaron a mediados del siglo XIX a los cañaverales.",
+  "sourceUrl": "https://ich.unesco.org/en/RL/cocolo-dance-drama-tradition-00104",
+  "sourceTitle": "UNESCO — Cocolo dance drama tradition"
+ },
+ {
+  "id": "tra-013",
+  "category": "tradiciones",
+  "difficulty": "experto",
+  "question": "¿Qué cofradía fue declarada por la UNESCO Obra Maestra del Patrimonio Oral e Inmaterial en 2001?",
+  "options": [
+   "Cofradía del Espíritu Santo de los Congos de Villa Mella",
+   "Cofradía de San Juan Bautista de Baní",
+   "Hermandad de la Altagracia de Higüey",
+   "Cofradía de los Palos de Santiago"
+  ],
+  "answerIndex": 0,
+  "explanation": "En 2001 la UNESCO declaró Obra Maestra a la Cofradía del Espíritu Santo de los Congos de Villa Mella.",
+  "sourceUrl": "https://presidencia.gob.do/noticias/minc-consigue-aprobacion-de-unos-rd-55-millones-para-proyecto-que-salvaguardara-tradiciones-de-los-congos-y-los-guloyas",
+  "sourceTitle": "Presidencia RD — Proyecto para salvaguardar Los Congos y Los Guloyas"
+ },
+ {
+  "id": "tra-014",
+  "category": "tradiciones",
+  "difficulty": "facil",
+  "question": "¿Qué día se celebra a la Virgen de la Altagracia?",
+  "options": [
+   "El 21 de enero",
+   "El 24 de septiembre",
+   "El 15 de agosto",
+   "El 8 de diciembre"
+  ],
+  "answerIndex": 0,
+  "explanation": "Cada 21 de enero miles de devotos peregrinan a la Basílica de Higüey.",
+  "sourceUrl": "https://acento.com.do/actualidad/por-que-se-celebra-el-dia-de-la-altagracia-si-no-es-la-patrona-oficial-del-pais-9605790.html",
+  "sourceTitle": "Acento — ¿Por qué se celebra el Día de la Altagracia?"
+ },
+ {
+  "id": "tra-015",
+  "category": "tradiciones",
+  "difficulty": "facil",
+  "question": "¿En qué ciudad está la Basílica de Nuestra Señora de la Altagracia?",
+  "options": [
+   "Higüey",
+   "Santiago",
+   "La Vega",
+   "Baní"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Basílica Catedral Nuestra Señora de la Altagracia está en Higüey.",
+  "sourceUrl": "https://acento.com.do/actualidad/por-que-se-celebra-el-dia-de-la-altagracia-si-no-es-la-patrona-oficial-del-pais-9605790.html",
+  "sourceTitle": "Acento — ¿Por qué se celebra el Día de la Altagracia?"
+ },
+ {
+  "id": "tra-016",
+  "category": "tradiciones",
+  "difficulty": "intermedio",
+  "question": "¿Qué advocación es oficialmente la patrona de la República Dominicana?",
+  "options": [
+   "La Virgen de las Mercedes",
+   "La Virgen de la Altagracia",
+   "La Virgen de la Candelaria",
+   "La Virgen del Carmen"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Virgen de las Mercedes es la patrona oficial; la Altagracia es venerada como protectora espiritual.",
+  "sourceUrl": "https://acento.com.do/actualidad/por-que-se-celebra-el-dia-de-la-altagracia-si-no-es-la-patrona-oficial-del-pais-9605790.html",
+  "sourceTitle": "Acento — ¿Por qué se celebra el Día de la Altagracia?"
+ },
+ {
+  "id": "tra-017",
+  "category": "tradiciones",
+  "difficulty": "experto",
+  "question": "¿En qué año se inauguró la Basílica de la Altagracia de Higüey?",
+  "options": [
+   "1971",
+   "1844",
+   "1922",
+   "1992"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Basílica Catedral Nuestra Señora de la Altagracia se inauguró en 1971.",
+  "sourceUrl": "https://acento.com.do/actualidad/por-que-se-celebra-el-dia-de-la-altagracia-si-no-es-la-patrona-oficial-del-pais-9605790.html",
+  "sourceTitle": "Acento — ¿Por qué se celebra el Día de la Altagracia?"
+ },
+ {
+  "id": "tra-018",
+  "category": "tradiciones",
+  "difficulty": "experto",
+  "question": "Según la JCE en 2001, ¿aproximadamente cuántas mujeres dominicanas se llamaban «Altagracia»?",
+  "options": [
+   "Una de cada 13",
+   "Una de cada 100",
+   "Una de cada 3",
+   "Una de cada 500"
+  ],
+  "answerIndex": 0,
+  "explanation": "Datos de la Junta Central Electoral de 2001 indicaban que una de cada 13 dominicanas se llamaba Altagracia.",
+  "sourceUrl": "https://www.aciprensa.com/recurso/2426/nuestra-senora-de-altagracia",
+  "sourceTitle": "ACI Prensa — Nuestra Señora de Altagracia"
+ },
+ {
+  "id": "tra-019",
+  "category": "tradiciones",
+  "difficulty": "intermedio",
+  "question": "¿Qué día es feriado nacional por el natalicio de Juan Pablo Duarte?",
+  "options": [
+   "El 26 de enero",
+   "El 27 de febrero",
+   "El 16 de agosto",
+   "El 30 de mayo"
+  ],
+  "answerIndex": 0,
+  "explanation": "Duarte nació el 26 de enero de 1813; su natalicio es feriado nacional.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Juan_Pablo_Duarte",
+  "sourceTitle": "Wikipedia — Juan Pablo Duarte"
+ },
+ {
+  "id": "tra-020",
+  "category": "tradiciones",
+  "difficulty": "intermedio",
+  "question": "¿Qué fecha conmemora el Día de la Restauración?",
+  "options": [
+   "El 16 de agosto",
+   "El 27 de febrero",
+   "El 19 de marzo",
+   "El 6 de noviembre"
+  ],
+  "answerIndex": 0,
+  "explanation": "El 16 de agosto de 1863 se produjo el Grito de Capotillo, inicio de la Guerra de la Restauración.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Restoration_War",
+  "sourceTitle": "Wikipedia — Dominican Restoration War"
+ },
+ {
+  "id": "tra-021",
+  "category": "tradiciones",
+  "difficulty": "intermedio",
+  "question": "¿Cuál es el ave nacional de la República Dominicana?",
+  "options": [
+   "La cigua palmera",
+   "El ruiseñor",
+   "La cotorra",
+   "El guaraguao"
+  ],
+  "answerIndex": 0,
+  "explanation": "La cigua palmera fue declarada ave nacional mediante el decreto 31-87.",
+  "sourceUrl": "https://acento.com.do/cultura/nuestros-simbolos-nacionales-9385657.html",
+  "sourceTitle": "Acento — Nuestros símbolos nacionales"
+ },
+ {
+  "id": "tra-022",
+  "category": "tradiciones",
+  "difficulty": "intermedio",
+  "question": "¿Cuál es la flor nacional?",
+  "options": [
+   "La rosa de Bayahíbe",
+   "La flor de caoba",
+   "La cayena",
+   "La orquídea negra"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Ley 146-11 estableció la rosa de Bayahíbe como flor nacional.",
+  "sourceUrl": "https://acento.com.do/cultura/nuestros-simbolos-nacionales-9385657.html",
+  "sourceTitle": "Acento — Nuestros símbolos nacionales"
+ },
+ {
+  "id": "tra-023",
+  "category": "tradiciones",
+  "difficulty": "intermedio",
+  "question": "¿Cuál es el árbol nacional?",
+  "options": [
+   "La caoba",
+   "La ceiba",
+   "El roble",
+   "La palma real"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Ley 146-11 estableció la caoba como árbol nacional.",
+  "sourceUrl": "https://acento.com.do/cultura/nuestros-simbolos-nacionales-9385657.html",
+  "sourceTitle": "Acento — Nuestros símbolos nacionales"
+ },
+ {
+  "id": "tra-024",
+  "category": "tradiciones",
+  "difficulty": "intermedio",
+  "question": "¿Cuál es la piedra nacional de la República Dominicana?",
+  "options": [
+   "El larimar",
+   "El ámbar",
+   "La esmeralda",
+   "El jade"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Ley 296 de 2011 declaró el larimar piedra nacional.",
+  "sourceUrl": "https://presidencia.gob.do/noticias/gobierno-combina-la-cultura-y-el-arte-para-promover-la-piedra-de-larimar",
+  "sourceTitle": "Presidencia RD — Día Nacional del Larimar"
+ },
+ {
+  "id": "tra-025",
+  "category": "tradiciones",
+  "difficulty": "experto",
+  "question": "¿Qué día se celebra el Día Nacional del Larimar?",
+  "options": [
+   "El 22 de noviembre",
+   "El 4 de noviembre",
+   "El 26 de noviembre",
+   "El 1 de diciembre"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Ley 17-18 instituyó el 22 de noviembre como Día Nacional del Larimar.",
+  "sourceUrl": "https://presidencia.gob.do/noticias/gobierno-combina-la-cultura-y-el-arte-para-promover-la-piedra-de-larimar",
+  "sourceTitle": "Presidencia RD — Día Nacional del Larimar"
+ },
+ {
+  "id": "tra-026",
+  "category": "tradiciones",
+  "difficulty": "experto",
+  "question": "El nombre «larimar» une el nombre de la hija de su promotor con la palabra «mar». ¿Cómo se llamaba ella?",
+  "options": [
+   "Larissa",
+   "Larimara",
+   "Laura",
+   "Lariza"
+  ],
+  "answerIndex": 0,
+  "explanation": "El nombre surgió de «Larissa», hija de Miguel Méndez, y «mar».",
+  "sourceUrl": "https://www.elcaribe.com.do/gente/cultura/museo-del-larimar/",
+  "sourceTitle": "El Caribe — Museo del Larimar"
+ },
+ {
+  "id": "tra-027",
+  "category": "tradiciones",
+  "difficulty": "experto",
+  "question": "¿En qué fechas solían presentarse las comparsas del teatro danzante Cocolo?",
+  "options": [
+   "Navidad, día de San Pedro y carnaval",
+   "Semana Santa y Día de Reyes",
+   "Solo el 27 de febrero",
+   "Año Nuevo y el Día del Trabajo"
+  ],
+  "answerIndex": 0,
+  "explanation": "Las comparsas Cocolo se presentaban en Navidad, el día de San Pedro y en carnaval.",
+  "sourceUrl": "https://ich.unesco.org/en/RL/cocolo-dance-drama-tradition-00104",
+  "sourceTitle": "UNESCO — Cocolo dance drama tradition"
+ },
+ {
+  "id": "vid-001",
+  "category": "vida_cotidiana",
+  "difficulty": "facil",
+  "question": "En el barrio, ¿dónde compras arroz, salami y un refresco?",
+  "options": [
+   "En el colmado",
+   "En el conuco",
+   "En la guagua",
+   "En el zafacón"
+  ],
+  "answerIndex": 0,
+  "explanation": "El colmado es la tienda de barrio dominicana.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-002",
+  "category": "vida_cotidiana",
+  "difficulty": "facil",
+  "question": "Si necesitas llegar rápido y barato en moto, tomas un…",
+  "options": [
+   "Motoconcho",
+   "Pasola de alquiler",
+   "Carrito de mano",
+   "Yipeta"
+  ],
+  "answerIndex": 0,
+  "explanation": "El motoconcho es el mototaxi dominicano.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-003",
+  "category": "vida_cotidiana",
+  "difficulty": "facil",
+  "question": "¿Dónde se echa la basura en una casa dominicana?",
+  "options": [
+   "En el zafacón",
+   "En el colmado",
+   "En el conuco",
+   "En el caldero"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Zafacón» es el cubo de la basura.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-004",
+  "category": "vida_cotidiana",
+  "difficulty": "intermedio",
+  "question": "Si alguien llega en «yipeta», ¿en qué llegó?",
+  "options": [
+   "En un todoterreno o SUV",
+   "En una motocicleta",
+   "En una bicicleta",
+   "En un camión de carga"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Yipeta» viene de la marca Jeep y designa a los todoterreno.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-005",
+  "category": "vida_cotidiana",
+  "difficulty": "intermedio",
+  "question": "¿Qué es una «pasola»?",
+  "options": [
+   "Un scooter o ciclomotor",
+   "Un tipo de canasta",
+   "Un sombrero de paja",
+   "Una silla de playa"
+  ],
+  "answerIndex": 0,
+  "explanation": "En RD se le dice pasola al ciclomotor o scooter.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-006",
+  "category": "vida_cotidiana",
+  "difficulty": "intermedio",
+  "question": "¿Qué es un «conuco»?",
+  "options": [
+   "Un pedazo de tierra cultivada",
+   "Una fiesta de patio",
+   "Un tipo de coco",
+   "Una casa de dos plantas"
+  ],
+  "answerIndex": 0,
+  "explanation": "Conuco es una pequeña finca o parcela de cultivo; es palabra de origen taíno.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-007",
+  "category": "vida_cotidiana",
+  "difficulty": "facil",
+  "question": "¿Cuál de estos es un código de área telefónico de la República Dominicana?",
+  "options": [
+   "829",
+   "787",
+   "305",
+   "212"
+  ],
+  "answerIndex": 0,
+  "explanation": "Santo Domingo y el país usan los códigos 809, 829 y 849.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Santo_Domingo",
+  "sourceTitle": "Wikipedia — Santo Domingo"
+ },
+ {
+  "id": "vid-008",
+  "category": "vida_cotidiana",
+  "difficulty": "intermedio",
+  "question": "¿Quién aparece en la moneda de un peso dominicano?",
+  "options": [
+   "Juan Pablo Duarte",
+   "Francisco del Rosario Sánchez",
+   "Gregorio Luperón",
+   "Matías Ramón Mella"
+  ],
+  "answerIndex": 0,
+  "explanation": "Juan Pablo Duarte aparece solo en la moneda de un peso.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Juan_Pablo_Duarte",
+  "sourceTitle": "Wikipedia — Juan Pablo Duarte"
+ },
+ {
+  "id": "vid-009",
+  "category": "vida_cotidiana",
+  "difficulty": "facil",
+  "question": "En el desayuno, a un cereal de caja muchos dominicanos le dicen…",
+  "options": [
+   "Conflé",
+   "Confite",
+   "Cofle",
+   "Granola"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Conflé» viene de «corn flakes» y se usa para cualquier cereal.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-010",
+  "category": "vida_cotidiana",
+  "difficulty": "intermedio",
+  "question": "En muchas casas dominicanas, a cualquier pañal desechable se le llama…",
+  "options": [
+   "Pamper",
+   "Huggie",
+   "Trapito",
+   "Pañalito"
+  ],
+  "answerIndex": 0,
+  "explanation": "El nombre de marca «Pamper» se usa para cualquier pañal desechable.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-011",
+  "category": "vida_cotidiana",
+  "difficulty": "intermedio",
+  "question": "Para un catarro, en muchas casas te untan «Vaporú». ¿Qué es?",
+  "options": [
+   "Una crema mentolada",
+   "Un jarabe de miel",
+   "Un té de jengibre",
+   "Una pastilla para la fiebre"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Vaporú» es como se llama comúnmente al ungüento mentolado.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-012",
+  "category": "vida_cotidiana",
+  "difficulty": "intermedio",
+  "question": "¿Qué es el «mistolín»?",
+  "options": [
+   "Un desinfectante para limpiar",
+   "Un refresco de limón",
+   "Un dulce de leche",
+   "Una medicina para la tos"
+  ],
+  "answerIndex": 0,
+  "explanation": "Mistolín es una marca usada de forma genérica para el desinfectante.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-013",
+  "category": "vida_cotidiana",
+  "difficulty": "experto",
+  "question": "Si un dominicano pide un «yilé», ¿qué quiere?",
+  "options": [
+   "Una navaja de afeitar",
+   "Un chicle",
+   "Un jabón",
+   "Una linterna"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Yilé» viene de la marca Gillette.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-014",
+  "category": "vida_cotidiana",
+  "difficulty": "facil",
+  "question": "¿Cómo se le dice comúnmente en RD al teléfono móvil?",
+  "options": [
+   "Celular",
+   "Móvil",
+   "Fijo",
+   "Portátil"
+  ],
+  "answerIndex": 0,
+  "explanation": "En RD se dice celular; en España se dice móvil.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-015",
+  "category": "vida_cotidiana",
+  "difficulty": "facil",
+  "question": "¿Cómo se le dice en RD al ordenador?",
+  "options": [
+   "Computadora",
+   "Ordenador",
+   "Calculadora",
+   "Pantalla"
+  ],
+  "answerIndex": 0,
+  "explanation": "En RD se usa computadora; ordenador es propio de España.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-016",
+  "category": "vida_cotidiana",
+  "difficulty": "facil",
+  "question": "¿Qué palabra usan los dominicanos para el automóvil?",
+  "options": [
+   "Carro",
+   "Coche",
+   "Auto",
+   "Buga"
+  ],
+  "answerIndex": 0,
+  "explanation": "En RD se dice carro; en España, coche.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-017",
+  "category": "vida_cotidiana",
+  "difficulty": "intermedio",
+  "question": "En RD, ¿cómo se le dice a los calcetines?",
+  "options": [
+   "Medias",
+   "Calcetas",
+   "Soquetes",
+   "Tines"
+  ],
+  "answerIndex": 0,
+  "explanation": "En el español dominicano los calcetines son medias.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-018",
+  "category": "vida_cotidiana",
+  "difficulty": "intermedio",
+  "question": "¿Cómo se le dice al cacahuete en RD?",
+  "options": [
+   "Maní",
+   "Cacahuate",
+   "Avellana",
+   "Pistacho"
+  ],
+  "answerIndex": 0,
+  "explanation": "En RD se dice maní, palabra de origen taíno.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-019",
+  "category": "vida_cotidiana",
+  "difficulty": "intermedio",
+  "question": "En RD, una vivienda en un edificio se llama…",
+  "options": [
+   "Apartamento",
+   "Piso",
+   "Departamento",
+   "Condominio"
+  ],
+  "answerIndex": 0,
+  "explanation": "En RD se dice apartamento; en España, piso.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-020",
+  "category": "vida_cotidiana",
+  "difficulty": "intermedio",
+  "question": "En RD, ¿qué es un «guineo»?",
+  "options": [
+   "Una banana",
+   "Una gallina",
+   "Un pavo",
+   "Un coco"
+  ],
+  "answerIndex": 0,
+  "explanation": "Al plátano maduro de postre (banana) se le dice guineo.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-021",
+  "category": "vida_cotidiana",
+  "difficulty": "experto",
+  "question": "En el habla dominicana, ¿qué son los «cuartos»?",
+  "options": [
+   "Dinero",
+   "Horas extras",
+   "Amigos",
+   "Zapatos"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Cuartos» es un arcaísmo que en RD se usa para el dinero.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-022",
+  "category": "vida_cotidiana",
+  "difficulty": "intermedio",
+  "question": "¿Qué son las «vainitas» en la cocina dominicana?",
+  "options": [
+   "Habichuelas verdes (judías verdes)",
+   "Vainas de tamarindo",
+   "Guisantes secos",
+   "Ajíes pequeños"
+  ],
+  "answerIndex": 0,
+  "explanation": "En RD a la judía verde se le dice vainita.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-023",
+  "category": "vida_cotidiana",
+  "difficulty": "intermedio",
+  "question": "¿En qué ciudad de EE. UU. vive buena parte de la diáspora dominicana?",
+  "options": [
+   "Nueva York",
+   "Los Ángeles",
+   "Chicago",
+   "Houston"
+  ],
+  "answerIndex": 0,
+  "explanation": "La diáspora dominicana vive principalmente en EE. UU., sobre todo en la ciudad de Nueva York.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-024",
+  "category": "vida_cotidiana",
+  "difficulty": "intermedio",
+  "question": "En RD, al «popcorn» del cine se le dice…",
+  "options": [
+   "Palomitas de maíz",
+   "Pochoclo",
+   "Cotufas",
+   "Canchita"
+  ],
+  "answerIndex": 0,
+  "explanation": "En RD se dice palomitas de maíz.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Spanish",
+  "sourceTitle": "Wikipedia — Dominican Spanish"
+ },
+ {
+  "id": "vid-025",
+  "category": "vida_cotidiana",
+  "difficulty": "intermedio",
+  "question": "¿Qué pasa cada 21 de enero en la República Dominicana?",
+  "options": [
+   "Es día feriado no laborable por la Virgen de la Altagracia",
+   "Comienza el carnaval de La Vega",
+   "Se celebra la Independencia",
+   "Empieza el año escolar"
+  ],
+  "answerIndex": 0,
+  "explanation": "El 21 de enero, fiesta de la Altagracia, es día festivo no laborable y miles peregrinan a Higüey.",
+  "sourceUrl": "https://acento.com.do/cultura/tatica-identidad-nacional-y-religiosidad-popular-9294629.html",
+  "sourceTitle": "Acento — Tatica: identidad nacional y religiosidad popular"
+ },
+ {
+  "id": "vid-026",
+  "category": "vida_cotidiana",
+  "difficulty": "facil",
+  "question": "¿Qué parte del día suele ser el momento de «la bandera»?",
+  "options": [
+   "El almuerzo",
+   "El desayuno",
+   "La merienda",
+   "La madrugada"
+  ],
+  "answerIndex": 0,
+  "explanation": "La bandera es el almuerzo tradicional dominicano.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+  "sourceTitle": "Wikipedia — Dominican Republic cuisine"
+ },
+ {
+  "id": "his-001",
+  "category": "historia",
+  "difficulty": "facil",
+  "question": "¿En qué fecha se proclamó la independencia dominicana?",
+  "options": [
+   "27 de febrero de 1844",
+   "16 de agosto de 1863",
+   "26 de enero de 1813",
+   "6 de noviembre de 1844"
+  ],
+  "answerIndex": 0,
+  "explanation": "La República Dominicana declaró su independencia el 27 de febrero de 1844.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_War_of_Independence",
+  "sourceTitle": "Wikipedia — Dominican War of Independence"
+ },
+ {
+  "id": "his-002",
+  "category": "historia",
+  "difficulty": "facil",
+  "question": "¿De qué país se independizó la República Dominicana en 1844?",
+  "options": [
+   "Haití",
+   "España",
+   "Francia",
+   "Estados Unidos"
+  ],
+  "answerIndex": 0,
+  "explanation": "La independencia de 1844 fue respecto a la República de Haití.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_War_of_Independence",
+  "sourceTitle": "Wikipedia — Dominican War of Independence"
+ },
+ {
+  "id": "his-003",
+  "category": "historia",
+  "difficulty": "intermedio",
+  "question": "¿En qué año fundó Juan Pablo Duarte la sociedad secreta La Trinitaria?",
+  "options": [
+   "1838",
+   "1822",
+   "1844",
+   "1863"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Trinitaria se fundó el 16 de julio de 1838 en Santo Domingo.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/La_Trinitaria_(Dominican_Republic)",
+  "sourceTitle": "Wikipedia — La Trinitaria"
+ },
+ {
+  "id": "his-004",
+  "category": "historia",
+  "difficulty": "facil",
+  "question": "¿Quiénes son los Padres de la Patria?",
+  "options": [
+   "Duarte, Sánchez y Mella",
+   "Luperón, Santana y Báez",
+   "Duarte, Luperón y Trujillo",
+   "Sánchez, Mella y Santana"
+  ],
+  "answerIndex": 0,
+  "explanation": "Juan Pablo Duarte, Francisco del Rosario Sánchez y Matías Ramón Mella son los Padres de la Patria.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_War_of_Independence",
+  "sourceTitle": "Wikipedia — Dominican War of Independence"
+ },
+ {
+  "id": "his-005",
+  "category": "historia",
+  "difficulty": "intermedio",
+  "question": "¿En qué ciudad murió Juan Pablo Duarte?",
+  "options": [
+   "Caracas",
+   "Santo Domingo",
+   "Madrid",
+   "Nueva York"
+  ],
+  "answerIndex": 0,
+  "explanation": "Duarte murió el 15 de julio de 1876 en Caracas, Venezuela.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Juan_Pablo_Duarte",
+  "sourceTitle": "Wikipedia — Juan Pablo Duarte"
+ },
+ {
+  "id": "his-006",
+  "category": "historia",
+  "difficulty": "experto",
+  "question": "¿En cuántas personas se organizaban las células de La Trinitaria?",
+  "options": [
+   "Tres",
+   "Cinco",
+   "Siete",
+   "Doce"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Trinitaria actuaba en células de tres personas con contraseñas y códigos.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/La_Trinitaria_(Dominican_Republic)",
+  "sourceTitle": "Wikipedia — La Trinitaria"
+ },
+ {
+  "id": "his-007",
+  "category": "historia",
+  "difficulty": "experto",
+  "question": "¿Qué sociedad cultural ayudó a fundar Duarte, además de La Trinitaria?",
+  "options": [
+   "La Filantrópica",
+   "La Restauradora",
+   "La Republicana",
+   "La Patriótica del Cibao"
+  ],
+  "answerIndex": 0,
+  "explanation": "Duarte ayudó a fundar La Filantrópica y La Dramática, sociedades teatrales.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Juan_Pablo_Duarte",
+  "sourceTitle": "Wikipedia — Juan Pablo Duarte"
+ },
+ {
+  "id": "his-008",
+  "category": "historia",
+  "difficulty": "intermedio",
+  "question": "¿Quién proclamó la anexión del país a España en 1861?",
+  "options": [
+   "Pedro Santana",
+   "Buenaventura Báez",
+   "Ulises Heureaux",
+   "Gregorio Luperón"
+  ],
+  "answerIndex": 0,
+  "explanation": "El 18 de marzo de 1861 se anunció la anexión y Santana fue nombrado gobernador general.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Restoration_War",
+  "sourceTitle": "Wikipedia — Dominican Restoration War"
+ },
+ {
+  "id": "his-009",
+  "category": "historia",
+  "difficulty": "intermedio",
+  "question": "¿Cómo se llama la acción del 16 de agosto de 1863 que inició la Guerra de la Restauración?",
+  "options": [
+   "El Grito de Capotillo",
+   "El Trabucazo",
+   "La Batalla de Azua",
+   "El Grito de Yara"
+  ],
+  "answerIndex": 0,
+  "explanation": "El 16 de agosto de 1863 se izó la bandera en el cerro de Capotillo, cerca de Dajabón.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Restoration_War",
+  "sourceTitle": "Wikipedia — Dominican Restoration War"
+ },
+ {
+  "id": "his-010",
+  "category": "historia",
+  "difficulty": "experto",
+  "question": "¿Quién encabezó el grupo que izó la bandera en el cerro de Capotillo?",
+  "options": [
+   "Santiago Rodríguez",
+   "Pedro Santana",
+   "Juan Pablo Duarte",
+   "Buenaventura Báez"
+  ],
+  "answerIndex": 0,
+  "explanation": "El grupo que hizo la incursión en Capotillo estuvo bajo el liderazgo de Santiago Rodríguez.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Restoration_War",
+  "sourceTitle": "Wikipedia — Dominican Restoration War"
+ },
+ {
+  "id": "his-011",
+  "category": "historia",
+  "difficulty": "intermedio",
+  "question": "¿Qué prócer de la Restauración nació en Puerto Plata en 1839?",
+  "options": [
+   "Gregorio Luperón",
+   "Gaspar Polanco",
+   "José María Cabral",
+   "Santiago Rodríguez"
+  ],
+  "answerIndex": 0,
+  "explanation": "Gregorio Luperón nació el 8 de septiembre de 1839 en Puerto Plata.",
+  "sourceUrl": "https://www.elcaribe.com.do/panorama/pais/hoy-se-cumple-el-159-aniversario-de-la-restauracion/",
+  "sourceTitle": "El Caribe — 159 aniversario de la Restauración"
+ },
+ {
+  "id": "his-012",
+  "category": "historia",
+  "difficulty": "intermedio",
+  "question": "¿Entre qué años se libró la Guerra de la Restauración?",
+  "options": [
+   "1863–1865",
+   "1844–1856",
+   "1916–1924",
+   "1930–1961"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Guerra de la Restauración fue entre 1863 y 1865 contra España.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Restoration_War",
+  "sourceTitle": "Wikipedia — Dominican Restoration War"
+ },
+ {
+  "id": "his-013",
+  "category": "historia",
+  "difficulty": "intermedio",
+  "question": "¿En qué año comenzó la unificación de la isla bajo Haití, que duró hasta 1844?",
+  "options": [
+   "1822",
+   "1801",
+   "1809",
+   "1838"
+  ],
+  "answerIndex": 0,
+  "explanation": "La parte oriental fue anexada por Haití en febrero de 1822.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic",
+  "sourceTitle": "Wikipedia — Dominican Republic"
+ },
+ {
+  "id": "his-014",
+  "category": "historia",
+  "difficulty": "intermedio",
+  "question": "¿Entre qué años ocupó Estados Unidos la República Dominicana por primera vez?",
+  "options": [
+   "1916–1924",
+   "1898–1902",
+   "1930–1938",
+   "1965–1966"
+  ],
+  "answerIndex": 0,
+  "explanation": "Estados Unidos ocupó el país de 1916 a 1924.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_Republic",
+  "sourceTitle": "Wikipedia — Dominican Republic"
+ },
+ {
+  "id": "his-015",
+  "category": "historia",
+  "difficulty": "facil",
+  "question": "¿En qué fecha fueron asesinadas las hermanas Mirabal?",
+  "options": [
+   "25 de noviembre de 1960",
+   "30 de mayo de 1961",
+   "27 de febrero de 1960",
+   "16 de agosto de 1959"
+  ],
+  "answerIndex": 0,
+  "explanation": "Patria, Minerva y María Teresa Mirabal fueron asesinadas el 25 de noviembre de 1960.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mirabal_sisters",
+  "sourceTitle": "Wikipedia — Mirabal sisters"
+ },
+ {
+  "id": "his-016",
+  "category": "historia",
+  "difficulty": "intermedio",
+  "question": "¿Qué día internacional designó la ONU el 25 de noviembre en honor a las hermanas Mirabal?",
+  "options": [
+   "El Día Internacional de la Eliminación de la Violencia contra la Mujer",
+   "El Día Internacional de la Mujer",
+   "El Día de los Derechos Humanos",
+   "El Día Internacional de la Paz"
+  ],
+  "answerIndex": 0,
+  "explanation": "En 1999 la Asamblea General de la ONU designó el 25 de noviembre como Día Internacional de la Eliminación de la Violencia contra la Mujer.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mirabal_sisters",
+  "sourceTitle": "Wikipedia — Mirabal sisters"
+ },
+ {
+  "id": "his-017",
+  "category": "historia",
+  "difficulty": "intermedio",
+  "question": "¿En qué fecha fue ajusticiado Rafael Leónidas Trujillo?",
+  "options": [
+   "30 de mayo de 1961",
+   "25 de noviembre de 1960",
+   "24 de abril de 1965",
+   "27 de febrero de 1962"
+  ],
+  "answerIndex": 0,
+  "explanation": "El 30 de mayo de 1961 un grupo emboscó el carro de Trujillo y lo mató.",
+  "sourceUrl": "https://www.history.com/news/mirabal-sisters-trujillo-dictator",
+  "sourceTitle": "History.com — How the Mirabal Sisters Helped Topple a Dictator"
+ },
+ {
+  "id": "his-018",
+  "category": "historia",
+  "difficulty": "experto",
+  "question": "¿Qué provincia cambió su nombre a «Hermanas Mirabal»?",
+  "options": [
+   "Salcedo",
+   "Moca",
+   "Puerto Plata",
+   "San Francisco de Macorís"
+  ],
+  "answerIndex": 0,
+  "explanation": "Salcedo, cuna de las hermanas, pasó a llamarse Hermanas Mirabal.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Teresa_Mirabal",
+  "sourceTitle": "Wikipedia — María Teresa Mirabal"
+ },
+ {
+  "id": "his-019",
+  "category": "historia",
+  "difficulty": "intermedio",
+  "question": "¿Qué cacique taíno se rebeló contra los españoles en la sierra de Bahoruco entre 1519 y 1533?",
+  "options": [
+   "Enriquillo",
+   "Caonabo",
+   "Guacanagarí",
+   "Hatuey"
+  ],
+  "answerIndex": 0,
+  "explanation": "Enriquillo encabezó la rebelión más conocida del Caribe temprano, desde las montañas de Bahoruco.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Enriquillo",
+  "sourceTitle": "Wikipedia — Enriquillo"
+ },
+ {
+  "id": "his-020",
+  "category": "historia",
+  "difficulty": "experto",
+  "question": "¿Cómo se llamaba antes el lago donde nació Enriquillo, que hoy lleva su nombre?",
+  "options": [
+   "Lago Jaragua",
+   "Lago Azuei",
+   "Laguna de Oviedo",
+   "Lago Maguana"
+  ],
+  "answerIndex": 0,
+  "explanation": "Enriquillo nació a orillas del Lago Jaragua, hoy Lago Enriquillo.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Enriquillo",
+  "sourceTitle": "Wikipedia — Enriquillo"
+ },
+ {
+  "id": "his-021",
+  "category": "historia",
+  "difficulty": "intermedio",
+  "question": "¿Cuál fue el primer asentamiento español estable de América, fundado en 1493 en la actual Puerto Plata?",
+  "options": [
+   "La Isabela",
+   "La Navidad",
+   "Concepción de La Vega",
+   "Santo Domingo"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Isabela, fundada por Colón en diciembre de 1493, fue el primer asentamiento y pueblo español estable.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/La_Isabela",
+  "sourceTitle": "Wikipedia — La Isabela"
+ },
+ {
+  "id": "his-022",
+  "category": "historia",
+  "difficulty": "intermedio",
+  "question": "¿Qué templo de Santo Domingo es la catedral más antigua de América?",
+  "options": [
+   "Catedral de Santa María la Menor",
+   "Basílica de la Altagracia",
+   "Iglesia de las Mercedes",
+   "Convento de los Dominicos"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Catedral de Santa María la Menor, construida entre 1514 y 1542, es la más antigua de América.",
+  "sourceUrl": "https://whc.unesco.org/ru/list/526",
+  "sourceTitle": "UNESCO — Colonial City of Santo Domingo"
+ },
+ {
+  "id": "his-023",
+  "category": "historia",
+  "difficulty": "experto",
+  "question": "¿Entre qué años se construyó el Alcázar de Colón?",
+  "options": [
+   "1510–1514",
+   "1492–1496",
+   "1540–1560",
+   "1600–1610"
+  ],
+  "answerIndex": 0,
+  "explanation": "El Alcázar de Colón, primer palacio fortificado europeo de América, se construyó entre 1510 y 1514.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Alc%C3%A1zar_de_Col%C3%B3n",
+  "sourceTitle": "Wikipedia — Alcázar de Colón"
+ },
+ {
+  "id": "his-024",
+  "category": "historia",
+  "difficulty": "intermedio",
+  "question": "¿En qué año la UNESCO declaró Patrimonio Mundial a la Ciudad Colonial de Santo Domingo?",
+  "options": [
+   "1990",
+   "1972",
+   "2001",
+   "2016"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Ciudad Colonial de Santo Domingo fue inscrita en 1990.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Dominican_Republic",
+  "sourceTitle": "Wikipedia — World Heritage Sites in the Dominican Republic"
+ },
+ {
+  "id": "his-025",
+  "category": "historia",
+  "difficulty": "experto",
+  "question": "¿Qué construcción es reconocida como la edificación militar europea más antigua de América?",
+  "options": [
+   "La Fortaleza Ozama",
+   "El Fuerte de San Felipe",
+   "La Puerta del Conde",
+   "El Castillo del Morro"
+  ],
+  "answerIndex": 0,
+  "explanation": "La Fortaleza Ozama es la construcción militar europea más antigua de las Américas.",
+  "sourceUrl": "https://www.cia.gov/the-world-factbook/about/archives/2024/countries/dominican-republic/images",
+  "sourceTitle": "CIA World Factbook — Dominican Republic (imágenes, 2024)"
+ },
+ {
+  "id": "his-026",
+  "category": "historia",
+  "difficulty": "intermedio",
+  "question": "¿Quién escribió la letra del Himno Nacional?",
+  "options": [
+   "Emilio Prud'Homme",
+   "José Reyes",
+   "Salomé Ureña",
+   "Pedro Henríquez Ureña"
+  ],
+  "answerIndex": 0,
+  "explanation": "La letra es de Emilio Prud'Homme y la música de José Rufino Reyes y Siancas.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/National_Anthem_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — National Anthem of the Dominican Republic"
+ },
+ {
+  "id": "his-027",
+  "category": "historia",
+  "difficulty": "experto",
+  "question": "¿En qué fecha se adoptó oficialmente por ley el Himno Nacional?",
+  "options": [
+   "30 de mayo de 1934",
+   "27 de febrero de 1844",
+   "17 de agosto de 1883",
+   "6 de noviembre de 1897"
+  ],
+  "answerIndex": 0,
+  "explanation": "Por problemas políticos, el himno no fue adoptado legalmente hasta el 30 de mayo de 1934.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/National_Anthem_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — National Anthem of the Dominican Republic"
+ },
+ {
+  "id": "his-028",
+  "category": "historia",
+  "difficulty": "intermedio",
+  "question": "¿Qué gentilicio usa el Himno Nacional en lugar de «dominicanos»?",
+  "options": [
+   "Quisqueyanos",
+   "Españoles",
+   "Antillanos",
+   "Caribeños"
+  ],
+  "answerIndex": 0,
+  "explanation": "El himno nunca dice «dominicanos»: usa el término poético «quisqueyanos».",
+  "sourceUrl": "https://en.wikipedia.org/wiki/National_Anthem_of_the_Dominican_Republic",
+  "sourceTitle": "Wikipedia — National Anthem of the Dominican Republic"
+ },
+ {
+  "id": "his-029",
+  "category": "historia",
+  "difficulty": "experto",
+  "question": "¿En qué fecha se interpretó por primera vez el Himno Nacional?",
+  "options": [
+   "17 de agosto de 1883",
+   "27 de febrero de 1844",
+   "30 de mayo de 1934",
+   "16 de agosto de 1863"
+  ],
+  "answerIndex": 0,
+  "explanation": "Se interpretó por primera vez en Santo Domingo el 17 de agosto de 1883, por el vigésimo aniversario de la Restauración.",
+  "sourceUrl": "https://www.oas.org/sap/peacefund/virtuallibrary/nationalanthems/dominicanrepublic.pdf",
+  "sourceTitle": "OEA — Himno Nacional de la República Dominicana"
+ },
+ {
+  "id": "his-030",
+  "category": "historia",
+  "difficulty": "experto",
+  "question": "¿Hasta qué año se extendió la Guerra de Independencia contra Haití?",
+  "options": [
+   "1856",
+   "1844",
+   "1849",
+   "1865"
+  ],
+  "answerIndex": 0,
+  "explanation": "La guerra comenzó el 27 de febrero de 1844 y terminó el 24 de enero de 1856.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dominican_War_of_Independence",
+  "sourceTitle": "Wikipedia — Dominican War of Independence"
+ },
+ {
+  "id": "his-031",
+  "category": "historia",
+  "difficulty": "intermedio",
+  "question": "¿Qué nombre le impuso Trujillo a la ciudad de Santo Domingo?",
+  "options": [
+   "Ciudad Trujillo",
+   "Ciudad Benefactor",
+   "Trujillópolis",
+   "San Rafael"
+  ],
+  "answerIndex": 0,
+  "explanation": "Trujillo renombró Santo Domingo como «Ciudad Trujillo».",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Baseball_in_Dominican_Republic",
+  "sourceTitle": "Wikipedia — Baseball in the Dominican Republic"
+ }
+]

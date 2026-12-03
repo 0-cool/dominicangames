@@ -13,6 +13,11 @@ Domingo, entre carros públicos, Sonatas mamey, la OMSA, guaguas, la platanera y
 **sin cuenta** (los invitados ponen su apodo en la tabla de récords) y las puntuaciones que entran en la tabla se
 verifican en el servidor. Ver [docs/EL_TAPON.md](docs/EL_TAPON.md).
 
+El tercero es **¿Qué tan dominicano eres?**: trivia de supervivencia sobre gastronomía, expresiones, música,
+deportes, geografía, tradiciones, vida cotidiana e historia (225 preguntas con explicación y fuente). Una respuesta
+incorrecta termina la partida; el servidor elige, baraja y puntúa cada pregunta. Se juega sin cuenta, en PC o
+celular. Ver [docs/QUE_TAN_DOMINICANO.md](docs/QUE_TAN_DOMINICANO.md).
+
 > Proyectos independientes. No están afiliados ni respaldados por Rockstar Games, Take-Two Interactive ni ninguna
 > institución pública. No contienen material de GTA. Todos los negocios del juego son ficticios.
 > Datos de mapa © colaboradores de OpenStreetMap (ODbL).
@@ -87,9 +92,13 @@ npm run admin:create -- tu@correo.com 'una-clave-larga' admin   # clave de 10+ c
 ```bash
 npm run db:backup                  # respaldo JSON de todas las tablas en backups/
 npm run db:migrate                 # aplica migraciones pendientes (respaldo automático previo)
+npm run db:rollback -- 0003_que_tan_dominicano        # revierte ¿Qué tan dominicano eres? (con respaldo)
 npm run db:rollback -- 0002_el_tapon                  # revierte El Tapón (con respaldo; las migraciones se deshacen de la más nueva a la más vieja)
 npm run db:rollback -- 0001_dominicangames_platform   # revierte la migración de la plataforma (con respaldo)
 ```
+
+La migración `0003_que_tan_dominicano` agrega el juego de trivia al catálogo, la tabla `trivia_questions` y la
+columna `arcade_runs.state`. No toca las partidas de los otros juegos.
 
 La migración `0002_el_tapon` agrega El Tapón al catálogo, la tabla `arcade_runs` (partidas y récords) y la opción
 “jugar sin cuenta” (`games.guest_play`). No toca las partidas de Santo Domingo Open World.
@@ -169,5 +178,3 @@ medidas: `npx tsx packages/tapon/scripts/export-assets.ts` (ver [docs/EL_TAPON_A
 
 Código y contenido original: © 2026 DominicanGames (definir licencia). Datos derivados de OpenStreetMap: ODbL 1.0.
 Tipografías: Inter, Unbounded y Anton (SIL OFL 1.1). Dependencias: ver `package-lock.json` (MIT / Apache-2.0 / OFL-1.1).
-#   d o m i n i c a n g a m e s  
- 

@@ -341,6 +341,30 @@ export const arcadeRuns = pgTable(
     startedAt: ts('started_at').notNull().defaultNow(),
     finishedAt: ts('finished_at'),
     verifiedAt: ts('verified_at'),
+    /** Server-side state of a run that is played turn by turn (¿Qué tan dominicano eres?: questions asked, shuffles…). */
+    state: jsonb('state').$type<Record<string, unknown> | null>(),
   },
   (t) => [index('arcade_runs_board_idx').on(t.gameId, t.status, t.score), index('arcade_runs_user_idx').on(t.userId, t.gameId), index('arcade_runs_ip_idx').on(t.ipHash, t.startedAt)],
+);
+
+/** ¿Qué tan dominicano eres? — question bank (seeded from games/que-tan-dominicano/questions.json, edited in Admin). */
+export const triviaQuestions = pgTable(
+  'trivia_questions',
+  {
+    id: varchar('id', { length: 40 }).primaryKey(),
+    category: varchar('category', { length: 24 }).notNull(),
+    difficulty: varchar('difficulty', { length: 12 }).notNull(),
+    question: text('question').notNull(),
+    /** Four options in canonical order; `answer_index` points at the right one. Shuffled per player at run time. */
+    options: jsonb('options').$type<string[]>().notNull(),
+    answerIndex: integer('answer_index').notNull(),
+    explanation: text('explanation').notNull(),
+    sourceUrl: varchar('source_url', { length: 500 }).notNull(),
+    sourceTitle: varchar('source_title', { length: 200 }).notNull(),
+    /** Inactive questions are never asked (questions are deactivated, not deleted, so past runs stay readable). */
+    active: boolean('active').notNull().default(true),
+    createdAt: ts('created_at').notNull().defaultNow(),
+    updatedAt: ts('updated_at').notNull().defaultNow(),
+  },
+  (t) => [index('trivia_questions_active_idx').on(t.active, t.difficulty)],
 );
