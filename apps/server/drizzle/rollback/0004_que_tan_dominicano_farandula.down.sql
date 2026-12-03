@@ -1,0 +1,5 @@
+-- Rollback of 0004_que_tan_dominicano_farandula (npm run db:rollback -- 0004_que_tan_dominicano_farandula).
+-- Restores the previous catalog text (only if it was not edited since) and deactivates the Farándula questions.
+UPDATE "games" SET "description" = 'Demuestra cuánto sabes de República Dominicana. Responde correctamente, supera tus propios récords y demuestra que eres un verdadero dominicano. Gastronomía, expresiones, música, deportes, geografía, tradiciones, vida cotidiana e historia: más de 200 preguntas con su explicación y su fuente. Juega gratis, con o sin cuenta.', "updated_at" = now()
+WHERE "id" = 'que-tan-dominicano' AND "description" = 'Demuestra cuánto sabes de República Dominicana. Responde correctamente, supera tus propios récords y demuestra que eres un verdadero dominicano. Gastronomía, expresiones, música, deportes, geografía, tradiciones, vida cotidiana, historia y farándula: más de 300 preguntas con su explicación y su fuente. Juega gratis, con o sin cuenta.';
+UPDATE "trivia_questions" SET "active" = false WHERE "category" = 'farandula';

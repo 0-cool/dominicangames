@@ -9,7 +9,7 @@ import { rollbackMigration } from '../src/db/maintenance.ts';
 import { TEST_DB } from './helpers.ts';
 
 /**
- * Migrations 0001 (DominicanGames platform), 0002 (El Tapón) and 0003 (¿Qué tan dominicano eres?) on a database that already has players:
+ * Migrations 0001 (DominicanGames platform), 0002 (El Tapón) 0003 (¿Qué tan dominicano eres?) and 0004 (its Farándula category) on a database that already has players:
  * up → down (newest first) → up.
  * Uses a scratch database; skipped when the test role cannot create databases.
  */
@@ -67,7 +67,7 @@ async function q<T extends pg.QueryResultRow>(sqlText: string, params: unknown[]
 
 const legacySave = { version: 1, player: { x: 10, y: 0, z: 20, heading: 45 }, vehicle: null, money: 1234, timeOfDay: 18, weather: 'rain', discoveredLandmarks: ['catedral', 'alcazar'], stats: { distanceWalked: 100, distanceDriven: 5000, playTimeSec: 900, topSpeedKmh: 95 }, savedAt: '2026-11-20T12:00:00.000Z' };
 
-describe('migrations 0001–0003', () => {
+describe('migrations 0001–0004', () => {
   it('preserves existing saves going up, rolls back cleanly and re-applies', async () => {
     if (!canRun) return;
     // ── 1. database as it was before DominicanGames, with a paying player and a save ──
@@ -99,6 +99,7 @@ describe('migrations 0001–0003', () => {
     expect((await q(`select id from games order by sort_order`)).map((r) => r.id)).toEqual(['santo-domingo-open-world', 'el-tapon', 'que-tan-dominicano', 'moto-rd', 'caribbean-racing', 'island-survival']);
     expect((await q(`select guest_play from games where id = 'que-tan-dominicano'`))[0]).toEqual({ guest_play: true });
     expect(await q(`select to_regclass('public.trivia_questions')::text as t`)).toEqual([{ t: 'trivia_questions' }]);
+    expect((await q<{ description: string }>(`select description from games where id = 'que-tan-dominicano'`))[0].description).toContain('farándula');
     expect((await q(`select guest_play from games where id = 'el-tapon'`))[0]).toEqual({ guest_play: true });
     expect((await q(`select count(*)::int n from announcements`))[0].n).toBe(1);
     expect((await q(`select avatar, show_in_rankings, locale from users where id = $1`, [u.id]))[0]).toEqual({ avatar: null, show_in_rankings: true, locale: 'es' });
@@ -108,7 +109,10 @@ describe('migrations 0001–0003', () => {
     await expect(q(`insert into player_saves (user_id, save_data) values ($1, '{}')`, [u.id])).rejects.toThrow();
 
     // ── 3. down (newest first: 0001 cannot be undone while 0002 is applied) ──
-    await expect(rollbackMigration(scratchUrl, '0001_dominicangames_platform')).rejects.toThrow(/0003_que_tan_dominicano/);
+    await expect(rollbackMigration(scratchUrl, '0001_dominicangames_platform')).rejects.toThrow(/0004_que_tan_dominicano_farandula/);
+    await expect(rollbackMigration(scratchUrl, '0003_que_tan_dominicano')).rejects.toThrow(/0004_que_tan_dominicano_farandula/);
+    await rollbackMigration(scratchUrl, '0004_que_tan_dominicano_farandula');
+    expect((await q<{ description: string }>(`select description from games where id = 'que-tan-dominicano'`))[0].description).not.toContain('farándula');
     await expect(rollbackMigration(scratchUrl, '0002_el_tapon')).rejects.toThrow(/0003_que_tan_dominicano/);
     // an El Tapón run must survive the trivia rollback
     await q(`insert into arcade_runs (game_id, seed, sim_version, secret_hash, status) values ('el-tapon', 1, 1, repeat('a', 64), 'saved')`);
@@ -136,6 +140,7 @@ describe('migrations 0001–0003', () => {
     expect(again[0]).toEqual({ game_id: 'santo-domingo-open-world', save_data: legacySave });
     expect((await q(`select id, guest_play from games where id = 'el-tapon'`))[0]).toEqual({ id: 'el-tapon', guest_play: true });
     expect((await q(`select id, guest_play from games where id = 'que-tan-dominicano'`))[0]).toEqual({ id: 'que-tan-dominicano', guest_play: true });
+    expect((await q<{ description: string }>(`select description from games where id = 'que-tan-dominicano'`))[0].description).toContain('farándula');
     expect(existsSync(backups)).toBe(true);
   });
 });

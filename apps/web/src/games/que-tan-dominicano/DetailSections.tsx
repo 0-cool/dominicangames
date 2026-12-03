@@ -19,6 +19,7 @@ const CATEGORY_TEXT: Record<(typeof TRIVIA_CATEGORIES)[number], string> = {
   tradiciones: 'Carnaval, Diablo Cojuelo, la Altagracia y los símbolos patrios.',
   vida_cotidiana: 'El colmado, el motoconcho, el zafacón y cómo se dicen las cosas.',
   historia: 'La Trinitaria, la Restauración, las Mirabal y la Ciudad Colonial.',
+  farandula: 'Apodos, premios Soberano, cine, Miss Universo, realities y las estrellas de aquí.',
 };
 
 const FAQ: [string, string][] = [
@@ -147,10 +148,10 @@ export default function TriviaDetailSections({ game }: { game: PublicGame }) {
 
       <section className="border-t border-white/[0.06] bg-ink-900/40 py-20" id="categorias">
         <div className="mx-auto max-w-[1240px] px-5 sm:px-8">
-          <SectionHeading eyebrow="Ocho categorías" title="De la cocina a la historia">
+          <SectionHeading eyebrow="Nueve categorías" title="De la cocina a la farándula">
             Preguntas al azar de todas las categorías, sin repetir ninguna en la misma partida.
           </SectionHeading>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {TRIVIA_CATEGORIES.map((c) => (
               <div key={c} className="card p-5" data-testid={`trivia-cat-${c}`}>
                 <CategoryIcon category={c} className="size-7 text-dg-blue-300" />

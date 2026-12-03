@@ -26,6 +26,7 @@ const TOTAL_RULES: { def: AchievementDef; key: string; need: number }[] = [
   { def: def('qtd_experto_cultura', 'Experto en cultura', 'Acierta 10 preguntas de nivel Experto (en total).', 'trophy', 30), key: 'expertCorrect', need: 10 },
   { def: def('qtd_sazon_dominicano', 'Sazón dominicano', 'Acierta 20 preguntas de Gastronomía (en total).', 'trophy', 25), key: 'cat_gastronomia', need: 20 },
   { def: def('qtd_historia_viva', 'Historia viva', 'Acierta 20 preguntas de Historia (en total).', 'landmark', 25), key: 'cat_historia', need: 20 },
+  { def: def('qtd_farandulero', 'Farandulero', 'Acierta 20 preguntas de Farándula (en total).', 'star', 25), key: 'cat_farandula', need: 20 },
   { def: def('qtd_melomano', 'Melómano', 'Acierta 20 preguntas de Música (en total).', 'star', 25), key: 'cat_musica', need: 20 },
 ];
 const RECORD = def('qtd_el_que_mas_sabe', 'El que más sabe', 'Supera tu propio récord de puntos.', 'crown', 20);

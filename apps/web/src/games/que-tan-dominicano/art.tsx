@@ -151,6 +151,14 @@ export function CategoryIcon({ category, className }: { category: TriviaCategory
             <circle cx="16.5" cy="17.5" r="1.6" {...P} />
           </>
         );
+      case 'farandula': // microphone with a star
+        return (
+          <>
+            <rect x="9" y="3" width="6" height="10" rx="3" {...P} />
+            <path d="M6 11a6 6 0 0 0 12 0M12 17v4M9 21h6" {...P} />
+            <path d="M19.5 3.5l.6 1.3 1.4.2-1 1 .2 1.4-1.2-.7-1.2.7.2-1.4-1-1 1.4-.2z" {...P} strokeWidth={1.2} />
+          </>
+        );
       case 'historia': // colonial arch and columns
         return (
           <>

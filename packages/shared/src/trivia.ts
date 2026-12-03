@@ -7,7 +7,7 @@ import { z } from 'zod';
  */
 export const TRIVIA_GAME_ID = 'que-tan-dominicano';
 
-export const TRIVIA_CATEGORIES = ['gastronomia', 'expresiones', 'musica', 'deportes', 'geografia', 'tradiciones', 'vida_cotidiana', 'historia'] as const;
+export const TRIVIA_CATEGORIES = ['gastronomia', 'expresiones', 'musica', 'deportes', 'geografia', 'tradiciones', 'vida_cotidiana', 'historia', 'farandula'] as const;
 export type TriviaCategory = (typeof TRIVIA_CATEGORIES)[number];
 
 export const TRIVIA_CATEGORY_LABELS: Record<TriviaCategory, string> = {
@@ -19,6 +19,7 @@ export const TRIVIA_CATEGORY_LABELS: Record<TriviaCategory, string> = {
   tradiciones: 'Tradiciones',
   vida_cotidiana: 'Vida cotidiana',
   historia: 'Historia',
+  farandula: 'Farándula',
 };
 
 export const TRIVIA_DIFFICULTIES = ['facil', 'intermedio', 'experto'] as const;

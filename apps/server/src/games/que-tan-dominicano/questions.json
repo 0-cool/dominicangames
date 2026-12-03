@@ -848,6 +848,326 @@
   "sourceTitle": "Wikipedia — Dominican Spanish"
  },
  {
+  "id": "exp-027",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "Si un dominicano dice que se está «comiendo un cable», ¿qué le pasa?",
+  "options": [
+   "Está sin dinero",
+   "Tiene mucha hambre",
+   "Está aburrido",
+   "Está enfermo"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Comerse un cable» es estar tan apretado de dinero que no puedes salir ni gastar.",
+  "sourceUrl": "https://www.diariolibre.com/estilos/buena-vida/expresiones-aplatanadas-que-solo-entendemos-los-dominicanos-BH12153354",
+  "sourceTitle": "Diario Libre — Expresiones aplatanadas que solo entendemos los dominicanos"
+ },
+ {
+  "id": "exp-028",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "¿Qué significa quedarse «con el moño hecho»?",
+  "options": [
+   "Arreglarse para salir y que cancelen el plan",
+   "Ir a la peluquería",
+   "Ganar un concurso de belleza",
+   "Casarse"
+  ],
+  "answerIndex": 0,
+  "explanation": "Es haberse preparado para salir y que el plan se caiga a última hora.",
+  "sourceUrl": "https://www.diariolibre.com/estilos/buena-vida/expresiones-aplatanadas-que-solo-entendemos-los-dominicanos-BH12153354",
+  "sourceTitle": "Diario Libre — Expresiones aplatanadas que solo entendemos los dominicanos"
+ },
+ {
+  "id": "exp-029",
+  "category": "expresiones",
+  "difficulty": "facil",
+  "question": "Si alguien te dice «dame lu'», ¿qué te pide?",
+  "options": [
+   "Que le expliques qué está pasando",
+   "Que prendas la luz",
+   "Que le prestes dinero",
+   "Que te vayas"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Dame luz» es pedir información; no tiene nada que ver con la electricidad.",
+  "sourceUrl": "https://www.diariolibre.com/estilos/buena-vida/expresiones-aplatanadas-que-solo-entendemos-los-dominicanos-BH12153354",
+  "sourceTitle": "Diario Libre — Expresiones aplatanadas que solo entendemos los dominicanos"
+ },
+ {
+  "id": "exp-030",
+  "category": "expresiones",
+  "difficulty": "facil",
+  "question": "¿Qué te están pidiendo con un «bájale algo»?",
+  "options": [
+   "Que no exageres",
+   "Que bajes el volumen",
+   "Que bajes de peso",
+   "Que te bajes de la guagua"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Bájale algo» se dice para que alguien deje de exagerar su cuento.",
+  "sourceUrl": "https://www.diariolibre.com/estilos/buena-vida/expresiones-aplatanadas-que-solo-entendemos-los-dominicanos-BH12153354",
+  "sourceTitle": "Diario Libre — Expresiones aplatanadas que solo entendemos los dominicanos"
+ },
+ {
+  "id": "exp-031",
+  "category": "expresiones",
+  "difficulty": "experto",
+  "question": "¿Qué significa «soltar a alguien en banda»?",
+  "options": [
+   "Cortar todo contacto con esa persona",
+   "Invitarlo a una fiesta",
+   "Prestarle dinero",
+   "Ponerlo en una orquesta"
+  ],
+  "answerIndex": 0,
+  "explanation": "Es dejar de hablarle a alguien, por la razón que sea.",
+  "sourceUrl": "https://www.diariolibre.com/estilos/buena-vida/expresiones-aplatanadas-que-solo-entendemos-los-dominicanos-BH12153354",
+  "sourceTitle": "Diario Libre — Expresiones aplatanadas que solo entendemos los dominicanos"
+ },
+ {
+  "id": "exp-032",
+  "category": "expresiones",
+  "difficulty": "experto",
+  "question": "¿Qué es «dar cotorra»?",
+  "options": [
+   "Tratar de enamorar a alguien con palabras",
+   "Hablar mal de alguien",
+   "Regalar un loro",
+   "Gritar en una fiesta"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Dar cotorra» es conquistar con palabras, a veces recitando canciones o poemas.",
+  "sourceUrl": "https://www.diariolibre.com/estilos/buena-vida/expresiones-aplatanadas-que-solo-entendemos-los-dominicanos-BH12153354",
+  "sourceTitle": "Diario Libre — Expresiones aplatanadas que solo entendemos los dominicanos"
+ },
+ {
+  "id": "exp-033",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "Si alguien te «da cuerda», ¿qué está haciendo?",
+  "options": [
+   "Provocándote para que te enojes",
+   "Ayudándote a hacer ejercicio",
+   "Dándote ánimo",
+   "Prestándote un reloj"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Dar cuerda» es molestar a alguien sabiendo exactamente qué decir para enfadarlo.",
+  "sourceUrl": "https://www.diariolibre.com/estilos/buena-vida/expresiones-aplatanadas-que-solo-entendemos-los-dominicanos-BH12153354",
+  "sourceTitle": "Diario Libre — Expresiones aplatanadas que solo entendemos los dominicanos"
+ },
+ {
+  "id": "exp-034",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "¿Cómo es alguien que anda «como chivo sin ley»?",
+  "options": [
+   "Se cree por encima de todas las reglas",
+   "Está perdido",
+   "Es muy tímido",
+   "Come de todo"
+  ],
+  "answerIndex": 0,
+  "explanation": "Se dice de quien se salta las leyes de tránsito, las filas y las normas.",
+  "sourceUrl": "https://www.diariolibre.com/estilos/buena-vida/expresiones-aplatanadas-que-solo-entendemos-los-dominicanos-BH12153354",
+  "sourceTitle": "Diario Libre — Expresiones aplatanadas que solo entendemos los dominicanos"
+ },
+ {
+  "id": "exp-035",
+  "category": "expresiones",
+  "difficulty": "facil",
+  "question": "En la República Dominicana, ser «pariguayo» es uno de los peores insultos. ¿Qué es un pariguayo?",
+  "options": [
+   "Alguien bobo que no sabe bailar",
+   "Alguien muy fiestero",
+   "Un buen bailarín",
+   "Un turista"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Pariguayo» se dice del bobo o vergonzoso, sobre todo del que no sabe bailar.",
+  "sourceUrl": "https://www.semana.com/turismo/articulo/tips-para-viajeros-el-particular-lexico-en-republica-dominicana/202437/",
+  "sourceTitle": "Semana — El particular léxico en República Dominicana"
+ },
+ {
+  "id": "exp-036",
+  "category": "expresiones",
+  "difficulty": "experto",
+  "question": "Según la explicación más difundida, ¿de qué expresión inglesa viene «pariguayo»?",
+  "options": [
+   "«Party watcher» (el que mira la fiesta)",
+   "«Paradise way»",
+   "«Party guy»",
+   "«Pair of wire»"
+  ],
+  "answerIndex": 0,
+  "explanation": "Se dice que viene de «party watcher»: los que miraban la fiesta sin bailar.",
+  "sourceUrl": "https://revistas.apl.org.pe/index.php/boletinapl/article/download/140/101",
+  "sourceTitle": "Academia Peruana de la Lengua — Presentación del Diccionario del español dominicano"
+ },
+ {
+  "id": "exp-037",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "¿Qué es un «tabaná»?",
+  "options": [
+   "Una bofetada",
+   "Un tambor pequeño",
+   "Un tipo de pan",
+   "Un sombrero"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Tabaná» es una bofetada.",
+  "sourceUrl": "https://www.semana.com/turismo/articulo/tips-para-viajeros-el-particular-lexico-en-republica-dominicana/202437/",
+  "sourceTitle": "Semana — El particular léxico en República Dominicana"
+ },
+ {
+  "id": "exp-038",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "Si alguien tiene un «jumo», ¿cómo está?",
+  "options": [
+   "Muy borracho",
+   "Muy cansado",
+   "Muy enamorado",
+   "Muy enfermo"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Jumo» es llegar al límite de la borrachera.",
+  "sourceUrl": "https://www.semana.com/turismo/articulo/tips-para-viajeros-el-particular-lexico-en-republica-dominicana/202437/",
+  "sourceTitle": "Semana — El particular léxico en República Dominicana"
+ },
+ {
+  "id": "exp-039",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "¿Qué significa «de chepa»?",
+  "options": [
+   "Por pura suerte o casualidad",
+   "Con mucho esfuerzo",
+   "A escondidas",
+   "Sin dinero"
+  ],
+  "answerIndex": 0,
+  "explanation": "En RD, «chepa» es la casualidad o la buena suerte.",
+  "sourceUrl": "https://www.elcaribe.com.do/opiniones/la-peculiar-jerga-criolla-y-2/",
+  "sourceTitle": "El Caribe — La peculiar jerga criolla"
+ },
+ {
+  "id": "exp-040",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "¿Qué es el «fucú»?",
+  "options": [
+   "La mala suerte",
+   "Un baile típico",
+   "Un plato de yuca",
+   "Un insecto"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Fucú» es la mala suerte; se dice incluso que los huesos de Colón tienen fucú.",
+  "sourceUrl": "https://www.semana.com/turismo/articulo/tips-para-viajeros-el-particular-lexico-en-republica-dominicana/202437/",
+  "sourceTitle": "Semana — El particular léxico en República Dominicana"
+ },
+ {
+  "id": "exp-041",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "¿Qué es un «chichí»?",
+  "options": [
+   "Un bebé",
+   "Un perro pequeño",
+   "Un dulce de coco",
+   "Un pajarito"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Chichí» es un bebé.",
+  "sourceUrl": "https://www.semana.com/turismo/articulo/tips-para-viajeros-el-particular-lexico-en-republica-dominicana/202437/",
+  "sourceTitle": "Semana — El particular léxico en República Dominicana"
+ },
+ {
+  "id": "exp-042",
+  "category": "expresiones",
+  "difficulty": "experto",
+  "question": "¿Qué es un «macuteo»?",
+  "options": [
+   "Un soborno",
+   "Un tipo de mochila",
+   "Un baile",
+   "Una siesta"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Macuteo» es un soborno.",
+  "sourceUrl": "https://www.semana.com/turismo/articulo/tips-para-viajeros-el-particular-lexico-en-republica-dominicana/202437/",
+  "sourceTitle": "Semana — El particular léxico en República Dominicana"
+ },
+ {
+  "id": "exp-043",
+  "category": "expresiones",
+  "difficulty": "experto",
+  "question": "Si «chin» es poco y «chin-chin» es menos, ¿qué es todavía menos?",
+  "options": [
+   "Chililín",
+   "Chinchón",
+   "Chinola",
+   "Chinchilla"
+  ],
+  "answerIndex": 0,
+  "explanation": "Chin es muy poco, chin-chin mucho menos y chililín, menos todavía.",
+  "sourceUrl": "https://www.elcaribe.com.do/opiniones/la-peculiar-jerga-criolla-y-2/",
+  "sourceTitle": "El Caribe — La peculiar jerga criolla"
+ },
+ {
+  "id": "exp-044",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "Si alguien «ta en olla», ¿cómo está?",
+  "options": [
+   "Sin dinero",
+   "Cocinando",
+   "Enfermo",
+   "Enamorado"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Ta en olla» es no tener dinero; lo contrario es «ta buchú».",
+  "sourceUrl": "https://www.elcaribe.com.do/opiniones/la-peculiar-jerga-criolla-y-2/",
+  "sourceTitle": "El Caribe — La peculiar jerga criolla"
+ },
+ {
+  "id": "exp-045",
+  "category": "expresiones",
+  "difficulty": "intermedio",
+  "question": "¿Qué es un «bojote»?",
+  "options": [
+   "Una gran cantidad",
+   "Un golpe",
+   "Un mentiroso",
+   "Un pan"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Bojote» es una gran cantidad de algo.",
+  "sourceUrl": "https://www.elcaribe.com.do/opiniones/la-peculiar-jerga-criolla-y-2/",
+  "sourceTitle": "El Caribe — La peculiar jerga criolla"
+ },
+ {
+  "id": "exp-046",
+  "category": "expresiones",
+  "difficulty": "experto",
+  "question": "¿Qué hace alguien que se «quilla»?",
+  "options": [
+   "Se ofende",
+   "Se ríe",
+   "Se duerme",
+   "Se pierde"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Quillarse» es ofenderse.",
+  "sourceUrl": "https://www.semana.com/turismo/articulo/tips-para-viajeros-el-particular-lexico-en-republica-dominicana/202437/",
+  "sourceTitle": "Semana — El particular léxico en República Dominicana"
+ },
+ {
   "id": "mus-001",
   "category": "musica",
   "difficulty": "facil",
@@ -1806,6 +2126,118 @@
   "explanation": "Con Ortiz, Boston ganó en 2004 su primera Serie Mundial en 86 años.",
   "sourceUrl": "https://en.wikipedia.org/wiki/Baseball_in_Dominican_Republic",
   "sourceTitle": "Wikipedia — Baseball in the Dominican Republic"
+ },
+ {
+  "id": "dep-031",
+  "category": "deportes",
+  "difficulty": "facil",
+  "question": "¿Cómo le dicen a David Ortiz?",
+  "options": [
+   "Big Papi",
+   "Big Sexy",
+   "La Guagua",
+   "El Bebo"
+  ],
+  "answerIndex": 0,
+  "explanation": "David Ortiz es «Big Papi».",
+  "sourceUrl": "https://elnuevodiario.com.do/presidentes-y-politicos-cuales-son-sus-apodos-ii/",
+  "sourceTitle": "El Nuevo Diario — ¿Cuáles son sus apodos?"
+ },
+ {
+  "id": "dep-032",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿A qué lanzador dominicano le dicen «Big Sexy»?",
+  "options": [
+   "Bartolo Colón",
+   "Pedro Martínez",
+   "Juan Marichal",
+   "José Lima"
+  ],
+  "answerIndex": 0,
+  "explanation": "Bartolo Colón es «El Big Sexy».",
+  "sourceUrl": "https://elnuevodiario.com.do/presidentes-y-politicos-cuales-son-sus-apodos-ii/",
+  "sourceTitle": "El Nuevo Diario — ¿Cuáles son sus apodos?"
+ },
+ {
+  "id": "dep-033",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿A qué pelotero apodaban «La Guagua»?",
+  "options": [
+   "Miguel Tejada",
+   "Sammy Sosa",
+   "Luis Polonia",
+   "Adrián Beltré"
+  ],
+  "answerIndex": 0,
+  "explanation": "Miguel Tejada es «La Guagua».",
+  "sourceUrl": "https://elnuevodiario.com.do/presidentes-y-politicos-cuales-son-sus-apodos-ii/",
+  "sourceTitle": "El Nuevo Diario — ¿Cuáles son sus apodos?"
+ },
+ {
+  "id": "dep-034",
+  "category": "deportes",
+  "difficulty": "experto",
+  "question": "¿A quién le dicen «La Tormenta de Don Gregorio»?",
+  "options": [
+   "Vladimir Guerrero",
+   "Felipe Alou",
+   "Manny Mota",
+   "Rafael Devers"
+  ],
+  "answerIndex": 0,
+  "explanation": "Vladimir Guerrero padre es «La Tormenta de Don Gregorio».",
+  "sourceUrl": "https://elnuevodiario.com.do/presidentes-y-politicos-cuales-son-sus-apodos-ii/",
+  "sourceTitle": "El Nuevo Diario — ¿Cuáles son sus apodos?"
+ },
+ {
+  "id": "dep-035",
+  "category": "deportes",
+  "difficulty": "experto",
+  "question": "¿Qué pelotero era «La Hormiga Atómica»?",
+  "options": [
+   "Luis Polonia",
+   "Rafael Furcal",
+   "Tony Fernández",
+   "César Gerónimo"
+  ],
+  "answerIndex": 0,
+  "explanation": "Luis Polonia es «La Hormiga Atómica».",
+  "sourceUrl": "https://elnuevodiario.com.do/presidentes-y-politicos-cuales-son-sus-apodos-ii/",
+  "sourceTitle": "El Nuevo Diario — ¿Cuáles son sus apodos?"
+ },
+ {
+  "id": "dep-036",
+  "category": "deportes",
+  "difficulty": "experto",
+  "question": "¿Cuál es el apodo de Juan Marichal entre los dominicanos?",
+  "options": [
+   "Manico",
+   "El Chory",
+   "Mabí",
+   "Guayubín"
+  ],
+  "answerIndex": 0,
+  "explanation": "A Juan Marichal le dicen «Manico».",
+  "sourceUrl": "https://elnuevodiario.com.do/presidentes-y-politicos-cuales-son-sus-apodos-ii/",
+  "sourceTitle": "El Nuevo Diario — ¿Cuáles son sus apodos?"
+ },
+ {
+  "id": "dep-037",
+  "category": "deportes",
+  "difficulty": "intermedio",
+  "question": "¿A qué estrella de las Grandes Ligas le dicen «El Bebo»?",
+  "options": [
+   "Fernando Tatis Jr.",
+   "Juan Soto",
+   "Vladimir Guerrero Jr.",
+   "Rafael Devers"
+  ],
+  "answerIndex": 0,
+  "explanation": "Fernando Tatis Jr. es «El Bebo».",
+  "sourceUrl": "https://elnuevodiario.com.do/presidentes-y-politicos-cuales-son-sus-apodos-ii/",
+  "sourceTitle": "El Nuevo Diario — ¿Cuáles son sus apodos?"
  },
  {
   "id": "geo-001",
@@ -3104,6 +3536,70 @@
   "sourceTitle": "Wikipedia — Dominican Republic cuisine"
  },
  {
+  "id": "vid-027",
+  "category": "vida_cotidiana",
+  "difficulty": "intermedio",
+  "question": "Si un dominicano te dice que llega «ahorita», ¿qué puedes esperar?",
+  "options": [
+   "Que tarde más de lo que parece",
+   "Que llegue en ese mismo segundo",
+   "Que no vaya a llegar nunca",
+   "Que llegue mañana temprano"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Ahorita» parece un ahora más corto, pero resulta más tardío.",
+  "sourceUrl": "https://www.elcaribe.com.do/opiniones/el-peculiar-lexico-que-identifica-los-dominicanos-2/",
+  "sourceTitle": "El Caribe — El peculiar léxico que identifica a los dominicanos"
+ },
+ {
+  "id": "vid-028",
+  "category": "vida_cotidiana",
+  "difficulty": "intermedio",
+  "question": "Si te piden «acotejar» la sala, ¿qué hay que hacer?",
+  "options": [
+   "Acomodarla y ordenarla",
+   "Pintarla",
+   "Barrerla con agua",
+   "Cerrarla con llave"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Acotejar» es acomodar.",
+  "sourceUrl": "https://www.elcaribe.com.do/opiniones/el-peculiar-lexico-que-identifica-los-dominicanos-2/",
+  "sourceTitle": "El Caribe — El peculiar léxico que identifica a los dominicanos"
+ },
+ {
+  "id": "vid-029",
+  "category": "vida_cotidiana",
+  "difficulty": "intermedio",
+  "question": "¿Qué es una «trompá»?",
+  "options": [
+   "Un puñetazo",
+   "Una trompeta",
+   "Un merengue lento",
+   "Un vaso de jugo"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Trompá» es un puñetazo, parecido a un «tabaná».",
+  "sourceUrl": "https://www.elcaribe.com.do/opiniones/el-peculiar-lexico-que-identifica-los-dominicanos-2/",
+  "sourceTitle": "El Caribe — El peculiar léxico que identifica a los dominicanos"
+ },
+ {
+  "id": "vid-030",
+  "category": "vida_cotidiana",
+  "difficulty": "experto",
+  "question": "Según una explicación popular, ¿de dónde viene la palabra «zafacón»?",
+  "options": [
+   "De una campaña de reciclaje en inglés llamada «Save a Can»",
+   "Del taíno «zafakón», cesta",
+   "Del francés «sac à con»",
+   "Del nombre de un alcalde"
+  ],
+  "answerIndex": 0,
+  "explanation": "La explicación popular dice que viene de «Save a Can», una campaña de reciclaje.",
+  "sourceUrl": "https://www.listenandlearn.org/blog/?p=4493",
+  "sourceTitle": "Listen & Learn — Dominican slang"
+ },
+ {
   "id": "his-001",
   "category": "historia",
   "difficulty": "facil",
@@ -3598,5 +4094,1093 @@
   "explanation": "Trujillo renombró Santo Domingo como «Ciudad Trujillo».",
   "sourceUrl": "https://en.wikipedia.org/wiki/Baseball_in_Dominican_Republic",
   "sourceTitle": "Wikipedia — Baseball in the Dominican Republic"
+ },
+ {
+  "id": "far-001",
+  "category": "farandula",
+  "difficulty": "facil",
+  "question": "¿En qué estadio de Nueva York fue Romeo Santos, en 2014, el primer artista latino en presentarse en concierto?",
+  "options": [
+   "Yankee Stadium",
+   "Madison Square Garden",
+   "Citi Field",
+   "Barclays Center"
+  ],
+  "answerIndex": 0,
+  "explanation": "En julio de 2014 Romeo Santos encabezó dos conciertos en el Yankee Stadium, el primer artista latino en hacerlo en ese estadio.",
+  "sourceUrl": "https://www.mlb.com/es/yankees/news/los-yankees-recibiran-al-bachatero-romeo-santos/c-82536012",
+  "sourceTitle": "MLB.com — Los Yankees recibirán al bachatero Romeo Santos"
+ },
+ {
+  "id": "far-002",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Cuántos conciertos dio Romeo Santos en el Yankee Stadium en julio de 2014?",
+  "options": [
+   "Dos",
+   "Uno",
+   "Tres",
+   "Cinco"
+  ],
+  "answerIndex": 0,
+  "explanation": "Fueron dos conciertos, el 11 y el 12 de julio de 2014.",
+  "sourceUrl": "https://www.mlb.com/es/yankees/news/los-yankees-recibiran-al-bachatero-romeo-santos/c-82536012",
+  "sourceTitle": "MLB.com — Los Yankees recibirán al bachatero Romeo Santos"
+ },
+ {
+  "id": "far-003",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "En 2019 Romeo Santos encabezó el MetLife Stadium. Según el estadio, ese concierto fue…",
+  "options": [
+   "El de mayor recaudación de su historia",
+   "El más corto de su historia",
+   "El primero transmitido por televisión",
+   "El primero con entrada gratis"
+  ],
+  "answerIndex": 0,
+  "explanation": "El MetLife informó que fue el concierto de mayor recaudación en la historia del estadio, récord que tenía U2.",
+  "sourceUrl": "https://amp.cnn.com/cnn/2019/09/22/entertainment/romeo-santos-metlife-stadium-trnd",
+  "sourceTitle": "CNN — Romeo Santos makes history at MetLife Stadium"
+ },
+ {
+  "id": "far-004",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Cómo se llamaban antes los Premios Soberano?",
+  "options": [
+   "Premios Casandra",
+   "Premios Lo Nuestro",
+   "Premios Quisqueya",
+   "Premios El Gordo"
+  ],
+  "answerIndex": 0,
+  "explanation": "Los Premios Soberano nacieron en 1985 como Premios Casandra.",
+  "sourceUrl": "https://eldia.com.do/historia-de-los-premios-soberano/",
+  "sourceTitle": "El Día — Historia de los Premios Soberano"
+ },
+ {
+  "id": "far-005",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "¿En qué año se entregaron por primera vez los Premios Casandra?",
+  "options": [
+   "1985",
+   "1970",
+   "1995",
+   "2003"
+  ],
+  "answerIndex": 0,
+  "explanation": "La primera ceremonia se celebró el 15 de abril de 1985 en el cine teatro Olimpia.",
+  "sourceUrl": "https://eldia.com.do/historia-de-los-premios-soberano/",
+  "sourceTitle": "El Día — Historia de los Premios Soberano"
+ },
+ {
+  "id": "far-006",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿A quién honraba el nombre «Premios Casandra»?",
+  "options": [
+   "A la folclorista Casandra Damirón",
+   "A una telenovela de los 80",
+   "A la primera Miss República Dominicana",
+   "A una emisora de radio"
+  ],
+  "answerIndex": 0,
+  "explanation": "Honraban a Casandra Damirón, conocida como «La Soberana de la Canción».",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Soberano_Awards",
+  "sourceTitle": "Wikipedia — Soberano Awards"
+ },
+ {
+  "id": "far-007",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Qué asociación entrega los Premios Soberano?",
+  "options": [
+   "Acroarte (Asociación de Cronistas de Arte)",
+   "El Ministerio de Cultura",
+   "La Academia Dominicana de la Lengua",
+   "La Asociación de Hoteles"
+  ],
+  "answerIndex": 0,
+  "explanation": "Los premios los entrega Acroarte, la Asociación de Cronistas de Arte.",
+  "sourceUrl": "https://eldia.com.do/historia-de-los-premios-soberano/",
+  "sourceTitle": "El Día — Historia de los Premios Soberano"
+ },
+ {
+  "id": "far-008",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "¿En qué año pasaron a llamarse Premios Soberano?",
+  "options": [
+   "2012",
+   "2000",
+   "2008",
+   "2018"
+  ],
+  "answerIndex": 0,
+  "explanation": "En 2012 cambiaron de nombre tras una disputa con la familia de Casandra Damirón.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Soberano_Awards",
+  "sourceTitle": "Wikipedia — Soberano Awards"
+ },
+ {
+  "id": "far-009",
+  "category": "farandula",
+  "difficulty": "facil",
+  "question": "¿Cómo se llama el máximo galardón de los Premios Soberano?",
+  "options": [
+   "Gran Soberano",
+   "Soberano de Oro",
+   "Gran Casandra",
+   "Premio Acroarte"
+  ],
+  "answerIndex": 0,
+  "explanation": "El Gran Soberano es el máximo galardón, a una trayectoria de excelencia.",
+  "sourceUrl": "https://eldia.com.do/historia-de-los-premios-soberano/",
+  "sourceTitle": "El Día — Historia de los Premios Soberano"
+ },
+ {
+  "id": "far-010",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "¿Cómo se llamaba la gala de nominaciones que se hacía un mes antes de los Premios Casandra?",
+  "options": [
+   "El Casandrita",
+   "El Soberanito",
+   "La Precasandra",
+   "La Noche de las Velas"
+  ],
+  "answerIndex": 0,
+  "explanation": "Un mes antes de la premiación se hacía una gala de nominaciones llamada «El Casandrita».",
+  "sourceUrl": "https://www.elcaribe.com.do/gente/tbtcaribe/tbtcaribe-un-recorrido-por-la-historia-de-los-ganadores-del-gran-soberano/",
+  "sourceTitle": "El Caribe — Historia de los ganadores del Gran Soberano"
+ },
+ {
+  "id": "far-011",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "¿Quién recibió el Gran Soberano en la séptima entrega de los Casandra, en 1991?",
+  "options": [
+   "Juan Luis Guerra y 4.40",
+   "Johnny Ventura",
+   "Milly Quezada",
+   "Wilfrido Vargas"
+  ],
+  "answerIndex": 0,
+  "explanation": "En 1991 Acroarte otorgó su máximo galardón a Juan Luis Guerra y su grupo 4.40.",
+  "sourceUrl": "https://www.elcaribe.com.do/gente/cultura/zona-retro/juan-luis-guerra-y-4-40-se-alzaron-como-los-grandes-ganadores-en-los-premios-casandra-en-1991/",
+  "sourceTitle": "El Caribe — Juan Luis Guerra y 4-40 en los Casandra 1991"
+ },
+ {
+  "id": "far-012",
+  "category": "farandula",
+  "difficulty": "facil",
+  "question": "¿Quién se convirtió en 2025 en la primera persona de origen dominicano en ganar un Óscar?",
+  "options": [
+   "Zoe Saldaña",
+   "Dania Ramírez",
+   "Manny Pérez",
+   "Michelle Rodríguez"
+  ],
+  "answerIndex": 0,
+  "explanation": "El presidente Abinader la felicitó por ser la primera dominicana en ganar un Óscar.",
+  "sourceUrl": "https://www.yahoo.com/news/zoe-salda-oscar-reminds-dominicans-231919982.html",
+  "sourceTitle": "AP — Zoe Saldaña’s Oscar reminds Dominicans of Miss Universe"
+ },
+ {
+  "id": "far-013",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Por qué película ganó Zoe Saldaña el Óscar a mejor actriz de reparto?",
+  "options": [
+   "Emilia Pérez",
+   "Avatar",
+   "Guardianes de la Galaxia",
+   "Star Trek"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ganó por interpretar a la abogada Rita Castro en «Emilia Pérez».",
+  "sourceUrl": "https://www.yahoo.com/news/zoe-salda-oscar-reminds-dominicans-231919982.html",
+  "sourceTitle": "AP — Zoe Saldaña’s Oscar reminds Dominicans of Miss Universe"
+ },
+ {
+  "id": "far-014",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Qué premio dominicano recibió Zoe Saldaña en la edición 40 de los Premios Soberano?",
+  "options": [
+   "El Gran Soberano",
+   "Un Casandrita de honor",
+   "El premio a Revelación",
+   "Mejor actriz de telenovela"
+  ],
+  "answerIndex": 0,
+  "explanation": "En la 40.ª edición, Zoe Saldaña recibió el Gran Soberano, el máximo galardón.",
+  "sourceUrl": "https://eldia.com.do/zoe-saldana-vistio-de-dominicano-en-premios-soberano/",
+  "sourceTitle": "El Día — Zoe Saldaña en su gran noche de Premios Soberano"
+ },
+ {
+  "id": "far-015",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "Cuando vivió de niña en República Dominicana, ¿qué estudió Zoe Saldaña en Santo Domingo?",
+  "options": [
+   "Danza",
+   "Medicina",
+   "Béisbol",
+   "Cocina"
+  ],
+  "answerIndex": 0,
+  "explanation": "Estudió danza (ballet, jazz y baile latino) en la academia ECOS Espacio de Danza de Santo Domingo.",
+  "sourceUrl": "https://blackpast.org/african-american-history/zoe-saldana-1978",
+  "sourceTitle": "BlackPast — Zoë Saldaña (1978- )"
+ },
+ {
+  "id": "far-016",
+  "category": "farandula",
+  "difficulty": "facil",
+  "question": "¿Quién es la única dominicana coronada Miss Universo?",
+  "options": [
+   "Amelia Vega",
+   "Clarissa Molina",
+   "Nashla Bogaert",
+   "Dania Ramírez"
+  ],
+  "answerIndex": 0,
+  "explanation": "Amelia Vega ganó Miss Universo y fue la primera de la República Dominicana.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Amelia_Vega",
+  "sourceTitle": "Wikipedia — Amelia Vega"
+ },
+ {
+  "id": "far-017",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿En qué año ganó Amelia Vega Miss Universo?",
+  "options": [
+   "2003",
+   "1998",
+   "2008",
+   "2012"
+  ],
+  "answerIndex": 0,
+  "explanation": "Fue coronada Miss Universo 2003, en Panamá.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Amelia_Vega",
+  "sourceTitle": "Wikipedia — Amelia Vega"
+ },
+ {
+  "id": "far-018",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "¿Cuántos años tenía Amelia Vega cuando ganó Miss Universo?",
+  "options": [
+   "18",
+   "16",
+   "21",
+   "24"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ganó con 18 años, la más joven desde 1994.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Amelia_Vega",
+  "sourceTitle": "Wikipedia — Amelia Vega"
+ },
+ {
+  "id": "far-019",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Con qué jugador de la NBA está casada Amelia Vega?",
+  "options": [
+   "Al Horford",
+   "Karl-Anthony Towns",
+   "Francisco García",
+   "Charlie Villanueva"
+  ],
+  "answerIndex": 0,
+  "explanation": "Amelia Vega se casó con el dominicano Al Horford en 2011.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Amelia_Vega",
+  "sourceTitle": "Wikipedia — Amelia Vega"
+ },
+ {
+  "id": "far-020",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "Amelia Vega y Al Horford se casaron en secreto en la Nochebuena de 2011. ¿En casa de quién?",
+  "options": [
+   "De Juan Luis Guerra, tío de Amelia",
+   "De Romeo Santos",
+   "De Oscar de la Renta",
+   "De Johnny Ventura"
+  ],
+  "answerIndex": 0,
+  "explanation": "La boda fue en la residencia de Juan Luis Guerra y su esposa Nora Vega, tíos de Amelia.",
+  "sourceUrl": "https://www.eluniverso.com/2011/12/25/1/1379/amelia-vega-caso-secreto-un-astro-nba.html",
+  "sourceTitle": "El Universo (AP) — Amelia Vega se casó en secreto con un astro de la NBA"
+ },
+ {
+  "id": "far-021",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "En 2024, Amelia Vega celebró que su esposo Al Horford se convirtió en el primer dominicano en…",
+  "options": [
+   "Ganar un campeonato de la NBA",
+   "Jugar en la NBA",
+   "Ser elegido MVP",
+   "Jugar unas Olimpiadas"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ella lo celebró así: el primer campeón dominicano de la NBA y la primera Miss Universo dominicana.",
+  "sourceUrl": "https://www.hola.com/us-es/celebrities/20240625701528/amelia-vega-al-horford-orgullo-republica-dominicana-triunfos/",
+  "sourceTitle": "¡Hola! — Amelia Vega y Al Horford llenan de orgullo a RD"
+ },
+ {
+  "id": "far-022",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Qué película dominicana es la que más gente ha llevado al cine, unos 775,000 espectadores?",
+  "options": [
+   "Perico Ripiao (2003)",
+   "Lotoman (2011)",
+   "Sanky Panky (2007)",
+   "Qué León (2018)"
+  ],
+  "answerIndex": 0,
+  "explanation": "Perico Ripiao, de Ángel Muñiz, encabeza la lista con una asistencia estimada de 775,000 personas.",
+  "sourceUrl": "https://revistamercado.do/actualidad/las-10-peliculas-dominicanas-que-mas-gente-llevaron-al-cine-el-ranking-de-perico-ripiao-a-lotoman/",
+  "sourceTitle": "Revista Mercado — Las 10 películas dominicanas más taquilleras"
+ },
+ {
+  "id": "far-023",
+  "category": "farandula",
+  "difficulty": "facil",
+  "question": "¿Qué dúo de humoristas protagonizó la película «Lotoman» (2011)?",
+  "options": [
+   "Raymond Pozo y Miguel Céspedes",
+   "Fausto Mata y Aquiles Correa",
+   "Freddy Beras-Goico y Boruga",
+   "Jochy Santos y Roberto Ángel Salcedo"
+  ],
+  "answerIndex": 0,
+  "explanation": "Lotoman, de Archie López, la protagonizaron «los reyes del humor», Raymond y Miguel.",
+  "sourceUrl": "https://www.diariodigital.com.do/2011/08/23/teleantillas-concluye-su-ciclo-de-cine-dominicano-con-lotoman.html",
+  "sourceTitle": "Diario Digital — Lotoman"
+ },
+ {
+  "id": "far-024",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿De qué trata «Lotoman»?",
+  "options": [
+   "De dos hermanos a los que les cambia la vida al ganarse la lotería",
+   "De tres presos que se escapan de la cárcel",
+   "De un hombre que se va a vivir a Nueva York",
+   "De un joven que trabaja en un resort"
+  ],
+  "answerIndex": 0,
+  "explanation": "Modesto y Manuel, criados como hermanos, ven su vida cambiar al ganar la lotería.",
+  "sourceUrl": "https://revistamercado.do/actualidad/las-10-peliculas-dominicanas-que-mas-gente-llevaron-al-cine-el-ranking-de-perico-ripiao-a-lotoman/",
+  "sourceTitle": "Revista Mercado — Las 10 películas dominicanas más taquilleras"
+ },
+ {
+  "id": "far-025",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿De qué trata «Perico Ripiao» (2003)?",
+  "options": [
+   "De tres hombres que escapan de la cárcel para reunirse con sus familias",
+   "De un concurso de acordeonistas",
+   "De un loro que habla",
+   "De dos hermanos que ganan la lotería"
+  ],
+  "answerIndex": 0,
+  "explanation": "La película sigue a tres presos que escapan; su banda sonora usa güira, tambora y acordeón.",
+  "sourceUrl": "https://revistamercado.do/actualidad/las-10-peliculas-dominicanas-que-mas-gente-llevaron-al-cine-el-ranking-de-perico-ripiao-a-lotoman/",
+  "sourceTitle": "Revista Mercado — Las 10 películas dominicanas más taquilleras"
+ },
+ {
+  "id": "far-026",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "¿Cómo se llama el personaje que se va a Nueva York en «Nueba Yol» (1995)?",
+  "options": [
+   "Balbuena",
+   "Genaro",
+   "Modesto",
+   "Cristiano"
+  ],
+  "answerIndex": 0,
+  "explanation": "En «Nueba Yol: ¡Por fin llegó Balbuena!», Balbuena emigra a Nueva York buscando oportunidades.",
+  "sourceUrl": "https://revistamercado.do/actualidad/las-10-peliculas-dominicanas-que-mas-gente-llevaron-al-cine-el-ranking-de-perico-ripiao-a-lotoman/",
+  "sourceTitle": "Revista Mercado — Las 10 películas dominicanas más taquilleras"
+ },
+ {
+  "id": "far-027",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "¿Quién interpretó a Balbuena en «Nueba Yol»?",
+  "options": [
+   "Luisito Martí",
+   "Fausto Mata",
+   "Raymond Pozo",
+   "Miguel Céspedes"
+  ],
+  "answerIndex": 0,
+  "explanation": "Luisito Martí protagonizó Nueba Yol, y Balbuena se volvió un personaje icónico.",
+  "sourceUrl": "https://revistamercado.do/actualidad/las-10-peliculas-dominicanas-que-mas-gente-llevaron-al-cine-el-ranking-de-perico-ripiao-a-lotoman/",
+  "sourceTitle": "Revista Mercado — Las 10 películas dominicanas más taquilleras"
+ },
+ {
+  "id": "far-028",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Qué película de 2007, protagonizada por Fausto Mata, trata de un joven que consigue trabajo en un resort turístico?",
+  "options": [
+   "Sanky Panky",
+   "Lotoman",
+   "Vamos de robo",
+   "Tubérculo Gourmet"
+  ],
+  "answerIndex": 0,
+  "explanation": "En Sanky Panky, Genaro consigue trabajo en un resort; la historia juega con las relaciones entre dominicanos y turistas.",
+  "sourceUrl": "https://revistamercado.do/actualidad/las-10-peliculas-dominicanas-que-mas-gente-llevaron-al-cine-el-ranking-de-perico-ripiao-a-lotoman/",
+  "sourceTitle": "Revista Mercado — Las 10 películas dominicanas más taquilleras"
+ },
+ {
+  "id": "far-029",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "¿Qué comedia de 2018 con Clarissa Molina y Ozuna se estrenó a la vez en RD y Puerto Rico?",
+  "options": [
+   "Qué León",
+   "Sanky Panky",
+   "Colao",
+   "Perico Ripiao"
+  ],
+  "answerIndex": 0,
+  "explanation": "Qué León, dirigida por Frank Perozo, se estrenó al mismo tiempo en República Dominicana y Puerto Rico.",
+  "sourceUrl": "https://revistamercado.do/actualidad/las-10-peliculas-dominicanas-que-mas-gente-llevaron-al-cine-el-ranking-de-perico-ripiao-a-lotoman/",
+  "sourceTitle": "Revista Mercado — Las 10 películas dominicanas más taquilleras"
+ },
+ {
+  "id": "far-030",
+  "category": "farandula",
+  "difficulty": "facil",
+  "question": "¿Cuál era el apodo de Johnny Ventura?",
+  "options": [
+   "El Caballo Mayor",
+   "El Mayimbe",
+   "El Torito",
+   "El Galán"
+  ],
+  "answerIndex": 0,
+  "explanation": "Johnny Ventura era conocido cariñosamente como «El Caballo Mayor».",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Johnny_Ventura",
+  "sourceTitle": "Wikipedia — Johnny Ventura"
+ },
+ {
+  "id": "far-031",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Qué cargo político ocupó Johnny Ventura de 1998 a 2002?",
+  "options": [
+   "Alcalde (síndico) de Santo Domingo",
+   "Ministro de Cultura",
+   "Senador por Santiago",
+   "Vicepresidente de la República"
+  ],
+  "answerIndex": 0,
+  "explanation": "El merenguero fue alcalde de Santo Domingo de 1998 a 2002.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Johnny_Ventura",
+  "sourceTitle": "Wikipedia — Johnny Ventura"
+ },
+ {
+  "id": "far-032",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Cuál de estos éxitos es de Johnny Ventura?",
+  "options": [
+   "Patacón pisao",
+   "Ojalá que llueva café",
+   "Dominicano soy",
+   "Stand by Me"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Patacón pisao», «El elevador» y «Merenguero hasta la tambora» están entre sus clásicos.",
+  "sourceUrl": "https://www.rollingstone.com/music/music-latin/johnny-ventura-dead-obit-1203832/",
+  "sourceTitle": "Rolling Stone — Johnny Ventura"
+ },
+ {
+  "id": "far-033",
+  "category": "farandula",
+  "difficulty": "facil",
+  "question": "¿A quién le dicen «El Mayimbe»?",
+  "options": [
+   "Fernando Villalona",
+   "Johnny Ventura",
+   "Sergio Vargas",
+   "Eddy Herrera"
+  ],
+  "answerIndex": 0,
+  "explanation": "Fernando Villalona es conocido como «El Mayimbe» del merengue.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Fernando_Villalona",
+  "sourceTitle": "Wikipedia — Fernando Villalona"
+ },
+ {
+  "id": "far-034",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Qué merengue de Fernando Villalona es un himno al orgullo de ser dominicano?",
+  "options": [
+   "Dominicano soy",
+   "Patacón pisao",
+   "Ojalá que llueva café",
+   "Caña Brava"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Dominicano soy» resalta el orgullo de haber nacido en la isla.",
+  "sourceUrl": "https://eldia.com.do/artistas-dominicanos-que-han-cantado-a-la-patria/",
+  "sourceTitle": "El Día — Artistas dominicanos que han cantado a la patria"
+ },
+ {
+  "id": "far-035",
+  "category": "farandula",
+  "difficulty": "facil",
+  "question": "¿A quién llaman «La Reina del Merengue»?",
+  "options": [
+   "Milly Quezada",
+   "Fefita La Grande",
+   "Belkis Concepción",
+   "Olga Tañón"
+  ],
+  "answerIndex": 0,
+  "explanation": "Milly Quezada es conocida como «La Reina del Merengue».",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Milly_Quezada",
+  "sourceTitle": "Wikipedia — Milly Quezada"
+ },
+ {
+  "id": "far-036",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "¿Dónde surgió en 1976 el grupo Milly, Jocelyn y Los Vecinos?",
+  "options": [
+   "En Nueva York",
+   "En Santiago",
+   "En Puerto Rico",
+   "En Miami"
+  ],
+  "answerIndex": 0,
+  "explanation": "El grupo nació en Nueva York en 1976 y abrió espacio a las mujeres en el merengue.",
+  "sourceUrl": "https://revistamercado.do/lifestyle/experiencias/las-10-orquestas-dominicanas-que-lanzaron-a-los-cantantes-mas-famosos-de-la-musica-tropical/",
+  "sourceTitle": "Revista Mercado — 10 orquestas que formaron estrellas del merengue"
+ },
+ {
+  "id": "far-037",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Quién es conocido como «El Príncipe de la Bachata»?",
+  "options": [
+   "Frank Reyes",
+   "Romeo Santos",
+   "Raulín Rodríguez",
+   "Anthony Santos"
+  ],
+  "answerIndex": 0,
+  "explanation": "Frank Reyes es «El Príncipe de la Bachata».",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Frank_Reyes",
+  "sourceTitle": "Wikipedia — Frank Reyes"
+ },
+ {
+  "id": "far-038",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "Según su biografía, ¿dónde trabajaba Frank Reyes cuando lo descubrió un cazatalentos?",
+  "options": [
+   "En una tienda de comestibles",
+   "En una guagua",
+   "En una barbería",
+   "En un estadio"
+  ],
+  "answerIndex": 0,
+  "explanation": "Lo descubrieron mientras trabajaba en una tienda de comestibles; grabó su primer disco una semana después.",
+  "sourceUrl": "https://shazam.com/en-us/artist/frank-reyes/303334",
+  "sourceTitle": "Shazam — Frank Reyes (biografía)"
+ },
+ {
+  "id": "far-039",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Cuál es el apodo de Héctor Acosta?",
+  "options": [
+   "El Torito",
+   "El Galán",
+   "El Mayimbe",
+   "El Chiquitito"
+  ],
+  "answerIndex": 0,
+  "explanation": "Héctor Acosta es «El Torito».",
+  "sourceUrl": "https://elnuevodiario.com.do/presidentes-y-politicos-cuales-son-sus-apodos-ii/",
+  "sourceTitle": "El Nuevo Diario — ¿Cuáles son sus apodos?"
+ },
+ {
+  "id": "far-040",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Cuál es el apodo de Eddy Herrera?",
+  "options": [
+   "El Galán",
+   "El Torito",
+   "El Negrito de Villa",
+   "El Magistrado"
+  ],
+  "answerIndex": 0,
+  "explanation": "A Eddy Herrera le dicen «El Galán».",
+  "sourceUrl": "https://elnuevodiario.com.do/presidentes-y-politicos-cuales-son-sus-apodos-ii/",
+  "sourceTitle": "El Nuevo Diario — ¿Cuáles son sus apodos?"
+ },
+ {
+  "id": "far-041",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "¿A qué merenguero le dicen «El Negrito de Villa»?",
+  "options": [
+   "Sergio Vargas",
+   "Wilfrido Vargas",
+   "Fernando Villalona",
+   "Eddy Herrera"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sergio Vargas es «El Negrito de Villa».",
+  "sourceUrl": "https://elnuevodiario.com.do/presidentes-y-politicos-cuales-son-sus-apodos-ii/",
+  "sourceTitle": "El Nuevo Diario — ¿Cuáles son sus apodos?"
+ },
+ {
+  "id": "far-042",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "¿A quién le dicen «El Papá de la Bachata»?",
+  "options": [
+   "Luis Segura",
+   "Frank Reyes",
+   "Anthony Santos",
+   "Leonardo Paniagua"
+  ],
+  "answerIndex": 0,
+  "explanation": "Luis Segura es conocido como «El Papá de la Bachata».",
+  "sourceUrl": "https://elnuevodiario.com.do/presidentes-y-politicos-cuales-son-sus-apodos-ii/",
+  "sourceTitle": "El Nuevo Diario — ¿Cuáles son sus apodos?"
+ },
+ {
+  "id": "far-043",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿A qué presentadora y cantante apodan «La Diva»?",
+  "options": [
+   "Milagros Germán",
+   "Milly Quezada",
+   "Charytín",
+   "Pamela Sued"
+  ],
+  "answerIndex": 0,
+  "explanation": "Milagros Germán es «La Diva».",
+  "sourceUrl": "https://elnuevodiario.com.do/presidentes-y-politicos-cuales-son-sus-apodos-ii/",
+  "sourceTitle": "El Nuevo Diario — ¿Cuáles son sus apodos?"
+ },
+ {
+  "id": "far-044",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿A qué actor y humorista le dicen «Boruga»?",
+  "options": [
+   "Felipe Polanco",
+   "Raymond Pozo",
+   "Fausto Mata",
+   "Cuquín Victoria"
+  ],
+  "answerIndex": 0,
+  "explanation": "Felipe Polanco es «Boruga», compañero de Freddy Beras-Goico.",
+  "sourceUrl": "https://elnuevodiario.com.do/presidentes-y-politicos-cuales-son-sus-apodos-ii/",
+  "sourceTitle": "El Nuevo Diario — ¿Cuáles son sus apodos?"
+ },
+ {
+  "id": "far-045",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Qué programa semanal de Freddy Beras-Goico se hizo famoso por ayudar a gente necesitada?",
+  "options": [
+   "El Gordo de la Semana",
+   "Sábado Extraordinario",
+   "Divertido con Jochy",
+   "Esta noche Mariasela"
+  ],
+  "answerIndex": 0,
+  "explanation": "Desde «El Gordo de la Semana» y su fundación, Freddy hacía labor social.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Freddy_Beras-Goico",
+  "sourceTitle": "Wikipedia — Freddy Beras-Goico"
+ },
+ {
+  "id": "far-046",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "¿Cómo se llamaba el programa nocturno que Freddy Beras-Goico lanzó en 1987?",
+  "options": [
+   "Punto Final",
+   "Con Freddy y Punto",
+   "El Show del Mediodía",
+   "No hay 2 sin 3"
+  ],
+  "answerIndex": 0,
+  "explanation": "En 1987 sacó al aire «Punto Final», para una audiencia más adulta.",
+  "sourceUrl": "https://www.elcaribe.com.do/sin-categoria/los-padres-risa/",
+  "sourceTitle": "El Caribe — Los padres de la risa"
+ },
+ {
+  "id": "far-047",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Qué se nombró en Santo Domingo en honor a Freddy Beras-Goico?",
+  "options": [
+   "Una estación del metro",
+   "Un estadio de béisbol",
+   "El aeropuerto",
+   "Un puerto"
+  ],
+  "answerIndex": 0,
+  "explanation": "Una estación del metro de Santo Domingo lleva su nombre.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Freddy_Beras-Goico",
+  "sourceTitle": "Wikipedia — Freddy Beras-Goico"
+ },
+ {
+  "id": "far-048",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "En «La escuelota» de Punto Final, ¿qué personaje famoso hacía Boruga?",
+  "options": [
+   "Elvin Vinicio Raposo",
+   "Balbuena",
+   "Modesto",
+   "El Diablo Cojuelo"
+  ],
+  "answerIndex": 0,
+  "explanation": "Su personaje más recordado fue Elvin Vinicio Raposo, en «La escuelota».",
+  "sourceUrl": "https://www.elcaribe.com.do/sin-categoria/los-padres-risa/",
+  "sourceTitle": "El Caribe — Los padres de la risa"
+ },
+ {
+  "id": "far-049",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿En qué ciudad nació el diseñador Oscar de la Renta?",
+  "options": [
+   "Santo Domingo",
+   "Santiago",
+   "La Romana",
+   "Puerto Plata"
+  ],
+  "answerIndex": 0,
+  "explanation": "Óscar Arístides Renta Fiallo nació en Santo Domingo.",
+  "sourceUrl": "https://tv.apple.com/gb/person/oscar-de-la-renta/umc.cpc.5kewq8ek4ofgz7153bexzi6wb",
+  "sourceTitle": "Apple TV — Oscar de la Renta (biografía)"
+ },
+ {
+  "id": "far-050",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "¿Para qué casa de moda francesa diseñó Oscar de la Renta la alta costura entre 1993 y 2002?",
+  "options": [
+   "Balmain",
+   "Chanel",
+   "Dior",
+   "Givenchy"
+  ],
+  "answerIndex": 0,
+  "explanation": "Diseñó la alta costura de Balmain y fue el primer dominicano en diseñar para una casa francesa.",
+  "sourceUrl": "https://jamaicans.com/?p=158766",
+  "sourceTitle": "Jamaicans.com — Oscar de la Renta"
+ },
+ {
+  "id": "far-051",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Qué clásico de Ben E. King convirtió Prince Royce en bachata en 2010?",
+  "options": [
+   "Stand by Me",
+   "My Girl",
+   "Lean on Me",
+   "Unchained Melody"
+  ],
+  "answerIndex": 0,
+  "explanation": "Su primer sencillo fue una versión en bachata de «Stand by Me».",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Prince_Royce_(album)",
+  "sourceTitle": "Wikipedia — Prince Royce (álbum)"
+ },
+ {
+  "id": "far-052",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "En los Latin Grammy de 2011, Prince Royce cantó «Stand by Me» junto a…",
+  "options": [
+   "Ben E. King",
+   "Juan Luis Guerra",
+   "Marc Anthony",
+   "Romeo Santos"
+  ],
+  "answerIndex": 0,
+  "explanation": "En la ceremonia la cantó junto a Ben E. King, su intérprete original.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Prince_Royce",
+  "sourceTitle": "Wikipedia — Prince Royce"
+ },
+ {
+  "id": "far-053",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿De qué ciudad dominicana es Natti Natasha?",
+  "options": [
+   "Santiago de los Caballeros",
+   "Santo Domingo",
+   "San Pedro de Macorís",
+   "Puerto Plata"
+  ],
+  "answerIndex": 0,
+  "explanation": "Natalia Gutiérrez Batista, Natti Natasha, es de Santiago de los Caballeros.",
+  "sourceUrl": "https://hellomusictheory.com/?p=2533993",
+  "sourceTitle": "Hello Music Theory — Famous Dominican singers"
+ },
+ {
+  "id": "far-054",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Con quién cantó Natti Natasha su gran éxito «Criminal» (2017)?",
+  "options": [
+   "Ozuna",
+   "Bad Bunny",
+   "Daddy Yankee",
+   "Romeo Santos"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Criminal», con Ozuna, fue su gran despegue en 2017.",
+  "sourceUrl": "https://hellomusictheory.com/?p=2533993",
+  "sourceTitle": "Hello Music Theory — Famous Dominican singers"
+ },
+ {
+  "id": "far-055",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "El nombre de Cardi B viene de su apodo de niña. ¿Cuál era?",
+  "options": [
+   "Bacardi",
+   "Cardiología",
+   "Cardinal",
+   "Ricardi"
+  ],
+  "answerIndex": 0,
+  "explanation": "De niña le decían «Bacardi»; de ahí salió Cardi B.",
+  "sourceUrl": "https://buenamusica.com/cardi-b/biografia",
+  "sourceTitle": "BuenaMusica — ¿Quién es Cardi B?"
+ },
+ {
+  "id": "far-056",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "Cardi B, hija de padre dominicano, fue la primera mujer solista en ganar el Grammy a…",
+  "options": [
+   "Mejor álbum de rap",
+   "Mejor artista nuevo",
+   "Canción del año",
+   "Mejor video musical"
+  ],
+  "answerIndex": 0,
+  "explanation": "En 2019 fue la primera rapera solista en ganar el Grammy a mejor álbum de rap.",
+  "sourceUrl": "https://www.britannica.com/biography/Cardi-B",
+  "sourceTitle": "Britannica — Cardi B"
+ },
+ {
+  "id": "far-057",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Dónde nació El Alfa, «El Jefe» del dembow?",
+  "options": [
+   "Bajos de Haina",
+   "Santiago",
+   "La Romana",
+   "Puerto Plata"
+  ],
+  "answerIndex": 0,
+  "explanation": "Emanuel Herrera Batista nació en Bajos de Haina, San Cristóbal.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/El_Alfa",
+  "sourceTitle": "Wikipedia — El Alfa"
+ },
+ {
+  "id": "far-058",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "¿Cuál fue el primer lanzamiento de El Alfa como solista, en 2009?",
+  "options": [
+   "Coche Bomba",
+   "Singapur",
+   "Coronao Now",
+   "Ando Loco"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Coche Bomba» (2009) lo dio a conocer en la escena urbana dominicana.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/El_Alfa",
+  "sourceTitle": "Wikipedia — El Alfa"
+ },
+ {
+  "id": "far-059",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "¿Qué canción de 2006, de Los Ando Locos, desató la fiebre del dembow?",
+  "options": [
+   "Ando Loco",
+   "Coche Bomba",
+   "Pomposo",
+   "Singapur"
+  ],
+  "answerIndex": 0,
+  "explanation": "En 2006 el tema «Ando Loco» lanzó al dembow al frenesí que vendría.",
+  "sourceUrl": "https://tidal.com/magazine/article/the-rise-of-dominican-dembow",
+  "sourceTitle": "TIDAL — The Rise of Dominican Dembow"
+ },
+ {
+  "id": "far-060",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Qué concurso de canto ganó la dominicana Martha Heredia en 2009?",
+  "options": [
+   "Latin American Idol",
+   "La Voz Kids",
+   "Objetivo Fama",
+   "Nuestra Belleza Latina"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ganó la cuarta y última temporada de Latin American Idol.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Martha_Heredia",
+  "sourceTitle": "Wikipedia — Martha Heredia"
+ },
+ {
+  "id": "far-061",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "¿Con qué apodo se conoce a Martha Heredia?",
+  "options": [
+   "La Baby",
+   "La Diva",
+   "La Reina",
+   "La Soberana"
+  ],
+  "answerIndex": 0,
+  "explanation": "Martha Heredia también es conocida como «La Baby».",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Martha_Heredia",
+  "sourceTitle": "Wikipedia — Martha Heredia"
+ },
+ {
+  "id": "far-062",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Quién produce el reality «La Casa de Alofoke»?",
+  "options": [
+   "Santiago Matías",
+   "Roberto Ángel Salcedo",
+   "Jochy Santos",
+   "Raymond Pozo"
+  ],
+  "answerIndex": 0,
+  "explanation": "Es una producción de Santiago Matías, Alofoke.",
+  "sourceUrl": "https://www.hola.com/us/entertainment/20250819850809/la-casa-de-alofoke-dominican-reality-show/",
+  "sourceTitle": "¡Hola! USA — La Casa de Alofoke"
+ },
+ {
+  "id": "far-063",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Cómo vota el público en «La Casa de Alofoke»?",
+  "options": [
+   "Con Super Chats de YouTube",
+   "Por mensaje de texto",
+   "Por llamadas telefónicas",
+   "Con boletos de lotería"
+  ],
+  "answerIndex": 0,
+  "explanation": "Los votos llegan a través de los «Super Chats» de YouTube.",
+  "sourceUrl": "https://www.hola.com/us/entertainment/20250819850809/la-casa-de-alofoke-dominican-reality-show/",
+  "sourceTitle": "¡Hola! USA — La Casa de Alofoke"
+ },
+ {
+  "id": "far-064",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "¿Qué récord Guinness logró «La Casa de Alofoke 2»?",
+  "options": [
+   "La transmisión más larga de un reality en YouTube",
+   "El reality con más participantes",
+   "La final con más votos del mundo",
+   "El programa con más patrocinadores"
+  ],
+  "answerIndex": 0,
+  "explanation": "Mantuvo 916 horas de transmisión ininterrumpida durante 38 días.",
+  "sourceUrl": "https://ensegundos.do/2025/11/28/la-casa-de-alofoke-2-concluye-con-records-de-audiencia-y-la-victoria-de-la-fruta",
+  "sourceTitle": "En Segundos — La Casa de Alofoke 2 concluye con récords"
+ },
+ {
+  "id": "far-065",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Quién ganó «La Casa de Alofoke 2»?",
+  "options": [
+   "La Fruta",
+   "Gracie Bon",
+   "El Alfa",
+   "Alofoke"
+  ],
+  "answerIndex": 0,
+  "explanation": "El ganador de la segunda temporada fue «La Fruta».",
+  "sourceUrl": "https://ensegundos.do/2025/11/28/la-casa-de-alofoke-2-concluye-con-records-de-audiencia-y-la-victoria-de-la-fruta",
+  "sourceTitle": "En Segundos — La Casa de Alofoke 2 concluye con récords"
+ },
+ {
+  "id": "far-066",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "¿Qué premio ofrecía la primera «Casa de Alofoke» al ganador?",
+  "options": [
+   "Un millón de pesos y un Mercedes-Benz",
+   "Una casa en Punta Cana",
+   "Un contrato con Univision",
+   "Diez millones de pesos"
+  ],
+  "answerIndex": 0,
+  "explanation": "El premio era un millón de pesos y un Mercedes-Benz del año.",
+  "sourceUrl": "https://deultimominuto.net/entretenimiento/la-casa-de-alofoke/la-casa-de-alofoke-un-millon/",
+  "sourceTitle": "De Último Minuto — La Casa de Alofoke alcanza el millón"
+ },
+ {
+  "id": "far-067",
+  "category": "farandula",
+  "difficulty": "experto",
+  "question": "Tras los Latin Grammy de 2024, ¿con cuántos premios empató Juan Luis Guerra el récord de Residente?",
+  "options": [
+   "29",
+   "12",
+   "18",
+   "40"
+  ],
+  "answerIndex": 0,
+  "explanation": "Con sus cuatro premios de 2024 llegó a 29 Latin Grammy, empatado con Residente.",
+  "sourceUrl": "https://hitsdailydouble.com/news&id=343679",
+  "sourceTitle": "HITS Daily Double — Juan Luis Guerra leads Latin Grammy winners"
+ },
+ {
+  "id": "far-068",
+  "category": "farandula",
+  "difficulty": "intermedio",
+  "question": "¿Qué álbum de Juan Luis Guerra ganó Álbum del Año en los Latin Grammy 2024?",
+  "options": [
+   "Radio Güira",
+   "Bachata Rosa",
+   "Ojalá que llueva café",
+   "Fogaraté"
+  ],
+  "answerIndex": 0,
+  "explanation": "«Radio Güira» ganó Álbum del Año, y «Mambo 23» Grabación del Año.",
+  "sourceUrl": "https://hitsdailydouble.com/news&id=343679",
+  "sourceTitle": "HITS Daily Double — Juan Luis Guerra leads Latin Grammy winners"
  }
 ]

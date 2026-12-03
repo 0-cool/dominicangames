@@ -39,7 +39,7 @@ test.describe('¿Qué tan dominicano eres?', () => {
     await page.goto('/juegos/que-tan-dominicano');
     await expect(page.getByTestId('game-detail')).toHaveAttribute('data-game', 'que-tan-dominicano');
     await expect(page.getByTestId('game-play')).toHaveAttribute('href', PLAY);
-    for (const c of ['gastronomia', 'expresiones', 'musica', 'deportes', 'geografia', 'tradiciones', 'vida_cotidiana', 'historia']) await expect(page.getByTestId(`trivia-cat-${c}`)).toBeVisible();
+    for (const c of ['gastronomia', 'expresiones', 'musica', 'deportes', 'geografia', 'tradiciones', 'vida_cotidiana', 'historia', 'farandula']) await expect(page.getByTestId(`trivia-cat-${c}`)).toBeVisible();
     await expect(page.getByTestId('trivia-records')).toBeVisible();
     await page.goto('/juegos');
     await expect(page.getByTestId('play-que-tan-dominicano')).toHaveAttribute('href', PLAY);

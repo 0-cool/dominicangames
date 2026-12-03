@@ -14,7 +14,7 @@ Domingo, entre carros públicos, Sonatas mamey, la OMSA, guaguas, la platanera y
 verifican en el servidor. Ver [docs/EL_TAPON.md](docs/EL_TAPON.md).
 
 El tercero es **¿Qué tan dominicano eres?**: trivia de supervivencia sobre gastronomía, expresiones, música,
-deportes, geografía, tradiciones, vida cotidiana e historia (225 preguntas con explicación y fuente). Una respuesta
+deportes, geografía, tradiciones, vida cotidiana, historia y farándula (324 preguntas con explicación y fuente). Una respuesta
 incorrecta termina la partida; el servidor elige, baraja y puntúa cada pregunta. Se juega sin cuenta, en PC o
 celular. Ver [docs/QUE_TAN_DOMINICANO.md](docs/QUE_TAN_DOMINICANO.md).
 
@@ -92,6 +92,7 @@ npm run admin:create -- tu@correo.com 'una-clave-larga' admin   # clave de 10+ c
 ```bash
 npm run db:backup                  # respaldo JSON de todas las tablas en backups/
 npm run db:migrate                 # aplica migraciones pendientes (respaldo automático previo)
+npm run db:rollback -- 0004_que_tan_dominicano_farandula  # quita la categoría Farándula (con respaldo)
 npm run db:rollback -- 0003_que_tan_dominicano        # revierte ¿Qué tan dominicano eres? (con respaldo)
 npm run db:rollback -- 0002_el_tapon                  # revierte El Tapón (con respaldo; las migraciones se deshacen de la más nueva a la más vieja)
 npm run db:rollback -- 0001_dominicangames_platform   # revierte la migración de la plataforma (con respaldo)
