@@ -33,7 +33,7 @@ export async function setup(overrides: Record<string, string> = {}, opts: { trun
   await runMigrations(TEST_DB);
   const { db, pool } = createDb(TEST_DB);
   // The catalog (games) and the seeded announcement come from the migration and are kept between runs.
-  if (opts.truncate !== false) await db.execute(sql`TRUNCATE users, sessions, email_tokens, payments, webhook_events, game_access, player_saves, mission_progress, game_settings, game_sessions, user_achievements, arcade_runs, audit_logs, error_logs, support_tickets, login_attempts, dev_emails CASCADE`);
+  if (opts.truncate !== false) await db.execute(sql`TRUNCATE users, sessions, email_tokens, payments, webhook_events, game_access, player_saves, mission_progress, game_settings, game_sessions, user_achievements, arcade_runs, moto_garages, audit_logs, error_logs, support_tickets, login_attempts, dev_emails CASCADE`);
   const built = await buildApp(cfg, { db, products: opts.products });
   return { ...built, db, cfg, done: async () => { await built.app.close(); await pool.end(); } };
 }

@@ -10,10 +10,11 @@ test.describe('DominicanGames public site', () => {
     // featured game: the real launch route
     await expect(page.getByTestId('featured-game')).toContainText('Santo Domingo Open World');
     await expect(page.getByTestId('featured-play')).toHaveAttribute('href', /\/registro\?next=%2Fjugar|\/jugar/);
-    // catalog: one playable title, three clearly labelled concepts that cannot be played
+    // catalog: playable titles and the clearly labelled concepts that cannot be played
     const grid = page.getByTestId('catalog-grid');
     await expect(grid.getByTestId('play-santo-domingo-open-world')).toBeVisible();
-    for (const id of ['moto-rd', 'caribbean-racing', 'island-survival']) {
+    await expect(grid.getByTestId('play-moto-rd')).toBeVisible();
+    for (const id of ['caribbean-racing', 'island-survival']) {
       const card = page.getByTestId(`game-card-${id}`);
       await expect(card).toContainText('Próximamente');
       await expect(card.getByTestId(`play-${id}`)).toHaveCount(0);
@@ -31,7 +32,7 @@ test.describe('DominicanGames public site', () => {
     await expect(page.getByTestId('game-detail')).toHaveAttribute('data-game', 'santo-domingo-open-world');
     await expect(page.getByTestId('game-play')).toBeVisible();
     await expect(page.getByText('Mundo abierto · Conducción · Aventura').first()).toBeVisible();
-    await page.goto('/juegos/moto-rd');
+    await page.goto('/juegos/caribbean-racing');
     await expect(page.getByTestId('game-soon')).toBeVisible();
     await expect(page.getByTestId('game-play')).toHaveCount(0);
     await expect(page.getByText('Todavía no se puede jugar.')).toBeVisible();

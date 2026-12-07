@@ -18,6 +18,11 @@ deportes, geografía, tradiciones, vida cotidiana, historia y farándula (324 pr
 incorrecta termina la partida; el servidor elige, baraja y puntúa cada pregunta. Se juega sin cuenta, en PC o
 celular. Ver [docs/QUE_TAN_DOMINICANO.md](docs/QUE_TAN_DOMINICANO.md).
 
+El cuarto es **Moto RD**: motos en 2D con física de verdad por ocho rutas del país (del Malecón al Pico Duarte).
+Estrellas por tiempo que abren rutas, acrobacias con combos, ranking contrarreloj por ruta (cada partida la vuelve a
+correr el servidor con los mismos controles) y un taller con monedas **solo del juego**. Se juega sin cuenta en PC;
+el taller y los logros necesitan cuenta. Ver [docs/MOTO_RD.md](docs/MOTO_RD.md).
+
 > Proyectos independientes. No están afiliados ni respaldados por Rockstar Games, Take-Two Interactive ni ninguna
 > institución pública. No contienen material de GTA. Todos los negocios del juego son ficticios.
 > Datos de mapa © colaboradores de OpenStreetMap (ODbL).
@@ -28,17 +33,18 @@ celular. Ver [docs/QUE_TAN_DOMINICANO.md](docs/QUE_TAN_DOMINICANO.md).
 apps/web            Plataforma web (React 19, Vite 8, Tailwind 4): portada, catálogo, panel, cuenta, admin + juegos
   src/platform        SDK del cliente: catálogo, sesiones de juego (PlaySession), SEO
   src/games           Registro de módulos de juego web (Santo Domingo Open World: /jugar y /juego;
-                      El Tapón: /juegos/el-tapon/jugar, sin cuenta)
+                      El Tapón, ¿Qué tan dominicano eres? y Moto RD: /juegos/<id>/jugar, sin cuenta)
 apps/server         API (Fastify 5, Drizzle ORM, PostgreSQL)
   src/platform        DominicanGames Core: catálogo, sesiones, logros, rankings, anuncios, panel, SEO
-  src/games           Módulos de juego del servidor (santo-domingo-open-world, el-tapon: partidas, récords, verificación)
+  src/games           Módulos de juego del servidor (santo-domingo-open-world, el-tapon, que-tan-dominicano, moto-rd)
   src/monetization    DG Monetization (desactivado: la plataforma es gratis)
 packages/game       Motor de Santo Domingo Open World (three.js r187, Rapier 0.21, WebAudio)
 packages/tapon      El Tapón: simulación determinista y justa, arte original (SVG), Canvas 2D, audio procedural
+packages/moto       Moto RD: física 2D determinista (repetible en el servidor), 8 rutas, taller, Canvas 2D, audio procedural
 packages/shared     Esquemas Zod y tipos compartidos (incluye contratos de la plataforma)
 tools/world-builder OSM → calles, aceras, edificios, monumentos → chunks GLB
 data/osm            Extracto de OpenStreetMap (ODbL)
-e2e                 Pruebas Playwright (sitio, recorrido completo gratis, El Tapón como invitado)
+e2e                 Pruebas Playwright (sitio, recorrido completo gratis, El Tapón, trivia y Moto RD)
 docs                Integración, arquitectura, marca, módulos de juego, monetización, seguridad, despliegue, QA…
 ```
 
@@ -92,11 +98,15 @@ npm run admin:create -- tu@correo.com 'una-clave-larga' admin   # clave de 10+ c
 ```bash
 npm run db:backup                  # respaldo JSON de todas las tablas en backups/
 npm run db:migrate                 # aplica migraciones pendientes (respaldo automático previo)
+npm run db:rollback -- 0005_moto_rd                   # vuelve Moto RD a “Próximamente” y borra su taller y partidas (con respaldo)
 npm run db:rollback -- 0004_que_tan_dominicano_farandula  # quita la categoría Farándula (con respaldo)
 npm run db:rollback -- 0003_que_tan_dominicano        # revierte ¿Qué tan dominicano eres? (con respaldo)
 npm run db:rollback -- 0002_el_tapon                  # revierte El Tapón (con respaldo; las migraciones se deshacen de la más nueva a la más vieja)
 npm run db:rollback -- 0001_dominicangames_platform   # revierte la migración de la plataforma (con respaldo)
 ```
+
+La migración `0005_moto_rd` publica Moto RD en el catálogo (antes “Próximamente”) y crea la tabla `moto_garages`
+(monedas del juego, motores, mejoras y pinturas de cada cuenta). No toca las partidas de los otros juegos.
 
 La migración `0003_que_tan_dominicano` agrega el juego de trivia al catálogo, la tabla `trivia_questions` y la
 columna `arcade_runs.state`. No toca las partidas de los otros juegos.
@@ -162,12 +172,27 @@ Detalles del último pase de pulido (gráficos, iluminación, audio y acciones):
 Solo PC (ventana de al menos 1280 × 720). Para regenerar los sprites, las imágenes de la galería y la tabla de
 medidas: `npx tsx packages/tapon/scripts/export-assets.ts` (ver [docs/EL_TAPON_ASSETS.md](docs/EL_TAPON_ASSETS.md)).
 
+## Controles (Moto RD)
+
+| Tecla | Acción |
+|---|---|
+| W / ↑ / Espacio | acelerar |
+| S / ↓ | frenar (y reversa) |
+| A / ← | echarse atrás (en el aire: mortal hacia atrás) |
+| D / → | echarse alante (en el aire: mortal hacia alante) |
+| R | reiniciar la ruta |
+| Esc / P | pausa |
+| M | silencio |
+
+Solo PC (ventana de al menos 1280 × 720).
+
 ## Documentación
 
 * [Integración DominicanGames: auditoría, plan y migración](docs/DOMINICANGAMES_INTEGRATION.md)
 * [Arquitectura y decisiones](docs/ARCHITECTURE.md)
 * [Integrar un juego nuevo (módulos)](docs/GAME_INTEGRATION.md)
 * [El Tapón: diseño, reglas, justicia y verificación](docs/EL_TAPON.md) · [Sprites y medidas](docs/EL_TAPON_ASSETS.md)
+* [¿Qué tan dominicano eres?](docs/QUE_TAN_DOMINICANO.md) · [Moto RD: física, rutas, taller y verificación](docs/MOTO_RD.md)
 * [Marca y sistema de diseño](docs/BRAND.md)
 * [DG Monetization (desactivado)](docs/MONETIZATION.md) · [Pagos heredados](docs/PAYMENTS.md)
 * [Hoja de ruta](docs/ROADMAP.md)

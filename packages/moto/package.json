@@ -1,0 +1,19 @@
+{
+  "name": "@sd/moto",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Moto RD — side-view 2D motorbike physics game (Canvas 2D) for DominicanGames",
+  "exports": {
+    ".": "./src/index.ts",
+    "./sim": "./src/sim/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@sd/shared": "0.1.0"
+  },
+  "sideEffects": false
+}

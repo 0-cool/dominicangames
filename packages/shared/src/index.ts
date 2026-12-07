@@ -28,3 +28,4 @@ export interface PublicUser {
 }
 export * from './tapon.ts';
 export * from './trivia.ts';
+export * from './moto.ts';

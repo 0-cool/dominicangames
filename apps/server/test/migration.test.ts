@@ -9,7 +9,7 @@ import { rollbackMigration } from '../src/db/maintenance.ts';
 import { TEST_DB } from './helpers.ts';
 
 /**
- * Migrations 0001 (DominicanGames platform), 0002 (El Tapón) 0003 (¿Qué tan dominicano eres?) and 0004 (its Farándula category) on a database that already has players:
+ * Migrations 0001 (DominicanGames platform), 0002 (El Tapón) 0003 (¿Qué tan dominicano eres?) 0004 (its Farándula category) and 0005 (Moto RD) on a database that already has players:
  * up → down (newest first) → up.
  * Uses a scratch database; skipped when the test role cannot create databases.
  */
@@ -67,7 +67,7 @@ async function q<T extends pg.QueryResultRow>(sqlText: string, params: unknown[]
 
 const legacySave = { version: 1, player: { x: 10, y: 0, z: 20, heading: 45 }, vehicle: null, money: 1234, timeOfDay: 18, weather: 'rain', discoveredLandmarks: ['catedral', 'alcazar'], stats: { distanceWalked: 100, distanceDriven: 5000, playTimeSec: 900, topSpeedKmh: 95 }, savedAt: '2026-11-20T12:00:00.000Z' };
 
-describe('migrations 0001–0004', () => {
+describe('migrations 0001–0005', () => {
   it('preserves existing saves going up, rolls back cleanly and re-applies', async () => {
     if (!canRun) return;
     // ── 1. database as it was before DominicanGames, with a paying player and a save ──
@@ -101,6 +101,8 @@ describe('migrations 0001–0004', () => {
     expect(await q(`select to_regclass('public.trivia_questions')::text as t`)).toEqual([{ t: 'trivia_questions' }]);
     expect((await q<{ description: string }>(`select description from games where id = 'que-tan-dominicano'`))[0].description).toContain('farándula');
     expect((await q(`select guest_play from games where id = 'el-tapon'`))[0]).toEqual({ guest_play: true });
+    expect((await q(`select status, guest_play, launch_path from games where id = 'moto-rd'`))[0]).toEqual({ status: 'published', guest_play: true, launch_path: '/juegos/moto-rd/jugar' });
+    expect(await q(`select to_regclass('public.moto_garages')::text as t`)).toEqual([{ t: 'moto_garages' }]);
     expect((await q(`select count(*)::int n from announcements`))[0].n).toBe(1);
     expect((await q(`select avatar, show_in_rankings, locale from users where id = $1`, [u.id]))[0]).toEqual({ avatar: null, show_in_rankings: true, locale: 'es' });
     // legacy purchase history is untouched
@@ -109,7 +111,15 @@ describe('migrations 0001–0004', () => {
     await expect(q(`insert into player_saves (user_id, save_data) values ($1, '{}')`, [u.id])).rejects.toThrow();
 
     // ── 3. down (newest first: 0001 cannot be undone while 0002 is applied) ──
-    await expect(rollbackMigration(scratchUrl, '0001_dominicangames_platform')).rejects.toThrow(/0004_que_tan_dominicano_farandula/);
+    await expect(rollbackMigration(scratchUrl, '0001_dominicangames_platform')).rejects.toThrow(/0005_moto_rd/);
+    await expect(rollbackMigration(scratchUrl, '0004_que_tan_dominicano_farandula')).rejects.toThrow(/0005_moto_rd/);
+    // a Moto RD garage and run go away with its rollback; the El Tapón run stays
+    await q(`insert into moto_garages (user_id) values ($1)`, [u.id]);
+    await q(`insert into arcade_runs (game_id, seed, sim_version, secret_hash, status) values ('moto-rd', 1, 1, repeat('c', 64), 'verified')`);
+    await rollbackMigration(scratchUrl, '0005_moto_rd');
+    expect(await q(`select to_regclass('public.moto_garages') as t`)).toEqual([{ t: null }]);
+    expect((await q(`select status, guest_play, launch_path from games where id = 'moto-rd'`))[0]).toEqual({ status: 'coming_soon', guest_play: false, launch_path: null });
+    expect(await q(`select id from arcade_runs where game_id = 'moto-rd'`)).toEqual([]);
     await expect(rollbackMigration(scratchUrl, '0003_que_tan_dominicano')).rejects.toThrow(/0004_que_tan_dominicano_farandula/);
     await rollbackMigration(scratchUrl, '0004_que_tan_dominicano_farandula');
     expect((await q<{ description: string }>(`select description from games where id = 'que-tan-dominicano'`))[0].description).not.toContain('farándula');
@@ -141,6 +151,7 @@ describe('migrations 0001–0004', () => {
     expect((await q(`select id, guest_play from games where id = 'el-tapon'`))[0]).toEqual({ id: 'el-tapon', guest_play: true });
     expect((await q(`select id, guest_play from games where id = 'que-tan-dominicano'`))[0]).toEqual({ id: 'que-tan-dominicano', guest_play: true });
     expect((await q<{ description: string }>(`select description from games where id = 'que-tan-dominicano'`))[0].description).toContain('farándula');
+    expect((await q(`select status, guest_play from games where id = 'moto-rd'`))[0]).toEqual({ status: 'published', guest_play: true });
     expect(existsSync(backups)).toBe(true);
   });
 });

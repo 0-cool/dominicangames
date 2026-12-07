@@ -368,3 +368,22 @@ export const triviaQuestions = pgTable(
   },
   (t) => [index('trivia_questions_active_idx').on(t.active, t.difficulty)],
 );
+
+/** Moto RD — each account's garage: coins earned in verified runs, owned bikes and paints, upgrade levels. */
+export const motoGarages = pgTable('moto_garages', {
+  userId: uuid('user_id')
+    .primaryKey()
+    .references(() => users.id, { onDelete: 'cascade' }),
+  coins: integer('coins').notNull().default(0),
+  /** Coins earned in total (never decreases; statistics). */
+  earned: integer('earned').notNull().default(0),
+  bike: varchar('bike', { length: 20 }).notNull().default('pasola'),
+  bikes: jsonb('bikes').$type<string[]>().notNull().default(sql`'["pasola"]'::jsonb`),
+  upgrades: jsonb('upgrades').$type<Record<string, number>>().notNull().default(sql`'{"motor":0,"suspension":0,"gomas":0}'::jsonb`),
+  paint: varchar('paint', { length: 20 }).notNull().default('rojo'),
+  paints: jsonb('paints').$type<string[]>().notNull().default(sql`'["rojo","azul"]'::jsonb`),
+  /** When the first upgrade was bought, and when a part first reached the top level (achievements). */
+  firstUpgradeAt: ts('first_upgrade_at'),
+  maxedAt: ts('maxed_at'),
+  updatedAt: ts('updated_at').notNull().defaultNow(),
+});

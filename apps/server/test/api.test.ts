@@ -169,7 +169,7 @@ describe('catalog', () => {
     const list = r.json().games as { id: string; status: string; playable: boolean; launchPath: string | null; featured: boolean }[];
     const sd = list.find((g) => g.id === SDOW)!;
     expect(sd).toMatchObject({ status: 'published', playable: true, launchPath: '/jugar', featured: true });
-    for (const id of ['moto-rd', 'caribbean-racing', 'island-survival']) {
+    for (const id of ['caribbean-racing', 'island-survival']) {
       expect(list.find((g) => g.id === id)).toMatchObject({ status: 'coming_soon', playable: false, launchPath: null });
     }
     expect((await env.app.inject({ method: 'GET', url: '/api/platform/games/moto-rd' })).json().game.title).toBe('Moto RD');
@@ -178,7 +178,7 @@ describe('catalog', () => {
 
   it('refuses to launch upcoming games', async () => {
     const c = await newUser('impaciente');
-    const r = await c.req('POST', '/api/platform/sessions', { gameId: 'moto-rd' });
+    const r = await c.req('POST', '/api/platform/sessions', { gameId: 'island-survival' });
     expect(r.statusCode).toBe(403);
     expect(r.json().error).toBe('game_unavailable');
   });
@@ -316,7 +316,7 @@ describe('admin', () => {
     expect(m.monetization.enabled).toBe(false);
     expect((m.games as { gameId: string }[]).some((g) => g.gameId === SDOW)).toBe(true);
     // a game nobody launched has zero play time (regression: LEAST() ignores NULLs in the LEFT JOIN)
-    expect((m.games as { gameId: string; playSeconds: number; launches: number }[]).find((g) => g.gameId === 'moto-rd')).toMatchObject({ launches: 0, playSeconds: 0 });
+    expect((m.games as { gameId: string; playSeconds: number; launches: number }[]).find((g) => g.gameId === 'island-survival')).toMatchObject({ launches: 0, playSeconds: 0 });
     expect((await admin.req('POST', `/api/admin/users/${id}/verify-email`)).json().changed).toBe(true);
     expect((await admin.req('POST', `/api/admin/users/${id}/suspend`, { reason: 'fraude de prueba' })).statusCode).toBe(200);
     expect((await user.req('GET', '/api/auth/me')).json().user).toBeNull();

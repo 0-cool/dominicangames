@@ -169,7 +169,7 @@ describe('El Tapón (arcade, guest play + high scores)', () => {
     await new Promise((r) => setTimeout(r, 5200)); // the public table is cached for 5 s
     const hidden = (await c.req('GET', '/api/arcade/el-tapon/leaderboard')).json();
     expect(hidden.entries.some((e: { name: string }) => e.name === 'motoconcho_27')).toBe(false);
-    expect(hidden.me).toMatchObject({ best: run.score, rank: null });
+    expect(hidden.me).toMatchObject({ best: Math.max(run.score, low.score), rank: null });
   }, 120_000);
 
   it('administrators (only) can hide an entry from the public tables', async () => {

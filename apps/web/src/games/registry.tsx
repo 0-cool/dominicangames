@@ -29,6 +29,8 @@ const SdowGameScreen = lazy(() => import('../game/GameScreen.tsx'));
 const TaponScreen = lazy(() => import('./el-tapon/TaponScreen.tsx'));
 // ¿Qué tan dominicano eres? — survival trivia (DOM only), its own lazy chunk. Guests can play.
 const TriviaScreen = lazy(() => import('./que-tan-dominicano/TriviaScreen.tsx'));
+// Moto RD — 2D physics motorbike routes (Canvas 2D), its own lazy chunk. Guests can play; the garage needs an account.
+const MotoScreen = lazy(() => import('./moto-rd/MotoScreen.tsx'));
 
 export const WEB_GAME_MODULES: Record<string, WebGameModule> = {
   'santo-domingo-open-world': {
@@ -74,6 +76,21 @@ export const WEB_GAME_MODULES: Record<string, WebGameModule> = {
         element: (
           <Suspense fallback={<DgLoader fullscreen label="Cargando ¿Qué tan dominicano eres?" />}>
             <TriviaScreen />
+          </Suspense>
+        ),
+      },
+    ],
+  },
+  'moto-rd': {
+    id: 'moto-rd',
+    DetailSections: lazy(() => import('./moto-rd/DetailSections.tsx')),
+    siteRoutes: [],
+    fullscreenRoutes: [
+      {
+        path: '/juegos/moto-rd/jugar',
+        element: (
+          <Suspense fallback={<DgLoader fullscreen label="Cargando Moto RD" />}>
+            <MotoScreen />
           </Suspense>
         ),
       },

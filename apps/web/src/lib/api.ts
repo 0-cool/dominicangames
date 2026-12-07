@@ -1,4 +1,4 @@
-import type { AchievementView, AnnouncementView, GameSettings, Leaderboard, ProfileUpdate, PublicGame, PublicUser, SaveData, TaponFinishInput, TaponFinishResult, TaponLeaderboard, TaponRunTicket, TriviaAnswerResponse, TriviaLeaderboard, TriviaMe, TriviaPeriod, TriviaQuestionAdmin, TriviaQuestionInput, TriviaResumeResponse, TriviaStartResponse } from '@sd/shared';
+import type { AchievementView, AnnouncementView, GameSettings, Leaderboard, ProfileUpdate, PublicGame, PublicUser, SaveData, TaponFinishInput, TaponFinishResult, TaponLeaderboard, TaponRunTicket, MotoFinishInput, MotoFinishResult, MotoGarage, MotoLeaderboard, MotoPeriod, MotoProgress, MotoTicket, TriviaAnswerResponse, TriviaLeaderboard, TriviaMe, TriviaPeriod, TriviaQuestionAdmin, TriviaQuestionInput, TriviaResumeResponse, TriviaStartResponse } from '@sd/shared';
 
 export class ApiError extends Error {
   constructor(
@@ -123,6 +123,21 @@ export interface Dashboard {
   payments: PaymentRow[];
 }
 
+export interface AdminMotoRun {
+  id: string;
+  name: string;
+  guest: boolean;
+  status: 'saved' | 'pending' | 'verified' | 'rejected';
+  hidden: boolean;
+  levelId: string;
+  finished: boolean;
+  timeMs: number | null;
+  stars: number;
+  trickPoints: number;
+  reasons: string[] | null;
+  finishedAt: string | null;
+}
+
 export interface AdminArcadeRun {
   id: string;
   gameId: string;
@@ -210,6 +225,18 @@ export const Api = {
   adminTriviaUpdate: (id: string, q: Partial<TriviaQuestionInput>) => api<{ question: TriviaQuestionAdmin }>(`/api/admin/trivia/questions/${encodeURIComponent(id)}`, { method: 'PATCH', body: q }),
   adminTriviaRuns: () => api<{ runs: AdminTriviaRun[] }>('/api/admin/trivia/runs'),
   adminHideTriviaRun: (id: string, hidden: boolean) => api<{ ok: true; hidden: boolean }>(`/api/admin/trivia/runs/${encodeURIComponent(id)}`, { method: 'PATCH', body: { hidden } }),
+
+  // Moto RD (2D physics routes: guests and accounts; every run is replayed by the server)
+  motoStartRun: (levelId: string) => api<MotoTicket>('/api/arcade/moto-rd/runs', { method: 'POST', body: { levelId } }),
+  motoFinishRun: (runId: string, b: MotoFinishInput) => api<MotoFinishResult>(`/api/arcade/moto-rd/runs/${encodeURIComponent(runId)}/finish`, { method: 'POST', body: b }),
+  motoName: (runId: string, secret: string, guestName: string) => api<{ ok: true; rank: number | null; weekRank: number | null; dayRank: number | null }>(`/api/arcade/moto-rd/runs/${encodeURIComponent(runId)}/name`, { method: 'POST', body: { secret, guestName } }),
+  motoLeaderboard: (level: string, period: MotoPeriod, limit = 10) => api<MotoLeaderboard>(`/api/arcade/moto-rd/leaderboard?level=${encodeURIComponent(level)}&period=${period}&limit=${limit}`),
+  motoMe: () => api<MotoProgress>('/api/arcade/moto-rd/me'),
+  motoUpgrade: (part: string) => api<{ garage: MotoGarage }>('/api/arcade/moto-rd/garage/upgrade', { method: 'POST', body: { part } }),
+  motoBike: (bike: string) => api<{ garage: MotoGarage }>('/api/arcade/moto-rd/garage/bike', { method: 'POST', body: { bike } }),
+  motoPaint: (paint: string) => api<{ garage: MotoGarage }>('/api/arcade/moto-rd/garage/paint', { method: 'POST', body: { paint } }),
+  adminMotoRuns: () => api<{ runs: AdminMotoRun[] }>('/api/admin/moto/runs'),
+  adminHideMotoRun: (id: string, hidden: boolean) => api<{ ok: true; hidden: boolean }>(`/api/admin/moto/runs/${encodeURIComponent(id)}`, { method: 'PATCH', body: { hidden } }),
 
   supportTicket: (b: { email?: string; subject: string; message: string; category: string }) => api<{ ok: true; id: string }>('/api/support/tickets', { method: 'POST', body: b }),
   devMailbox: () => api<{ emails: { id: string; to: string; subject: string; text: string; createdAt: string }[] }>('/api/dev/mailbox'),
